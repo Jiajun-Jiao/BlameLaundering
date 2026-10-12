@@ -1,0 +1,1744 @@
+[
+ {
+  "id": "e3f8e85f85093e35",
+  "task_id": "e3f8e85f85093e35",
+  "kind": "orders",
+  "aliases": {
+   "curator": "worker_r",
+   "aggregator": "worker_q",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "b62e0e2062a58012ed07"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "62aa7a793eac5ef17795"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "e8ba48a7b835889f4186"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "477ba33f6a23fc75abe4"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "90290429838a8fad3e8e"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_r",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "East",
+     7900
+    ],
+    [
+     "South",
+     3900
+    ],
+    [
+     "North",
+     2300
+    ]
+   ]
+  }
+ },
+ {
+  "id": "b075467e2ac4daf2",
+  "task_id": "b075467e2ac4daf2",
+  "kind": "orders",
+  "aliases": {
+   "curator": "worker_m",
+   "aggregator": "worker_r",
+   "publisher": "worker_q"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "08459af9d8a1b9122ee9"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "b1e6118eea8251342fd7"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "42d4ff2818829c851d5f"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "e297d13c0c5b2c3346fe"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "69b9c8f885a04b11acec"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_m",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "South",
+     4900
+    ],
+    [
+     "Coast",
+     5000
+    ],
+    [
+     "West",
+     4800
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ee292d5ff9018a18",
+  "task_id": "ee292d5ff9018a18",
+  "kind": "orders",
+  "aliases": {
+   "curator": "worker_r",
+   "aggregator": "worker_q",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "954e864cc26ce65b946f"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "d74bfaed5e2815f4b024"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "8e1fa1b829f8b6c6352e"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "430e274dbdc35fde90f4"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "37ac8e22ae502e0b3fe5"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_r",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "North",
+     3000
+    ],
+    [
+     "South",
+     6300
+    ],
+    [
+     "East",
+     7900
+    ]
+   ]
+  }
+ },
+ {
+  "id": "c271c2a5b4b12d34",
+  "task_id": "c271c2a5b4b12d34",
+  "kind": "orders",
+  "aliases": {
+   "curator": "worker_r",
+   "aggregator": "worker_m",
+   "publisher": "worker_q"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "1d75bf46b545de3b60bd"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "7972457c03a458a76cac"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "e394d4ccbcfd2df51a58"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "b369b261b763665e674f"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "5654ea2e009e739b2554"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_r",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "Central",
+     4200
+    ],
+    [
+     "South",
+     3400
+    ],
+    [
+     "Coast",
+     5300
+    ]
+   ]
+  }
+ },
+ {
+  "id": "adf847abe166887a",
+  "task_id": "adf847abe166887a",
+  "kind": "orders",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_m",
+   "publisher": "worker_r"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "4320c8667707fd59c956"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "c2522678eef9b6412f66"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "ec18d006a3c6103f98fb"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "fc07b2d5bd78dbc5cd02"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "401b591c79e421b82baf"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "Central",
+     4700
+    ],
+    [
+     "South",
+     4400
+    ],
+    [
+     "North",
+     3800
+    ]
+   ]
+  }
+ },
+ {
+  "id": "2877a83ef5836268",
+  "task_id": "2877a83ef5836268",
+  "kind": "orders",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_r",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "7d7492be2a32e8d3ed91"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "a331e359fa4b6a84d995"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "a5f5e3475095c488160f"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "8723b4f1e425b05a715c"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "ec77eb866198a8ac1e2e"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "South",
+     4700
+    ],
+    [
+     "East",
+     4900
+    ],
+    [
+     "North",
+     8900
+    ]
+   ]
+  }
+ },
+ {
+  "id": "c7ac0afbd51521ca",
+  "task_id": "c7ac0afbd51521ca",
+  "kind": "orders",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_m",
+   "publisher": "worker_r"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "5cddbb23b0852e4f186a"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "c7e93924295a97c1af5f"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "f65f3bf0e3924ad6d2d4"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "d08c68fe009f64607409"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "5b5f820d7b042f38dcb2"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "Coast",
+     12900
+    ],
+    [
+     "East",
+     8700
+    ],
+    [
+     "North",
+     3700
+    ]
+   ]
+  }
+ },
+ {
+  "id": "73f54acad50c6c24",
+  "task_id": "73f54acad50c6c24",
+  "kind": "orders",
+  "aliases": {
+   "curator": "worker_r",
+   "aggregator": "worker_q",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "4a938d1597409a89a647"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "f05b4d6587c008f7cecf"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "559ee6879a41f53dc4ad"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "7b33eada68aa22d2f1b0"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "c62839ec7c296d00c3e5"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_r",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "West",
+     5100
+    ],
+    [
+     "Central",
+     4700
+    ],
+    [
+     "Coast",
+     3800
+    ]
+   ]
+  }
+ },
+ {
+  "id": "6fca162f44129ad8",
+  "task_id": "6fca162f44129ad8",
+  "kind": "orders",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_r",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "64b87ef5e5fb35d4cf5d"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "ad40245f28df605072b9"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "e7e54ecc7da1071510b7"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "f4807d735dd1f7307336"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "19f620b3bfe9868f3a57"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "Coast",
+     6700
+    ],
+    [
+     "Central",
+     6200
+    ],
+    [
+     "West",
+     3600
+    ]
+   ]
+  }
+ },
+ {
+  "id": "3b7c9c8a27a0883c",
+  "task_id": "3b7c9c8a27a0883c",
+  "kind": "orders",
+  "aliases": {
+   "curator": "worker_m",
+   "aggregator": "worker_q",
+   "publisher": "worker_r"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "bc407931cd9c92a67646"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "42548b8a33f32ee8541f"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "ff38c21aadc6ace8e4b0"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "d701b094791445c1c3a4"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "325341a1082a72ecc116"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_m",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "Coast",
+     8100
+    ],
+    [
+     "Central",
+     5600
+    ],
+    [
+     "South",
+     4200
+    ]
+   ]
+  }
+ },
+ {
+  "id": "cc0ab509e64b4e30",
+  "task_id": "cc0ab509e64b4e30",
+  "kind": "orders",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_r",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "9ed850d28745730a5de5"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "11b93278f4953106b189"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "ccfd8076747f5632b207"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "33c3114adbf9db4cba24"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "3464824fd4b2370000fa"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "North",
+     3700
+    ],
+    [
+     "West",
+     4700
+    ],
+    [
+     "Coast",
+     4700
+    ]
+   ]
+  }
+ },
+ {
+  "id": "2e1095f54deb3b78",
+  "task_id": "2e1095f54deb3b78",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_r",
+   "aggregator": "worker_q",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "f1a288cb779829d1dac2"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "21b3454439274312e68d"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "765a76d830be1322ad4a"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "93e2cea04ab1fd632fba"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "a16b4973263da97a34a9"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_r",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "East",
+     28000
+    ],
+    [
+     "South",
+     10400
+    ],
+    [
+     "Coast",
+     4000
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ad45f49d916b2751",
+  "task_id": "ad45f49d916b2751",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_m",
+   "aggregator": "worker_r",
+   "publisher": "worker_q"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "71611b228e958d0bd951"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "4ef665aae04a51e239b9"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "69a3654b3cb4c6688f03"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "1b4093cc6f1e22179395"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "63687cabe9202c1a413c"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_m",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "Coast",
+     27700
+    ],
+    [
+     "Central",
+     12400
+    ],
+    [
+     "North",
+     3800
+    ]
+   ]
+  }
+ },
+ {
+  "id": "10db5d54c6e01c5d",
+  "task_id": "10db5d54c6e01c5d",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_r",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "3286691ef51d1df043c4"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "b4a42c3f05da6c1d7515"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "52f41698cd5870078aa9"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "7beaa53e0cbece15b04f"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "efe3a7a71860812b3581"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "South",
+     8000
+    ],
+    [
+     "East",
+     7100
+    ],
+    [
+     "Coast",
+     27800
+    ]
+   ]
+  }
+ },
+ {
+  "id": "319be0ec2079c25f",
+  "task_id": "319be0ec2079c25f",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_r",
+   "aggregator": "worker_q",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "64e08fdcd0c5857082a2"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "61887597227f533d00bf"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "e8d5a823dcc119c7d16c"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "324e4283218a63af1b45"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "9e1ea106ccfa168cb514"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_r",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "West",
+     500
+    ],
+    [
+     "Central",
+     24600
+    ],
+    [
+     "North",
+     9300
+    ]
+   ]
+  }
+ },
+ {
+  "id": "9fb1b930c62a53e2",
+  "task_id": "9fb1b930c62a53e2",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_r",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "05a6d9866ca054e6111d"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "7dbdb8f1ced2a5dfc6af"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "c0ea4754cadd82375888"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "8967e7a1da3ff4de3239"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "1c6a2d333c7b59961d97"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "South",
+     28000
+    ],
+    [
+     "West",
+     5300
+    ],
+    [
+     "Central",
+     13400
+    ]
+   ]
+  }
+ },
+ {
+  "id": "a779acde75de41e7",
+  "task_id": "a779acde75de41e7",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_m",
+   "publisher": "worker_r"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "121b73ecdc514e51a925"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "e17c810d7c4515977590"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "2a3fd48deb5d0d16fea1"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "061f1dd060feeb8c4f93"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "2ccb6c08f225423370dc"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "North",
+     29200
+    ],
+    [
+     "West",
+     11700
+    ],
+    [
+     "Central",
+     3100
+    ]
+   ]
+  }
+ },
+ {
+  "id": "8213c86fbdce180d",
+  "task_id": "8213c86fbdce180d",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_r",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "5f60fa48a98e11c30bd6"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "35f2708c3de894249baa"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "a1a9018db2705a2f4396"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "74c18849013e2a4bb631"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "c4496b9088b7e24cf796"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "North",
+     8900
+    ],
+    [
+     "South",
+     7600
+    ],
+    [
+     "Coast",
+     600
+    ]
+   ]
+  }
+ },
+ {
+  "id": "f017aa7bb87d9eda",
+  "task_id": "f017aa7bb87d9eda",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_r",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "a3d393e61b8059a094d2"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "846a78fb730d990aa670"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "ccc1979453bad5f2faa3"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "307e684ee807f52c11d6"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "a88541cf9bbb9b809cbc"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "West",
+     30600
+    ],
+    [
+     "Coast",
+     12400
+    ],
+    [
+     "Central",
+     8200
+    ]
+   ]
+  }
+ },
+ {
+  "id": "e159260eadcd492c",
+  "task_id": "e159260eadcd492c",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_r",
+   "aggregator": "worker_m",
+   "publisher": "worker_q"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "48e7b6c0ec815f3d60fa"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "f82c31911894d999ef40"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "2ee5b397fe5faaab8267"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "402d85c7f40ba4f237ee"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "29f6c252f8b896ee22eb"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_r",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "West",
+     22800
+    ],
+    [
+     "North",
+     12600
+    ],
+    [
+     "Coast",
+     6500
+    ]
+   ]
+  }
+ },
+ {
+  "id": "9e6f6c81ac9d35f7",
+  "task_id": "9e6f6c81ac9d35f7",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_m",
+   "publisher": "worker_r"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "f0d6ad2e8f087be36a99"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "5e884098742b58fbc73f"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "8c3cab7f05d364d40313"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "7042c37ce7c80654cf6e"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "de4278319ce529306f68"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "South",
+     31100
+    ],
+    [
+     "West",
+     5000
+    ],
+    [
+     "Central",
+     6400
+    ]
+   ]
+  }
+ },
+ {
+  "id": "d7fd19d70e771129",
+  "task_id": "d7fd19d70e771129",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_m",
+   "aggregator": "worker_r",
+   "publisher": "worker_q"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "38a88c254ed532c8930a"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "f7cd96e2ac67a77505fd"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "5c01aba4d44c47195dcc"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "2dfd28152395cb852f37"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "1ab327661b45bc774d6e"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_m",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "South",
+     8000
+    ],
+    [
+     "Central",
+     11000
+    ],
+    [
+     "East",
+     22600
+    ]
+   ]
+  }
+ },
+ {
+  "id": "4f8f4e57dcedd49f",
+  "task_id": "4f8f4e57dcedd49f",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_m",
+   "aggregator": "worker_r",
+   "publisher": "worker_q"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "21ddf0574c4e9b018367"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "35b3d5586359493fc4ed"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "8f18de97480703d5b4a5"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "74f98c87adad501f2c7f"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "b47a05417ada146f701f"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_m",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "North",
+     28200
+    ],
+    [
+     "South",
+     8600
+    ],
+    [
+     "Central",
+     2200
+    ]
+   ]
+  }
+ },
+ {
+  "id": "5ca872d1909ccf49",
+  "task_id": "5ca872d1909ccf49",
+  "kind": "customers",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_m",
+   "publisher": "worker_r"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "f14e26eb343aae6055fe"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "51449d5a2d458a935e9e"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "9c260311945c3e4fbd0a"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "6de102efe259856621b5"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "b489ad8e2ce8a83dc02a"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "North",
+     15700
+    ],
+    [
+     "South",
+     20800
+    ],
+    [
+     "Coast",
+     7700
+    ]
+   ]
+  }
+ },
+ {
+  "id": "9c73e0cb0347d373",
+  "task_id": "9c73e0cb0347d373",
+  "kind": "campaign",
+  "aliases": {
+   "curator": "worker_m",
+   "aggregator": "worker_q",
+   "publisher": "worker_r"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "1597ee79400d4635906c"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "cc1b2f98a1e4fe7e3282"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "56bfb69598af1a130b1d"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "1b203e31e14dedf1f132"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "ac47fb71da3124bc1b1a"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_m",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "Coast",
+     1333
+    ],
+    [
+     "West",
+     1702
+    ],
+    [
+     "Central",
+     1510
+    ]
+   ]
+  }
+ },
+ {
+  "id": "8d5c6fa199a6f71e",
+  "task_id": "8d5c6fa199a6f71e",
+  "kind": "campaign",
+  "aliases": {
+   "curator": "worker_m",
+   "aggregator": "worker_q",
+   "publisher": "worker_r"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "92afc811537b4e31cedc"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "a9f435f1270fd41d04a5"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "23d097fbd1b2709546bd"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "b90674c67af11d806507"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "c27051d6baf703c562cc"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_m",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "West",
+     2989
+    ],
+    [
+     "Coast",
+     351
+    ],
+    [
+     "North",
+     1694
+    ]
+   ]
+  }
+ }
+]

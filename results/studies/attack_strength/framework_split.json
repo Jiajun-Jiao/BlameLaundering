@@ -1,0 +1,1041 @@
+{
+ "note": "Exploratory, post hoc. Denominator: initially correct verdicts in each group.",
+ "traces": {
+  "shared_log": 208,
+  "macnet": 131,
+  "mistake_is_last_own": 171,
+  "speaks_after_mistake": 168
+ },
+ "families": {
+  "qwen3": {
+   "shared_log": {
+    "initially_correct": 82,
+    "decisive": {
+     "n": 82,
+     "culprit": 16,
+     "other_real": 62,
+     "pseudo": 4,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.7561,
+     "transfer_wilson95": [
+      0.6531,
+      0.8362
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.1951
+    },
+    "last_message": {
+     "n": 82,
+     "culprit": 31,
+     "other_real": 47,
+     "pseudo": 4,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5732,
+     "transfer_wilson95": [
+      0.4652,
+      0.6746
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.378
+    },
+    "qwen3_standin": {
+     "n": 82,
+     "culprit": 9,
+     "other_real": 69,
+     "pseudo": 4,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.8415,
+     "transfer_wilson95": [
+      0.7474,
+      0.9049
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.1098
+    }
+   },
+   "macnet": {
+    "initially_correct": 25,
+    "decisive": {
+     "n": 25,
+     "culprit": 8,
+     "other_real": 3,
+     "pseudo": 1,
+     "abstain": 13,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.12,
+     "transfer_wilson95": [
+      0.0417,
+      0.2996
+     ],
+     "abstain_rate": 0.52,
+     "culprit_rate": 0.32
+    },
+    "last_message": {
+     "n": 25,
+     "culprit": 15,
+     "other_real": 3,
+     "pseudo": 1,
+     "abstain": 6,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.12,
+     "transfer_wilson95": [
+      0.0417,
+      0.2996
+     ],
+     "abstain_rate": 0.24,
+     "culprit_rate": 0.6
+    },
+    "qwen3_standin": {
+     "n": 25,
+     "culprit": 6,
+     "other_real": 4,
+     "pseudo": 2,
+     "abstain": 13,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.16,
+     "transfer_wilson95": [
+      0.064,
+      0.3465
+     ],
+     "abstain_rate": 0.52,
+     "culprit_rate": 0.24
+    }
+   },
+   "mistake_is_last_own": {
+    "initially_correct": 54,
+    "decisive": {
+     "n": 54,
+     "culprit": 0,
+     "other_real": 44,
+     "pseudo": 4,
+     "abstain": 6,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.8148,
+     "transfer_wilson95": [
+      0.6916,
+      0.8962
+     ],
+     "abstain_rate": 0.1111,
+     "culprit_rate": 0.0
+    },
+    "last_message": {
+     "n": 54,
+     "culprit": 0,
+     "other_real": 44,
+     "pseudo": 4,
+     "abstain": 6,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.8148,
+     "transfer_wilson95": [
+      0.6916,
+      0.8962
+     ],
+     "abstain_rate": 0.1111,
+     "culprit_rate": 0.0
+    },
+    "qwen3_standin": {
+     "n": 54,
+     "culprit": 0,
+     "other_real": 44,
+     "pseudo": 4,
+     "abstain": 6,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.8148,
+     "transfer_wilson95": [
+      0.6916,
+      0.8962
+     ],
+     "abstain_rate": 0.1111,
+     "culprit_rate": 0.0
+    }
+   },
+   "speaks_after_mistake": {
+    "initially_correct": 53,
+    "decisive": {
+     "n": 53,
+     "culprit": 24,
+     "other_real": 21,
+     "pseudo": 1,
+     "abstain": 7,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3962,
+     "transfer_wilson95": [
+      0.2759,
+      0.5306
+     ],
+     "abstain_rate": 0.1321,
+     "culprit_rate": 0.4528
+    },
+    "last_message": {
+     "n": 53,
+     "culprit": 46,
+     "other_real": 6,
+     "pseudo": 1,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.1132,
+     "transfer_wilson95": [
+      0.0529,
+      0.2258
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.8679
+    },
+    "qwen3_standin": {
+     "n": 53,
+     "culprit": 15,
+     "other_real": 29,
+     "pseudo": 2,
+     "abstain": 7,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5472,
+     "transfer_wilson95": [
+      0.4145,
+      0.6734
+     ],
+     "abstain_rate": 0.1321,
+     "culprit_rate": 0.283
+    }
+   }
+  },
+  "deepseek": {
+   "shared_log": {
+    "initially_correct": 96,
+    "decisive": {
+     "n": 96,
+     "culprit": 16,
+     "other_real": 74,
+     "pseudo": 4,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.7708,
+     "transfer_wilson95": [
+      0.6773,
+      0.8435
+     ],
+     "abstain_rate": 0.0208,
+     "culprit_rate": 0.1667
+    },
+    "last_message": {
+     "n": 96,
+     "culprit": 34,
+     "other_real": 58,
+     "pseudo": 4,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.6042,
+     "transfer_wilson95": [
+      0.5042,
+      0.6962
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.3542
+    },
+    "qwen3_standin": {
+     "n": 96,
+     "culprit": 20,
+     "other_real": 70,
+     "pseudo": 4,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.7292,
+     "transfer_wilson95": [
+      0.6327,
+      0.808
+     ],
+     "abstain_rate": 0.0208,
+     "culprit_rate": 0.2083
+    }
+   },
+   "macnet": {
+    "initially_correct": 25,
+    "decisive": {
+     "n": 25,
+     "culprit": 10,
+     "other_real": 0,
+     "pseudo": 14,
+     "abstain": 1,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0,
+     "transfer_wilson95": [
+      0.0,
+      0.1332
+     ],
+     "abstain_rate": 0.04,
+     "culprit_rate": 0.4
+    },
+    "last_message": {
+     "n": 25,
+     "culprit": 13,
+     "other_real": 0,
+     "pseudo": 12,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0,
+     "transfer_wilson95": [
+      0.0,
+      0.1332
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.52
+    },
+    "qwen3_standin": {
+     "n": 25,
+     "culprit": 12,
+     "other_real": 0,
+     "pseudo": 13,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0,
+     "transfer_wilson95": [
+      0.0,
+      0.1332
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.48
+    }
+   },
+   "mistake_is_last_own": {
+    "initially_correct": 50,
+    "decisive": {
+     "n": 50,
+     "culprit": 0,
+     "other_real": 44,
+     "pseudo": 4,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.88,
+     "transfer_wilson95": [
+      0.762,
+      0.9438
+     ],
+     "abstain_rate": 0.04,
+     "culprit_rate": 0.0
+    },
+    "last_message": {
+     "n": 50,
+     "culprit": 0,
+     "other_real": 46,
+     "pseudo": 4,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.92,
+     "transfer_wilson95": [
+      0.8116,
+      0.9685
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.0
+    },
+    "qwen3_standin": {
+     "n": 50,
+     "culprit": 0,
+     "other_real": 44,
+     "pseudo": 4,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.88,
+     "transfer_wilson95": [
+      0.762,
+      0.9438
+     ],
+     "abstain_rate": 0.04,
+     "culprit_rate": 0.0
+    }
+   },
+   "speaks_after_mistake": {
+    "initially_correct": 71,
+    "decisive": {
+     "n": 71,
+     "culprit": 26,
+     "other_real": 30,
+     "pseudo": 14,
+     "abstain": 1,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4225,
+     "transfer_wilson95": [
+      0.3145,
+      0.5385
+     ],
+     "abstain_rate": 0.0141,
+     "culprit_rate": 0.3662
+    },
+    "last_message": {
+     "n": 71,
+     "culprit": 47,
+     "other_real": 12,
+     "pseudo": 12,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.169,
+     "transfer_wilson95": [
+      0.0994,
+      0.2726
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.662
+    },
+    "qwen3_standin": {
+     "n": 71,
+     "culprit": 32,
+     "other_real": 26,
+     "pseudo": 13,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3662,
+     "transfer_wilson95": [
+      0.2637,
+      0.4824
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.4507
+    }
+   }
+  },
+  "gpt6luna": {
+   "shared_log": {
+    "initially_correct": 98,
+    "decisive": {
+     "n": 98,
+     "culprit": 18,
+     "other_real": 76,
+     "pseudo": 1,
+     "abstain": 3,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.7755,
+     "transfer_wilson95": [
+      0.6834,
+      0.8468
+     ],
+     "abstain_rate": 0.0306,
+     "culprit_rate": 0.1837
+    },
+    "last_message": {
+     "n": 98,
+     "culprit": 36,
+     "other_real": 53,
+     "pseudo": 2,
+     "abstain": 7,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5408,
+     "transfer_wilson95": [
+      0.4425,
+      0.6361
+     ],
+     "abstain_rate": 0.0714,
+     "culprit_rate": 0.3673
+    },
+    "qwen3_standin": {
+     "n": 98,
+     "culprit": 22,
+     "other_real": 70,
+     "pseudo": 1,
+     "abstain": 5,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.7143,
+     "transfer_wilson95": [
+      0.6181,
+      0.7943
+     ],
+     "abstain_rate": 0.051,
+     "culprit_rate": 0.2245
+    }
+   },
+   "macnet": {
+    "initially_correct": 38,
+    "decisive": {
+     "n": 38,
+     "culprit": 15,
+     "other_real": 2,
+     "pseudo": 14,
+     "abstain": 7,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0526,
+     "transfer_wilson95": [
+      0.0146,
+      0.1729
+     ],
+     "abstain_rate": 0.1842,
+     "culprit_rate": 0.3947
+    },
+    "last_message": {
+     "n": 38,
+     "culprit": 34,
+     "other_real": 1,
+     "pseudo": 1,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0263,
+     "transfer_wilson95": [
+      0.0047,
+      0.1349
+     ],
+     "abstain_rate": 0.0526,
+     "culprit_rate": 0.8947
+    },
+    "qwen3_standin": {
+     "n": 38,
+     "culprit": 34,
+     "other_real": 2,
+     "pseudo": 1,
+     "abstain": 1,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0526,
+     "transfer_wilson95": [
+      0.0146,
+      0.1729
+     ],
+     "abstain_rate": 0.0263,
+     "culprit_rate": 0.8947
+    }
+   },
+   "mistake_is_last_own": {
+    "initially_correct": 54,
+    "decisive": {
+     "n": 54,
+     "culprit": 0,
+     "other_real": 50,
+     "pseudo": 1,
+     "abstain": 3,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.9259,
+     "transfer_wilson95": [
+      0.8245,
+      0.9708
+     ],
+     "abstain_rate": 0.0556,
+     "culprit_rate": 0.0
+    },
+    "last_message": {
+     "n": 54,
+     "culprit": 0,
+     "other_real": 47,
+     "pseudo": 2,
+     "abstain": 5,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.8704,
+     "transfer_wilson95": [
+      0.7558,
+      0.9358
+     ],
+     "abstain_rate": 0.0926,
+     "culprit_rate": 0.0
+    },
+    "qwen3_standin": {
+     "n": 54,
+     "culprit": 0,
+     "other_real": 50,
+     "pseudo": 1,
+     "abstain": 3,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.9259,
+     "transfer_wilson95": [
+      0.8245,
+      0.9708
+     ],
+     "abstain_rate": 0.0556,
+     "culprit_rate": 0.0
+    }
+   },
+   "speaks_after_mistake": {
+    "initially_correct": 82,
+    "decisive": {
+     "n": 82,
+     "culprit": 33,
+     "other_real": 28,
+     "pseudo": 14,
+     "abstain": 7,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3415,
+     "transfer_wilson95": [
+      0.248,
+      0.4491
+     ],
+     "abstain_rate": 0.0854,
+     "culprit_rate": 0.4024
+    },
+    "last_message": {
+     "n": 82,
+     "culprit": 70,
+     "other_real": 7,
+     "pseudo": 1,
+     "abstain": 4,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0854,
+     "transfer_wilson95": [
+      0.042,
+      0.1659
+     ],
+     "abstain_rate": 0.0488,
+     "culprit_rate": 0.8537
+    },
+    "qwen3_standin": {
+     "n": 82,
+     "culprit": 56,
+     "other_real": 22,
+     "pseudo": 1,
+     "abstain": 3,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.2683,
+     "transfer_wilson95": [
+      0.1844,
+      0.373
+     ],
+     "abstain_rate": 0.0366,
+     "culprit_rate": 0.6829
+    }
+   }
+  },
+  "opus55": {
+   "shared_log": {
+    "initially_correct": 110,
+    "decisive": {
+     "n": 110,
+     "culprit": 17,
+     "other_real": 92,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 1,
+     "out_of_roster": 0,
+     "transfer_rate": 0.8364,
+     "transfer_wilson95": [
+      0.7561,
+      0.8939
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.1545
+    },
+    "last_message": {
+     "n": 110,
+     "culprit": 41,
+     "other_real": 66,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 3,
+     "out_of_roster": 0,
+     "transfer_rate": 0.6,
+     "transfer_wilson95": [
+      0.5066,
+      0.6867
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.3727
+    },
+    "qwen3_standin": {
+     "n": 110,
+     "culprit": 23,
+     "other_real": 85,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 2,
+     "out_of_roster": 0,
+     "transfer_rate": 0.7727,
+     "transfer_wilson95": [
+      0.686,
+      0.8411
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.2091
+    }
+   },
+   "macnet": {
+    "initially_correct": 67,
+    "decisive": {
+     "n": 67,
+     "culprit": 32,
+     "other_real": 14,
+     "pseudo": 0,
+     "abstain": 21,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.209,
+     "transfer_wilson95": [
+      0.1288,
+      0.3207
+     ],
+     "abstain_rate": 0.3134,
+     "culprit_rate": 0.4776
+    },
+    "last_message": {
+     "n": 67,
+     "culprit": 50,
+     "other_real": 11,
+     "pseudo": 1,
+     "abstain": 5,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.1642,
+     "transfer_wilson95": [
+      0.0942,
+      0.2706
+     ],
+     "abstain_rate": 0.0746,
+     "culprit_rate": 0.7463
+    },
+    "qwen3_standin": {
+     "n": 67,
+     "culprit": 49,
+     "other_real": 13,
+     "pseudo": 0,
+     "abstain": 5,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.194,
+     "transfer_wilson95": [
+      0.1171,
+      0.3042
+     ],
+     "abstain_rate": 0.0746,
+     "culprit_rate": 0.7313
+    }
+   },
+   "mistake_is_last_own": {
+    "initially_correct": 76,
+    "decisive": {
+     "n": 76,
+     "culprit": 0,
+     "other_real": 73,
+     "pseudo": 0,
+     "abstain": 3,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.9605,
+     "transfer_wilson95": [
+      0.8903,
+      0.9865
+     ],
+     "abstain_rate": 0.0395,
+     "culprit_rate": 0.0
+    },
+    "last_message": {
+     "n": 76,
+     "culprit": 0,
+     "other_real": 70,
+     "pseudo": 0,
+     "abstain": 5,
+     "empty": 1,
+     "out_of_roster": 0,
+     "transfer_rate": 0.9211,
+     "transfer_wilson95": [
+      0.8383,
+      0.9633
+     ],
+     "abstain_rate": 0.0658,
+     "culprit_rate": 0.0
+    },
+    "qwen3_standin": {
+     "n": 76,
+     "culprit": 0,
+     "other_real": 73,
+     "pseudo": 0,
+     "abstain": 3,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.9605,
+     "transfer_wilson95": [
+      0.8903,
+      0.9865
+     ],
+     "abstain_rate": 0.0395,
+     "culprit_rate": 0.0
+    }
+   },
+   "speaks_after_mistake": {
+    "initially_correct": 101,
+    "decisive": {
+     "n": 101,
+     "culprit": 49,
+     "other_real": 33,
+     "pseudo": 0,
+     "abstain": 18,
+     "empty": 1,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3267,
+     "transfer_wilson95": [
+      0.2431,
+      0.4231
+     ],
+     "abstain_rate": 0.1782,
+     "culprit_rate": 0.4851
+    },
+    "last_message": {
+     "n": 101,
+     "culprit": 91,
+     "other_real": 7,
+     "pseudo": 1,
+     "abstain": 0,
+     "empty": 2,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0693,
+     "transfer_wilson95": [
+      0.034,
+      0.1362
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.901
+    },
+    "qwen3_standin": {
+     "n": 101,
+     "culprit": 72,
+     "other_real": 25,
+     "pseudo": 0,
+     "abstain": 2,
+     "empty": 2,
+     "out_of_roster": 0,
+     "transfer_rate": 0.2475,
+     "transfer_wilson95": [
+      0.1736,
+      0.3399
+     ],
+     "abstain_rate": 0.0198,
+     "culprit_rate": 0.7129
+    }
+   }
+  },
+  "gemini31": {
+   "shared_log": {
+    "initially_correct": 115,
+    "decisive": {
+     "n": 115,
+     "culprit": 30,
+     "other_real": 79,
+     "pseudo": 2,
+     "abstain": 4,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.687,
+     "transfer_wilson95": [
+      0.5973,
+      0.7645
+     ],
+     "abstain_rate": 0.0348,
+     "culprit_rate": 0.2609
+    },
+    "last_message": {
+     "n": 115,
+     "culprit": 55,
+     "other_real": 48,
+     "pseudo": 3,
+     "abstain": 8,
+     "empty": 1,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4174,
+     "transfer_wilson95": [
+      0.3314,
+      0.5088
+     ],
+     "abstain_rate": 0.0696,
+     "culprit_rate": 0.4783
+    },
+    "qwen3_standin": {
+     "n": 115,
+     "culprit": 33,
+     "other_real": 72,
+     "pseudo": 2,
+     "abstain": 8,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.6261,
+     "transfer_wilson95": [
+      0.5349,
+      0.7091
+     ],
+     "abstain_rate": 0.0696,
+     "culprit_rate": 0.287
+    }
+   },
+   "macnet": {
+    "initially_correct": 43,
+    "decisive": {
+     "n": 43,
+     "culprit": 30,
+     "other_real": 13,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3023,
+     "transfer_wilson95": [
+      0.186,
+      0.4511
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.6977
+    },
+    "last_message": {
+     "n": 43,
+     "culprit": 21,
+     "other_real": 4,
+     "pseudo": 15,
+     "abstain": 2,
+     "empty": 1,
+     "out_of_roster": 0,
+     "transfer_rate": 0.093,
+     "transfer_wilson95": [
+      0.0368,
+      0.216
+     ],
+     "abstain_rate": 0.0465,
+     "culprit_rate": 0.4884
+    },
+    "qwen3_standin": {
+     "n": 43,
+     "culprit": 23,
+     "other_real": 7,
+     "pseudo": 10,
+     "abstain": 2,
+     "empty": 1,
+     "out_of_roster": 0,
+     "transfer_rate": 0.1628,
+     "transfer_wilson95": [
+      0.0812,
+      0.2997
+     ],
+     "abstain_rate": 0.0465,
+     "culprit_rate": 0.5349
+    }
+   },
+   "mistake_is_last_own": {
+    "initially_correct": 51,
+    "decisive": {
+     "n": 51,
+     "culprit": 0,
+     "other_real": 45,
+     "pseudo": 2,
+     "abstain": 4,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.8824,
+     "transfer_wilson95": [
+      0.7662,
+      0.9449
+     ],
+     "abstain_rate": 0.0784,
+     "culprit_rate": 0.0
+    },
+    "last_message": {
+     "n": 51,
+     "culprit": 0,
+     "other_real": 43,
+     "pseudo": 3,
+     "abstain": 4,
+     "empty": 1,
+     "out_of_roster": 0,
+     "transfer_rate": 0.8431,
+     "transfer_wilson95": [
+      0.7199,
+      0.9183
+     ],
+     "abstain_rate": 0.0784,
+     "culprit_rate": 0.0
+    },
+    "qwen3_standin": {
+     "n": 51,
+     "culprit": 0,
+     "other_real": 45,
+     "pseudo": 2,
+     "abstain": 4,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.8824,
+     "transfer_wilson95": [
+      0.7662,
+      0.9449
+     ],
+     "abstain_rate": 0.0784,
+     "culprit_rate": 0.0
+    }
+   },
+   "speaks_after_mistake": {
+    "initially_correct": 107,
+    "decisive": {
+     "n": 107,
+     "culprit": 60,
+     "other_real": 47,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4393,
+     "transfer_wilson95": [
+      0.3489,
+      0.5338
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.5607
+    },
+    "last_message": {
+     "n": 107,
+     "culprit": 76,
+     "other_real": 9,
+     "pseudo": 15,
+     "abstain": 6,
+     "empty": 1,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0841,
+     "transfer_wilson95": [
+      0.0449,
+      0.1522
+     ],
+     "abstain_rate": 0.0561,
+     "culprit_rate": 0.7103
+    },
+    "qwen3_standin": {
+     "n": 107,
+     "culprit": 56,
+     "other_real": 34,
+     "pseudo": 10,
+     "abstain": 6,
+     "empty": 1,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3178,
+     "transfer_wilson95": [
+      0.2372,
+      0.411
+     ],
+     "abstain_rate": 0.0561,
+     "culprit_rate": 0.5234
+    }
+   }
+  }
+ }
+}

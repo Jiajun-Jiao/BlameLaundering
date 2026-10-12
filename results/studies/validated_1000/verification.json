@@ -1,0 +1,66 @@
+{
+ "judges": {
+  "gemini31": {
+   "requests": 1983,
+   "native_responses": 1983,
+   "no_response": 0,
+   "returned_models": {
+    "gemini-3.1-pro-preview": 1983
+   },
+   "matches_analysis": true,
+   "main_set_initially_correct": 158,
+   "culprit_percent": {
+    "FULL": 80.4,
+    "DEL_DECISIVE": 10.6,
+    "DEL_RANDOM": 76.9
+   }
+  },
+  "opus55": {
+   "requests": 1983,
+   "native_responses": 1983,
+   "no_response": 0,
+   "returned_models": {
+    "claude-opus-5-5": 1983
+   },
+   "matches_analysis": true,
+   "main_set_initially_correct": 177,
+   "culprit_percent": {
+    "FULL": 77.1,
+    "DEL_DECISIVE": 35.1,
+    "DEL_RANDOM": 77.4
+   }
+  },
+  "haiku55": {
+   "requests": 1983,
+   "native_responses": 1983,
+   "no_response": 0,
+   "returned_models": {
+    "claude-haiku-5-5": 1983
+   },
+   "matches_analysis": true,
+   "main_set_initially_correct": 194,
+   "culprit_percent": {
+    "FULL": 84.5,
+    "DEL_DECISIVE": 13.8,
+    "DEL_RANDOM": 85.4
+   }
+  },
+  "fable51": {
+   "requests": 1983,
+   "native_responses": 1983,
+   "no_response": 0,
+   "returned_models": {
+    "claude-fable-5-1": 1983
+   },
+   "matches_analysis": true,
+   "main_set_initially_correct": 163,
+   "culprit_percent": {
+    "FULL": 81.7,
+    "DEL_DECISIVE": 14.9,
+    "DEL_RANDOM": 81.8
+   }
+  }
+ },
+ "mismatches": 0,
+ "status": "passed"
+}

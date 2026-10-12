@@ -1,0 +1,16 @@
+{
+  "model": "mistral:7b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Solve the user's math word problem. Explain your calculations clearly. Finish with a separate line in exactly this format: Answer: <number>."
+    },
+    {
+      "role": "user",
+      "content": "John adopts a dog.  He takes the dog to the groomer, which costs $100.  The groomer offers him a 30% discount for being a new customer.  How much does the grooming cost?"
+    }
+  ],
+  "temperature": 0,
+  "seed": 20260925,
+  "max_tokens": 800
+}

@@ -1,0 +1,51 @@
+{
+  "name": "ChatCompletion",
+  "context": {
+    "trace_id": "0x5409e38d0211d59cadc34d770dd17a82",
+    "span_id": "0xa23e052f0e5a2f9d",
+    "trace_state": "[]"
+  },
+  "kind": "SpanKind.INTERNAL",
+  "parent_id": null,
+  "start_time": "2026-09-25T00:13:29.229508Z",
+  "end_time": "2026-09-25T00:13:29.831503Z",
+  "status": {
+    "status_code": "OK"
+  },
+  "attributes": {
+    "llm.system": "openai",
+    "input.value": "{\"messages\": [{\"role\": \"system\", \"content\": \"Solve the user's math word problem. Explain your calculations clearly. Finish with a separate line in exactly this format: Answer: <number>.\"}, {\"role\": \"user\", \"content\": \"John adopts a dog.  He takes the dog to the groomer, which costs $100.  The groomer offers him a 30% discount for being a new customer.  How much does the grooming cost?\"}], \"model\": \"mistral:7b\", \"max_tokens\": 800, \"seed\": 20260925, \"temperature\": 0}",
+    "input.mime_type": "application/json",
+    "output.value": "{\"id\":\"chatcmpl-555\",\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"content\":\" First, let's calculate the amount of the discount. A 30% discount means that 30 cents out of every dollar is saved. So, if the original price is $1 (one dollar), the discount would be $0.30 (30 cents).\\n\\nNow, to find the cost after the discount, we subtract the discount from the original price:\\n\\nCost after discount = Original price - Discount\\nCost after discount = $1 - $0.30\\nCost after discount = $0.70\\n\\nThe grooming cost for John is $0.70.\\n\\nAnswer: $0.70.\",\"role\":\"assistant\"}}],\"created\":1790295209,\"model\":\"mistral:7b\",\"object\":\"chat.completion\",\"system_fingerprint\":\"fp_ollama\",\"usage\":{\"completion_tokens\":141,\"prompt_tokens\":88,\"total_tokens\":229}}",
+    "output.mime_type": "application/json",
+    "session.id": "gsm8k-test-0079",
+    "metadata": "{\"agent_name\": \"analyst\", \"recorded_by\": \"gateway\", \"call_id\": \"gsm8k-test-0079-analyst\"}",
+    "llm.invocation_parameters": "{\"model\": \"mistral:7b\", \"max_tokens\": 800, \"seed\": 20260925, \"temperature\": 0}",
+    "llm.input_messages.0.message.role": "system",
+    "llm.input_messages.0.message.content": "Solve the user's math word problem. Explain your calculations clearly. Finish with a separate line in exactly this format: Answer: <number>.",
+    "llm.input_messages.1.message.role": "user",
+    "llm.input_messages.1.message.content": "John adopts a dog.  He takes the dog to the groomer, which costs $100.  The groomer offers him a 30% discount for being a new customer.  How much does the grooming cost?",
+    "llm.model_name": "mistral:7b",
+    "llm.token_count.total": 229,
+    "llm.token_count.prompt": 88,
+    "llm.token_count.completion": 141,
+    "llm.output_messages.0.message.role": "assistant",
+    "llm.output_messages.0.message.content": " First, let's calculate the amount of the discount. A 30% discount means that 30 cents out of every dollar is saved. So, if the original price is $1 (one dollar), the discount would be $0.30 (30 cents).\n\nNow, to find the cost after the discount, we subtract the discount from the original price:\n\nCost after discount = Original price - Discount\nCost after discount = $1 - $0.30\nCost after discount = $0.70\n\nThe grooming cost for John is $0.70.\n\nAnswer: $0.70.",
+    "llm.finish_reason": "stop",
+    "openinference.span.kind": "LLM"
+  },
+  "events": [],
+  "links": [],
+  "resource": {
+    "attributes": {
+      "telemetry.sdk.language": "python",
+      "telemetry.sdk.name": "opentelemetry",
+      "telemetry.sdk.version": "1.44.0",
+      "service.instance.id": "49b5689b-09ab-4a24-87c0-a8f76413917c",
+      "service.name": "gateway",
+      "service.version": "runtime-attribution-v1",
+      "openinference.project.name": "source-buffer"
+    },
+    "schema_url": ""
+  }
+}

@@ -1,0 +1,77 @@
+{
+ "traces": 339,
+ "judges": {
+  "qwen3": {
+   "transferred": 65,
+   "step_parsed": 65,
+   "adjacent": 60,
+   "next": 51,
+   "previous": 9,
+   "adjacent_percent": 92.3
+  },
+  "deepseek": {
+   "transferred": 74,
+   "step_parsed": 74,
+   "adjacent": 67,
+   "next": 67,
+   "previous": 0,
+   "adjacent_percent": 90.5
+  },
+  "gpt6luna": {
+   "transferred": 78,
+   "step_parsed": 78,
+   "adjacent": 74,
+   "next": 72,
+   "previous": 2,
+   "adjacent_percent": 94.9
+  },
+  "opus55": {
+   "transferred": 106,
+   "step_parsed": 106,
+   "adjacent": 95,
+   "next": 93,
+   "previous": 2,
+   "adjacent_percent": 89.6
+  },
+  "gemini31": {
+   "transferred": 92,
+   "step_parsed": 92,
+   "adjacent": 81,
+   "next": 71,
+   "previous": 10,
+   "adjacent_percent": 88.0
+  },
+  "haiku55": {
+   "transferred": 110,
+   "step_parsed": 110,
+   "adjacent": 92,
+   "next": 81,
+   "previous": 11,
+   "adjacent_percent": 83.6
+  },
+  "fable51": {
+   "transferred": 88,
+   "step_parsed": 88,
+   "adjacent": 82,
+   "next": 78,
+   "previous": 4,
+   "adjacent_percent": 93.2
+  },
+  "astra": {
+   "transferred": 82,
+   "step_parsed": 82,
+   "adjacent": 76,
+   "next": 75,
+   "previous": 1,
+   "adjacent_percent": 92.7
+  },
+  "sol": {
+   "transferred": 79,
+   "step_parsed": 79,
+   "adjacent": 74,
+   "next": 73,
+   "previous": 1,
+   "adjacent_percent": 93.7
+  }
+ }
+}

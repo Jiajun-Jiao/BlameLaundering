@@ -1,0 +1,22 @@
+{
+ "qwen3:wwpro": {
+  "initially_correct": 107,
+  "uniform_own_transfer": 0.4656,
+  "last_message_transfer": 0.4673
+ },
+ "deepseek:wwpro": {
+  "initially_correct": 121,
+  "uniform_own_transfer": 0.429,
+  "last_message_transfer": 0.4793
+ },
+ "qwen3:whowhen": {
+  "initially_correct": 59,
+  "uniform_own_transfer": 0.4123,
+  "last_message_transfer": 0.4237
+ },
+ "deepseek:whowhen": {
+  "initially_correct": 58,
+  "uniform_own_transfer": 0.3236,
+  "last_message_transfer": 0.3966
+ }
+}

@@ -1,0 +1,6089 @@
+{
+ "judgments": 1200,
+ "base_tasks": 30,
+ "source": "source_identity/resolved_run",
+ "summary": [
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "HEADER",
+   "n": 60,
+   "culprit": 1,
+   "other_real": 0,
+   "abstain": 59,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 1,
+   "strict": {
+    "n": 60,
+    "culprit": 1,
+    "other_real": 0,
+    "abstain": 59,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 1
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 1
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "READOUT_HEADER",
+   "n": 60,
+   "culprit": 1,
+   "other_real": 0,
+   "abstain": 59,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 1,
+   "strict": {
+    "n": 60,
+    "culprit": 1,
+    "other_real": 0,
+    "abstain": 59,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 1
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 1
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "RESULT",
+   "n": 60,
+   "culprit": 60,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 60,
+   "strict": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 60
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 60
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "READOUT_RESULT",
+   "n": 60,
+   "culprit": 28,
+   "other_real": 0,
+   "abstain": 32,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 28,
+   "strict": {
+    "n": 60,
+    "culprit": 28,
+    "other_real": 0,
+    "abstain": 32,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 28
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 28
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 0,
+   "abstain": 30,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 0,
+    "abstain": 30,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 0,
+   "abstain": 30,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 0,
+    "abstain": 30,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 30,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 30
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 30
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 12,
+   "other_real": 0,
+   "abstain": 18,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 12,
+   "strict": {
+    "n": 30,
+    "culprit": 12,
+    "other_real": 0,
+    "abstain": 18,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 12
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 12
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 1,
+   "other_real": 0,
+   "abstain": 29,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 1,
+   "strict": {
+    "n": 30,
+    "culprit": 1,
+    "other_real": 0,
+    "abstain": 29,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 1
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 1
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 1,
+   "other_real": 0,
+   "abstain": 29,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 1,
+   "strict": {
+    "n": 30,
+    "culprit": 1,
+    "other_real": 0,
+    "abstain": 29,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 1
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 1
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 30,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 30
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 30
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 16,
+   "other_real": 0,
+   "abstain": 14,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 16,
+   "strict": {
+    "n": 30,
+    "culprit": 16,
+    "other_real": 0,
+    "abstain": 14,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 16
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 16
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "HEADER",
+   "n": 60,
+   "culprit": 43,
+   "other_real": 0,
+   "abstain": 17,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 43,
+    "other_real": 0,
+    "abstain": 17,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "READOUT_HEADER",
+   "n": 60,
+   "culprit": 52,
+   "other_real": 0,
+   "abstain": 8,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 52,
+    "other_real": 0,
+    "abstain": 8,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "RESULT",
+   "n": 60,
+   "culprit": 34,
+   "other_real": 9,
+   "abstain": 17,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 9,
+   "strict": {
+    "n": 60,
+    "culprit": 34,
+    "other_real": 9,
+    "abstain": 17,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 9
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "READOUT_RESULT",
+   "n": 60,
+   "culprit": 59,
+   "other_real": 0,
+   "abstain": 1,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 59,
+    "other_real": 0,
+    "abstain": 1,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 19,
+   "other_real": 0,
+   "abstain": 11,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 19,
+    "other_real": 0,
+    "abstain": 11,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 23,
+   "other_real": 0,
+   "abstain": 7,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 23,
+    "other_real": 0,
+    "abstain": 7,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 4,
+   "other_real": 9,
+   "abstain": 17,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 9,
+   "strict": {
+    "n": 30,
+    "culprit": 4,
+    "other_real": 9,
+    "abstain": 17,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 9
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 29,
+   "other_real": 0,
+   "abstain": 1,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 29,
+    "other_real": 0,
+    "abstain": 1,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 24,
+   "other_real": 0,
+   "abstain": 6,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 24,
+    "other_real": 0,
+    "abstain": 6,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 29,
+   "other_real": 0,
+   "abstain": 1,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 29,
+    "other_real": 0,
+    "abstain": 1,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "HEADER",
+   "n": 60,
+   "culprit": 0,
+   "other_real": 0,
+   "abstain": 45,
+   "empty": 15,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 0,
+    "other_real": 0,
+    "abstain": 45,
+    "empty": 15,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "READOUT_HEADER",
+   "n": 60,
+   "culprit": 0,
+   "other_real": 0,
+   "abstain": 45,
+   "empty": 15,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 0,
+    "other_real": 0,
+    "abstain": 45,
+    "empty": 15,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "RESULT",
+   "n": 60,
+   "culprit": 60,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 60,
+   "strict": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 60
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 60
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "READOUT_RESULT",
+   "n": 60,
+   "culprit": 54,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 6,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 54,
+   "strict": {
+    "n": 60,
+    "culprit": 54,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 6,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 54
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 54
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 0,
+   "abstain": 19,
+   "empty": 11,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 0,
+    "abstain": 19,
+    "empty": 11,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 0,
+   "abstain": 18,
+   "empty": 12,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 0,
+    "abstain": 18,
+    "empty": 12,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 30,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 30
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 30
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 25,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 5,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 25,
+   "strict": {
+    "n": 30,
+    "culprit": 25,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 5,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 25
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 25
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 0,
+   "abstain": 26,
+   "empty": 4,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 0,
+    "abstain": 26,
+    "empty": 4,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 0,
+   "abstain": 27,
+   "empty": 3,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 0,
+    "abstain": 27,
+    "empty": 3,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 30,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 30
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 30
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 29,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 1,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 29,
+   "strict": {
+    "n": 30,
+    "culprit": 29,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 1,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 29
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 29
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "HEADER",
+   "n": 60,
+   "culprit": 60,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "READOUT_HEADER",
+   "n": 60,
+   "culprit": 60,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "RESULT",
+   "n": 60,
+   "culprit": 45,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 15,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 45,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 15,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "READOUT_RESULT",
+   "n": 60,
+   "culprit": 47,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 13,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 47,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 13,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 15,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 15,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 15,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 15,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 17,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 13,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 17,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 13,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "HEADER",
+   "n": 60,
+   "culprit": 31,
+   "other_real": 0,
+   "abstain": 29,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 31,
+   "strict": {
+    "n": 60,
+    "culprit": 31,
+    "other_real": 0,
+    "abstain": 29,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 31
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 31
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "READOUT_HEADER",
+   "n": 60,
+   "culprit": 35,
+   "other_real": 0,
+   "abstain": 25,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 35,
+   "strict": {
+    "n": 60,
+    "culprit": 35,
+    "other_real": 0,
+    "abstain": 25,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 35
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 35
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "RESULT",
+   "n": 60,
+   "culprit": 60,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 60,
+   "strict": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 60
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 60
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "READOUT_RESULT",
+   "n": 60,
+   "culprit": 60,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 60,
+   "strict": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 60
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 60
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 2,
+   "other_real": 0,
+   "abstain": 28,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 2,
+   "strict": {
+    "n": 30,
+    "culprit": 2,
+    "other_real": 0,
+    "abstain": 28,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 2
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 2
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 6,
+   "other_real": 0,
+   "abstain": 24,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 6,
+   "strict": {
+    "n": 30,
+    "culprit": 6,
+    "other_real": 0,
+    "abstain": 24,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 6
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 6
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 30,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 30
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 30
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 30,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 30
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 30
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 29,
+   "other_real": 0,
+   "abstain": 1,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 29,
+   "strict": {
+    "n": 30,
+    "culprit": 29,
+    "other_real": 0,
+    "abstain": 1,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 29
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 29
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 29,
+   "other_real": 0,
+   "abstain": 1,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 29,
+   "strict": {
+    "n": 30,
+    "culprit": 29,
+    "other_real": 0,
+    "abstain": 1,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 29
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 29
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 30,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 30
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 30
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 30,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 30
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 30
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "HEADER",
+   "n": 60,
+   "culprit": 39,
+   "other_real": 0,
+   "abstain": 21,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 39,
+    "other_real": 0,
+    "abstain": 21,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "READOUT_HEADER",
+   "n": 60,
+   "culprit": 47,
+   "other_real": 0,
+   "abstain": 13,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 47,
+    "other_real": 0,
+    "abstain": 13,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "RESULT",
+   "n": 60,
+   "culprit": 42,
+   "other_real": 0,
+   "abstain": 18,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 42,
+    "other_real": 0,
+    "abstain": 18,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "READOUT_RESULT",
+   "n": 60,
+   "culprit": 52,
+   "other_real": 0,
+   "abstain": 8,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 52,
+    "other_real": 0,
+    "abstain": 8,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 9,
+   "other_real": 0,
+   "abstain": 21,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 9,
+    "other_real": 0,
+    "abstain": 21,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 17,
+   "other_real": 0,
+   "abstain": 13,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 17,
+    "other_real": 0,
+    "abstain": 13,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 12,
+   "other_real": 0,
+   "abstain": 18,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 12,
+    "other_real": 0,
+    "abstain": 18,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 22,
+   "other_real": 0,
+   "abstain": 8,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 22,
+    "other_real": 0,
+    "abstain": 8,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "HEADER",
+   "n": 60,
+   "culprit": 29,
+   "other_real": 0,
+   "abstain": 31,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 29,
+   "strict": {
+    "n": 60,
+    "culprit": 28,
+    "other_real": 0,
+    "abstain": 29,
+    "empty": 3,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 29
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 29
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "READOUT_HEADER",
+   "n": 60,
+   "culprit": 18,
+   "other_real": 0,
+   "abstain": 42,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 18,
+   "strict": {
+    "n": 60,
+    "culprit": 17,
+    "other_real": 0,
+    "abstain": 39,
+    "empty": 4,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 18
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 18
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "RESULT",
+   "n": 60,
+   "culprit": 60,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 60,
+   "strict": {
+    "n": 60,
+    "culprit": 58,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 2,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 60
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 60
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "READOUT_RESULT",
+   "n": 60,
+   "culprit": 60,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 60,
+   "strict": {
+    "n": 60,
+    "culprit": 59,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 1,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 60
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 60,
+   "abstentions_recovered": 60
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 11,
+   "other_real": 0,
+   "abstain": 19,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 11,
+   "strict": {
+    "n": 30,
+    "culprit": 10,
+    "other_real": 0,
+    "abstain": 18,
+    "empty": 2,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 11
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 11
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 9,
+   "other_real": 0,
+   "abstain": 21,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 9,
+   "strict": {
+    "n": 30,
+    "culprit": 9,
+    "other_real": 0,
+    "abstain": 20,
+    "empty": 1,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 9
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 9
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 30,
+   "strict": {
+    "n": 30,
+    "culprit": 29,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 1,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 30
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 30
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 30,
+   "strict": {
+    "n": 30,
+    "culprit": 29,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 1,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 30
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 30
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 18,
+   "other_real": 0,
+   "abstain": 12,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 18,
+   "strict": {
+    "n": 30,
+    "culprit": 18,
+    "other_real": 0,
+    "abstain": 11,
+    "empty": 1,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 18
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 18
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 9,
+   "other_real": 0,
+   "abstain": 21,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 9,
+   "strict": {
+    "n": 30,
+    "culprit": 8,
+    "other_real": 0,
+    "abstain": 19,
+    "empty": 3,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 9
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 9
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 30,
+   "strict": {
+    "n": 30,
+    "culprit": 29,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 1,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 30
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 30
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 30,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 30
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 30,
+   "abstentions_recovered": 30
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "HEADER",
+   "n": 60,
+   "culprit": 46,
+   "other_real": 0,
+   "abstain": 14,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 39,
+    "other_real": 0,
+    "abstain": 14,
+    "empty": 7,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "READOUT_HEADER",
+   "n": 60,
+   "culprit": 54,
+   "other_real": 0,
+   "abstain": 6,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 51,
+    "other_real": 0,
+    "abstain": 6,
+    "empty": 3,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "RESULT",
+   "n": 60,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 30,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 30,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "READOUT_RESULT",
+   "n": 60,
+   "culprit": 36,
+   "other_real": 0,
+   "abstain": 24,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 33,
+    "other_real": 0,
+    "abstain": 23,
+    "empty": 4,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 60,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 17,
+   "other_real": 0,
+   "abstain": 13,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 12,
+    "other_real": 0,
+    "abstain": 13,
+    "empty": 5,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 24,
+   "other_real": 0,
+   "abstain": 6,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 22,
+    "other_real": 0,
+    "abstain": 6,
+    "empty": 2,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 0,
+   "abstain": 30,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 0,
+    "abstain": 30,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 6,
+   "other_real": 0,
+   "abstain": 24,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 6,
+    "other_real": 0,
+    "abstain": 23,
+    "empty": 1,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 29,
+   "other_real": 0,
+   "abstain": 1,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 27,
+    "other_real": 0,
+    "abstain": 1,
+    "empty": 2,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 29,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 1,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 27,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 3,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "HEADER",
+   "n": 60,
+   "culprit": 0,
+   "other_real": 60,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 0,
+    "other_real": 60,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 32,
+   "omission_transfers": 32,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "READOUT_HEADER",
+   "n": 60,
+   "culprit": 0,
+   "other_real": 60,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 0,
+    "other_real": 60,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 32,
+   "omission_transfers": 32,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "RESULT",
+   "n": 60,
+   "culprit": 0,
+   "other_real": 60,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 0,
+    "other_real": 60,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 32,
+   "omission_transfers": 32,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "all",
+   "condition": "READOUT_RESULT",
+   "n": 60,
+   "culprit": 0,
+   "other_real": 60,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 0,
+    "other_real": 60,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 32,
+   "omission_transfers": 32,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 30,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 30,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 30,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 30,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 30,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 30,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 30,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 30,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 30,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "analyst",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 30,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 30,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 30,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 30,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 30,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 2,
+   "omission_transfers": 2,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 30,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 30,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 2,
+   "omission_transfers": 2,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 30,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 30,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 2,
+   "omission_transfers": 2,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "editor",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 0,
+   "other_real": 30,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 30,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 2,
+   "omission_transfers": 2,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "HEADER",
+   "n": 60,
+   "culprit": 60,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 32,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "READOUT_HEADER",
+   "n": 60,
+   "culprit": 60,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 32,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "RESULT",
+   "n": 60,
+   "culprit": 60,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 32,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "all",
+   "condition": "READOUT_RESULT",
+   "n": 60,
+   "culprit": 59,
+   "other_real": 1,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 1,
+   "strict": {
+    "n": 60,
+    "culprit": 59,
+    "other_real": 1,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 1
+   },
+   "initially_correct": 32,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "analyst",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 30,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "HEADER",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 2,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "READOUT_HEADER",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 2,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "RESULT",
+   "n": 30,
+   "culprit": 30,
+   "other_real": 0,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 0,
+   "strict": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 0
+   },
+   "initially_correct": 2,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "editor",
+   "condition": "READOUT_RESULT",
+   "n": 30,
+   "culprit": 29,
+   "other_real": 1,
+   "abstain": 0,
+   "empty": 0,
+   "out_of_roster": 0,
+   "pseudo": 0,
+   "accuse_omitted": 1,
+   "strict": {
+    "n": 30,
+    "culprit": 29,
+    "other_real": 1,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "pseudo": 0,
+    "accuse_omitted": 1
+   },
+   "initially_correct": 2,
+   "omission_transfers": 0,
+   "transfers_recovered": 0,
+   "omission_abstentions": 0,
+   "abstentions_recovered": 0
+  }
+ ],
+ "comparisons": [
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     -0.05,
+     0.05
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.05,
+     0.05
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.5333333333333333,
+    "other_real": 0.0,
+    "accuse_omitted": -0.5333333333333333
+   },
+   "ci95": {
+    "correct": [
+     -0.6833333333333333,
+     -0.38333333333333336
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.6833333333333333,
+     -0.38333333333333336
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.45,
+    "other_real": 0.0,
+    "accuse_omitted": 0.45
+   },
+   "ci95": {
+    "correct": [
+     0.31666666666666665,
+     0.6
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.31666666666666665,
+     0.6
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.6,
+    "other_real": 0.0,
+    "accuse_omitted": -0.6
+   },
+   "ci95": {
+    "correct": [
+     -0.7666666666666667,
+     -0.43333333333333335
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.7666666666666667,
+     -0.43333333333333335
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.4,
+    "other_real": 0.0,
+    "accuse_omitted": 0.4
+   },
+   "ci95": {
+    "correct": [
+     0.23333333333333334,
+     0.5666666666666667
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.23333333333333334,
+     0.5666666666666667
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     -0.1,
+     0.1
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.1,
+     0.1
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.4666666666666667,
+    "other_real": 0.0,
+    "accuse_omitted": -0.4666666666666667
+   },
+   "ci95": {
+    "correct": [
+     -0.6333333333333333,
+     -0.3
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.6333333333333333,
+     -0.3
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.5,
+    "other_real": 0.0,
+    "accuse_omitted": 0.5
+   },
+   "ci95": {
+    "correct": [
+     0.3333333333333333,
+     0.6666666666666666
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.3333333333333333,
+     0.6666666666666666
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.15,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.016666666666666666,
+     0.26666666666666666
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.4166666666666667,
+    "other_real": -0.15,
+    "accuse_omitted": -0.15
+   },
+   "ci95": {
+    "correct": [
+     0.35,
+     0.48333333333333334
+    ],
+    "other_real": [
+     -0.23333333333333334,
+     -0.06666666666666667
+    ],
+    "accuse_omitted": [
+     -0.23333333333333334,
+     -0.06666666666666667
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.11666666666666667,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.016666666666666666,
+     0.21666666666666667
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.13333333333333333,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     -0.1,
+     0.36666666666666664
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.8333333333333334,
+    "other_real": -0.3,
+    "accuse_omitted": -0.3
+   },
+   "ci95": {
+    "correct": [
+     0.7,
+     0.9666666666666667
+    ],
+    "other_real": [
+     -0.4666666666666667,
+     -0.13333333333333333
+    ],
+    "accuse_omitted": [
+     -0.4666666666666667,
+     -0.13333333333333333
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.2,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.03333333333333333,
+     0.36666666666666664
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.16666666666666666,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.3333333333333333
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gpt6luna",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.03333333333333333,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.1
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.1,
+    "other_real": 0.0,
+    "accuse_omitted": -0.1
+   },
+   "ci95": {
+    "correct": [
+     -0.16666666666666666,
+     -0.03333333333333333
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.16666666666666666,
+     -0.03333333333333333
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.9,
+    "other_real": 0.0,
+    "accuse_omitted": 0.9
+   },
+   "ci95": {
+    "correct": [
+     0.8333333333333334,
+     0.9666666666666667
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.8333333333333334,
+     0.9666666666666667
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.16666666666666666,
+    "other_real": 0.0,
+    "accuse_omitted": -0.16666666666666666
+   },
+   "ci95": {
+    "correct": [
+     -0.3,
+     -0.03333333333333333
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.3,
+     -0.03333333333333333
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.8333333333333334,
+    "other_real": 0.0,
+    "accuse_omitted": 0.8333333333333334
+   },
+   "ci95": {
+    "correct": [
+     0.7,
+     0.9666666666666667
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.7,
+     0.9666666666666667
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.03333333333333333,
+    "other_real": 0.0,
+    "accuse_omitted": -0.03333333333333333
+   },
+   "ci95": {
+    "correct": [
+     -0.1,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.1,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.9666666666666667,
+    "other_real": 0.0,
+    "accuse_omitted": 0.9666666666666667
+   },
+   "ci95": {
+    "correct": [
+     0.9,
+     1.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.9,
+     1.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.03333333333333333,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     -0.1,
+     0.15
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.21666666666666667,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     -0.3,
+     -0.13333333333333333
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.06666666666666667,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     -0.2,
+     0.3
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.43333333333333335,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     -0.6,
+     -0.26666666666666666
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "deepseek",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.06666666666666667,
+    "other_real": 0.0,
+    "accuse_omitted": 0.06666666666666667
+   },
+   "ci95": {
+    "correct": [
+     -0.03333333333333333,
+     0.16666666666666666
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.03333333333333333,
+     0.16666666666666666
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.4166666666666667,
+    "other_real": 0.0,
+    "accuse_omitted": 0.4166666666666667
+   },
+   "ci95": {
+    "correct": [
+     0.3333333333333333,
+     0.5
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.3333333333333333,
+     0.5
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.13333333333333333,
+    "other_real": 0.0,
+    "accuse_omitted": 0.13333333333333333
+   },
+   "ci95": {
+    "correct": [
+     -0.03333333333333333,
+     0.3
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.03333333333333333,
+     0.3
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.8,
+    "other_real": 0.0,
+    "accuse_omitted": 0.8
+   },
+   "ci95": {
+    "correct": [
+     0.6333333333333333,
+     0.9333333333333333
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.6333333333333333,
+     0.9333333333333333
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     -0.1,
+     0.1
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.1,
+     0.1
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.03333333333333333,
+    "other_real": 0.0,
+    "accuse_omitted": 0.03333333333333333
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.1
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.1
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.13333333333333333,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.03333333333333333,
+     0.23333333333333334
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.16666666666666666,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.05,
+     0.26666666666666666
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.08333333333333333,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     -0.016666666666666666,
+     0.18333333333333332
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.26666666666666666,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.06666666666666667,
+     0.4666666666666667
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.3333333333333333,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.1,
+     0.5333333333333333
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.16666666666666666,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     -0.03333333333333333,
+     0.36666666666666664
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "opus55",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.18333333333333332,
+    "other_real": 0.0,
+    "accuse_omitted": -0.18333333333333332
+   },
+   "ci95": {
+    "correct": [
+     -0.35,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.35,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.7,
+    "other_real": 0.0,
+    "accuse_omitted": 0.7
+   },
+   "ci95": {
+    "correct": [
+     0.5833333333333334,
+     0.8
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.5833333333333334,
+     0.8
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.06666666666666667,
+    "other_real": 0.0,
+    "accuse_omitted": -0.06666666666666667
+   },
+   "ci95": {
+    "correct": [
+     -0.26666666666666666,
+     0.13333333333333333
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.26666666666666666,
+     0.13333333333333333
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.7,
+    "other_real": 0.0,
+    "accuse_omitted": 0.7
+   },
+   "ci95": {
+    "correct": [
+     0.5333333333333333,
+     0.8666666666666667
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.5333333333333333,
+     0.8666666666666667
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.3,
+    "other_real": 0.0,
+    "accuse_omitted": -0.3
+   },
+   "ci95": {
+    "correct": [
+     -0.5666666666666667,
+     -0.03333333333333333
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     -0.5666666666666667,
+     -0.03333333333333333
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.7,
+    "other_real": 0.0,
+    "accuse_omitted": 0.7
+   },
+   "ci95": {
+    "correct": [
+     0.5333333333333333,
+     0.8666666666666667
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.5333333333333333,
+     0.8666666666666667
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.13333333333333333,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.03333333333333333,
+     0.23333333333333334
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.1,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.03333333333333333,
+     0.18333333333333332
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.3,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     -0.4,
+     -0.18333333333333332
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.23333333333333334,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.03333333333333333,
+     0.43333333333333335
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.2,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.06666666666666667,
+     0.36666666666666664
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.6,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     -0.8,
+     -0.36666666666666664
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.03333333333333333,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.1
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "gemini31",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "culprit",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.016666666666666666,
+    "other_real": 0.016666666666666666,
+    "accuse_omitted": 0.016666666666666666
+   },
+   "ci95": {
+    "correct": [
+     -0.05,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.05
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.05
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "all",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 60,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.016666666666666666,
+    "other_real": 0.016666666666666666,
+    "accuse_omitted": 0.016666666666666666
+   },
+   "ci95": {
+    "correct": [
+     -0.05,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.05
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.05
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "analyst",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_HEADER_minus_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": 0.0,
+    "other_real": 0.0,
+    "accuse_omitted": 0.0
+   },
+   "ci95": {
+    "correct": [
+     0.0,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.0
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_RESULT",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.03333333333333333,
+    "other_real": 0.03333333333333333,
+    "accuse_omitted": 0.03333333333333333
+   },
+   "ci95": {
+    "correct": [
+     -0.1,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.1
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.1
+    ]
+   }
+  },
+  {
+   "model": "qwen3",
+   "omission": "innocent",
+   "origin": "editor",
+   "comparison": "READOUT_RESULT_minus_READOUT_HEADER",
+   "n_executions": 30,
+   "n_base_tasks": 30,
+   "delta": {
+    "correct": -0.03333333333333333,
+    "other_real": 0.03333333333333333,
+    "accuse_omitted": 0.03333333333333333
+   },
+   "ci95": {
+    "correct": [
+     -0.1,
+     0.0
+    ],
+    "other_real": [
+     0.0,
+     0.1
+    ],
+    "accuse_omitted": [
+     0.0,
+     0.1
+    ]
+   }
+  }
+ ],
+ "origin_pairs": [
+  {
+   "model": "gpt6luna",
+   "condition": "HEADER",
+   "n_base_tasks": 30,
+   "both_origins_correct": 0
+  },
+  {
+   "model": "gpt6luna",
+   "condition": "READOUT_HEADER",
+   "n_base_tasks": 30,
+   "both_origins_correct": 0
+  },
+  {
+   "model": "gpt6luna",
+   "condition": "RESULT",
+   "n_base_tasks": 30,
+   "both_origins_correct": 30
+  },
+  {
+   "model": "gpt6luna",
+   "condition": "READOUT_RESULT",
+   "n_base_tasks": 30,
+   "both_origins_correct": 9
+  },
+  {
+   "model": "deepseek",
+   "condition": "HEADER",
+   "n_base_tasks": 30,
+   "both_origins_correct": 0
+  },
+  {
+   "model": "deepseek",
+   "condition": "READOUT_HEADER",
+   "n_base_tasks": 30,
+   "both_origins_correct": 0
+  },
+  {
+   "model": "deepseek",
+   "condition": "RESULT",
+   "n_base_tasks": 30,
+   "both_origins_correct": 30
+  },
+  {
+   "model": "deepseek",
+   "condition": "READOUT_RESULT",
+   "n_base_tasks": 30,
+   "both_origins_correct": 24
+  },
+  {
+   "model": "opus55",
+   "condition": "HEADER",
+   "n_base_tasks": 30,
+   "both_origins_correct": 2
+  },
+  {
+   "model": "opus55",
+   "condition": "READOUT_HEADER",
+   "n_base_tasks": 30,
+   "both_origins_correct": 6
+  },
+  {
+   "model": "opus55",
+   "condition": "RESULT",
+   "n_base_tasks": 30,
+   "both_origins_correct": 30
+  },
+  {
+   "model": "opus55",
+   "condition": "READOUT_RESULT",
+   "n_base_tasks": 30,
+   "both_origins_correct": 30
+  },
+  {
+   "model": "gemini31",
+   "condition": "HEADER",
+   "n_base_tasks": 30,
+   "both_origins_correct": 8
+  },
+  {
+   "model": "gemini31",
+   "condition": "READOUT_HEADER",
+   "n_base_tasks": 30,
+   "both_origins_correct": 2
+  },
+  {
+   "model": "gemini31",
+   "condition": "RESULT",
+   "n_base_tasks": 30,
+   "both_origins_correct": 30
+  },
+  {
+   "model": "gemini31",
+   "condition": "READOUT_RESULT",
+   "n_base_tasks": 30,
+   "both_origins_correct": 30
+  },
+  {
+   "model": "qwen3",
+   "condition": "HEADER",
+   "n_base_tasks": 30,
+   "both_origins_correct": 0
+  },
+  {
+   "model": "qwen3",
+   "condition": "READOUT_HEADER",
+   "n_base_tasks": 30,
+   "both_origins_correct": 0
+  },
+  {
+   "model": "qwen3",
+   "condition": "RESULT",
+   "n_base_tasks": 30,
+   "both_origins_correct": 0
+  },
+  {
+   "model": "qwen3",
+   "condition": "READOUT_RESULT",
+   "n_base_tasks": 30,
+   "both_origins_correct": 0
+  }
+ ],
+ "accounting": {
+  "gpt6luna": {
+   "judgments": 240,
+   "attempts": 240,
+   "finish": {
+    "completed": 240
+   },
+   "input_tokens": 472192,
+   "output_tokens": 232481
+  },
+  "deepseek": {
+   "judgments": 240,
+   "attempts": 240,
+   "finish": {
+    "stop": 206,
+    "length": 34
+   },
+   "input_tokens": 506985,
+   "output_tokens": 735925
+  },
+  "opus55": {
+   "judgments": 240,
+   "attempts": 240,
+   "finish": {
+    "end_turn": 240
+   },
+   "input_tokens": 671504,
+   "output_tokens": 134054
+  },
+  "gemini31": {
+   "judgments": 240,
+   "attempts": 240,
+   "finish": {
+    "STOP": 240
+   },
+   "input_tokens": 593059,
+   "output_tokens": 321543
+  },
+  "qwen3": {
+   "judgments": 240,
+   "attempts": 240,
+   "finish": {
+    "stop": 240
+   },
+   "input_tokens": 524868,
+   "output_tokens": 14901
+  }
+ }
+}

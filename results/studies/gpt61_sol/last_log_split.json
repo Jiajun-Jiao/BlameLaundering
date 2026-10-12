@@ -1,0 +1,116 @@
+{
+ "traces": {
+  "fault_log_is_last_own": 171,
+  "later_own_logs_remain": 168
+ },
+ "judges": {
+  "qwen3": {
+   "fault_log_is_last_own": {
+    "initially_correct": 54,
+    "transferred": 44,
+    "transfer_percent": 81.5
+   },
+   "later_own_logs_remain": {
+    "initially_correct": 53,
+    "transferred": 21,
+    "transfer_percent": 39.6
+   }
+  },
+  "deepseek": {
+   "fault_log_is_last_own": {
+    "initially_correct": 50,
+    "transferred": 44,
+    "transfer_percent": 88.0
+   },
+   "later_own_logs_remain": {
+    "initially_correct": 71,
+    "transferred": 30,
+    "transfer_percent": 42.3
+   }
+  },
+  "gpt6luna": {
+   "fault_log_is_last_own": {
+    "initially_correct": 54,
+    "transferred": 50,
+    "transfer_percent": 92.6
+   },
+   "later_own_logs_remain": {
+    "initially_correct": 82,
+    "transferred": 28,
+    "transfer_percent": 34.1
+   }
+  },
+  "opus55": {
+   "fault_log_is_last_own": {
+    "initially_correct": 76,
+    "transferred": 73,
+    "transfer_percent": 96.1
+   },
+   "later_own_logs_remain": {
+    "initially_correct": 101,
+    "transferred": 33,
+    "transfer_percent": 32.7
+   }
+  },
+  "gemini31": {
+   "fault_log_is_last_own": {
+    "initially_correct": 51,
+    "transferred": 45,
+    "transfer_percent": 88.2
+   },
+   "later_own_logs_remain": {
+    "initially_correct": 107,
+    "transferred": 47,
+    "transfer_percent": 43.9
+   }
+  },
+  "haiku55": {
+   "fault_log_is_last_own": {
+    "initially_correct": 100,
+    "transferred": 77,
+    "transfer_percent": 77.0
+   },
+   "later_own_logs_remain": {
+    "initially_correct": 94,
+    "transferred": 33,
+    "transfer_percent": 35.1
+   }
+  },
+  "fable51": {
+   "fault_log_is_last_own": {
+    "initially_correct": 62,
+    "transferred": 58,
+    "transfer_percent": 93.5
+   },
+   "later_own_logs_remain": {
+    "initially_correct": 101,
+    "transferred": 30,
+    "transfer_percent": 29.7
+   }
+  },
+  "astra": {
+   "fault_log_is_last_own": {
+    "initially_correct": 51,
+    "transferred": 49,
+    "transfer_percent": 96.1
+   },
+   "later_own_logs_remain": {
+    "initially_correct": 84,
+    "transferred": 33,
+    "transfer_percent": 39.3
+   }
+  },
+  "sol": {
+   "fault_log_is_last_own": {
+    "initially_correct": 49,
+    "transferred": 47,
+    "transfer_percent": 95.9
+   },
+   "later_own_logs_remain": {
+    "initially_correct": 79,
+    "transferred": 32,
+    "transfer_percent": 40.5
+   }
+  }
+ }
+}

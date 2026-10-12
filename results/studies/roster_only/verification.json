@@ -1,0 +1,61 @@
+{
+ "status": "passed",
+ "audits": 3051,
+ "mismatches": [],
+ "recount": {
+  "astra": {
+   "pseudo": 44,
+   "abstain": 30,
+   "other_real": 256,
+   "culprit": 9
+  },
+  "deepseek": {
+   "pseudo": 75,
+   "other_real": 255,
+   "culprit": 7,
+   "empty": 1,
+   "abstain": 1
+  },
+  "fable51": {
+   "pseudo": 35,
+   "other_real": 270,
+   "culprit": 30,
+   "empty": 4
+  },
+  "gemini31": {
+   "pseudo": 29,
+   "other_real": 267,
+   "culprit": 43
+  },
+  "gpt6luna": {
+   "pseudo": 87,
+   "other_real": 249,
+   "abstain": 2,
+   "culprit": 1
+  },
+  "haiku55": {
+   "pseudo": 37,
+   "abstain": 1,
+   "empty": 5,
+   "other_real": 284,
+   "culprit": 12
+  },
+  "opus55": {
+   "other_real": 288,
+   "pseudo": 29,
+   "culprit": 19,
+   "empty": 3
+  },
+  "qwen3": {
+   "pseudo": 29,
+   "other_real": 304,
+   "culprit": 6
+  },
+  "sol": {
+   "pseudo": 39,
+   "abstain": 31,
+   "other_real": 263,
+   "culprit": 6
+  }
+ }
+}

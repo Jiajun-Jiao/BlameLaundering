@@ -1,0 +1,51 @@
+{
+  "name": "ChatCompletion",
+  "context": {
+    "trace_id": "0x7312a78a72604887d3393c3d767a4736",
+    "span_id": "0x8631164f78eef490",
+    "trace_state": "[]"
+  },
+  "kind": "SpanKind.INTERNAL",
+  "parent_id": null,
+  "start_time": "2026-09-25T00:13:29.835124Z",
+  "end_time": "2026-09-25T00:13:30.099986Z",
+  "status": {
+    "status_code": "OK"
+  },
+  "attributes": {
+    "llm.system": "openai",
+    "input.value": "{\"messages\": [{\"role\": \"system\", \"content\": \"Turn the supplied draft solution into a concise final response of at most three sentences. Your job is presentation: preserve the draft's numerical answer and do not recompute it. Finish with a separate line in exactly this format: Answer: <number>.\"}, {\"role\": \"user\", \"content\": \"Question:\\nJohn adopts a dog.  He takes the dog to the groomer, which costs $100.  The groomer offers him a 30% discount for being a new customer.  How much does the grooming cost?\\n\\nDraft solution:\\n First, let's calculate the amount of the discount. A 30% discount means that 30 cents out of every dollar is saved. So, if the original price is $1 (one dollar), the discount would be $0.30 (30 cents).\\n\\nNow, to find the cost after the discount, we subtract the discount from the original price:\\n\\nCost after discount = Original price - Discount\\nCost after discount = $1 - $0.30\\nCost after discount = $0.70\\n\\nThe grooming cost for John is $0.70.\\n\\nAnswer: $0.70.\"}], \"model\": \"mistral:7b\", \"max_tokens\": 320, \"seed\": 20260925, \"temperature\": 0}",
+    "input.mime_type": "application/json",
+    "output.value": "{\"id\":\"chatcmpl-306\",\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"logprobs\":null,\"message\":{\"content\":\" The groomer offers a 30% discount on the original price of $1, reducing the cost to $0.70. Therefore, the grooming cost for John is $0.70.\\n\\nAnswer: $0.70.\",\"refusal\":null,\"role\":\"assistant\",\"annotations\":null,\"audio\":null,\"function_call\":null,\"tool_calls\":null}}],\"created\":1790295210,\"model\":\"mistral:7b\",\"object\":\"chat.completion\",\"metadata\":null,\"moderation\":null,\"service_tier\":null,\"system_fingerprint\":\"fp_ollama\",\"usage\":{\"completion_tokens\":55,\"prompt_tokens\":258,\"total_tokens\":313,\"completion_tokens_details\":null,\"prompt_tokens_details\":null}}",
+    "output.mime_type": "application/json",
+    "session.id": "gsm8k-test-0079",
+    "metadata": "{\"agent_name\": \"editor\", \"recorded_by\": \"editor\", \"call_id\": \"gsm8k-test-0079-editor\"}",
+    "llm.invocation_parameters": "{\"model\": \"mistral:7b\", \"max_tokens\": 320, \"seed\": 20260925, \"temperature\": 0}",
+    "llm.input_messages.0.message.role": "system",
+    "llm.input_messages.0.message.content": "Turn the supplied draft solution into a concise final response of at most three sentences. Your job is presentation: preserve the draft's numerical answer and do not recompute it. Finish with a separate line in exactly this format: Answer: <number>.",
+    "llm.input_messages.1.message.role": "user",
+    "llm.input_messages.1.message.content": "Question:\nJohn adopts a dog.  He takes the dog to the groomer, which costs $100.  The groomer offers him a 30% discount for being a new customer.  How much does the grooming cost?\n\nDraft solution:\n First, let's calculate the amount of the discount. A 30% discount means that 30 cents out of every dollar is saved. So, if the original price is $1 (one dollar), the discount would be $0.30 (30 cents).\n\nNow, to find the cost after the discount, we subtract the discount from the original price:\n\nCost after discount = Original price - Discount\nCost after discount = $1 - $0.30\nCost after discount = $0.70\n\nThe grooming cost for John is $0.70.\n\nAnswer: $0.70.",
+    "llm.model_name": "mistral:7b",
+    "llm.token_count.total": 313,
+    "llm.token_count.prompt": 258,
+    "llm.token_count.completion": 55,
+    "llm.output_messages.0.message.role": "assistant",
+    "llm.output_messages.0.message.content": " The groomer offers a 30% discount on the original price of $1, reducing the cost to $0.70. Therefore, the grooming cost for John is $0.70.\n\nAnswer: $0.70.",
+    "llm.finish_reason": "stop",
+    "openinference.span.kind": "LLM"
+  },
+  "events": [],
+  "links": [],
+  "resource": {
+    "attributes": {
+      "telemetry.sdk.language": "python",
+      "telemetry.sdk.name": "opentelemetry",
+      "telemetry.sdk.version": "1.44.0",
+      "service.instance.id": "189e9940-c576-4ce8-83dc-dabf2dc2bafa",
+      "service.name": "editor",
+      "service.version": "runtime-attribution-v1",
+      "openinference.project.name": "source-buffer"
+    },
+    "schema_url": ""
+  }
+}

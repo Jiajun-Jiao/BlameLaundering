@@ -1,0 +1,24 @@
+{
+ "status": "verified",
+ "conditions": 3874,
+ "unique_requests": 3723,
+ "native_response_states": {
+  "completed": 3723
+ },
+ "condition_outcomes": {
+  "culprit": 2062,
+  "abstain": 1468,
+  "other_real": 336,
+  "pseudo": 8
+ },
+ "checks": [
+  "design prompts equal the stored request inputs",
+  "exact request settings",
+  "returned model identity",
+  "one returned answer per unique input",
+  "at most one transport retry",
+  "independent JSON decoder",
+  "independent outcome scorer",
+  "block statistics recomputed from the independently decoded rows"
+ ]
+}

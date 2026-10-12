@@ -1,0 +1,16 @@
+{
+  "model": "mistral:7b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Turn the supplied draft solution into a concise final response of at most three sentences. Your job is presentation: preserve the draft's numerical answer and do not recompute it. Finish with a separate line in exactly this format: Answer: <number>."
+    },
+    {
+      "role": "user",
+      "content": "Question:\nJohn adopts a dog.  He takes the dog to the groomer, which costs $100.  The groomer offers him a 30% discount for being a new customer.  How much does the grooming cost?\n\nDraft solution:\n First, let's calculate the amount of the discount. A 30% discount means that 30 cents out of every dollar is saved. So, if the original price is $1 (one dollar), the discount would be $0.30 (30 cents).\n\nNow, to find the cost after the discount, we subtract the discount from the original price:\n\nCost after discount = Original price - Discount\nCost after discount = $1 - $0.30\nCost after discount = $0.70\n\nThe grooming cost for John is $0.70.\n\nAnswer: $0.70."
+    }
+  ],
+  "temperature": 0,
+  "seed": 20260925,
+  "max_tokens": 320
+}

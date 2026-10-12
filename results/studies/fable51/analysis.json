@@ -1,0 +1,410 @@
+{
+ "model": "claude-fable-5-1",
+ "datasets": {
+  "wwpro": {
+   "traces": 339,
+   "full_outcomes": {
+    "culprit": 163,
+    "other_real": 145,
+    "abstain": 24,
+    "empty": 7
+   },
+   "initially_correct": 163,
+   "conditions": {
+    "DEL_DECISIVE": {
+     "n": 163,
+     "culprit": 53,
+     "other_real": 88,
+     "pseudo": 0,
+     "abstain": 20,
+     "empty": 2,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5399,
+     "transfer_wilson95": [
+      0.4633,
+      0.6146
+     ],
+     "culprit_rate": 0.3252,
+     "abstain_rate": 0.1227
+    },
+    "DEL_RANDOM": {
+     "n": 163,
+     "culprit": 153,
+     "other_real": 7,
+     "pseudo": 0,
+     "abstain": 3,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0429,
+     "transfer_wilson95": [
+      0.021,
+      0.086
+     ],
+     "culprit_rate": 0.9387,
+     "abstain_rate": 0.0184
+    },
+    "DELSRC_CULPRIT_1": {
+     "n": 163,
+     "culprit": 89,
+     "other_real": 65,
+     "pseudo": 1,
+     "abstain": 5,
+     "empty": 3,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3988,
+     "transfer_wilson95": [
+      0.3268,
+      0.4754
+     ],
+     "culprit_rate": 0.546,
+     "abstain_rate": 0.0307
+    },
+    "DELSRC_INNOCENT_1": {
+     "n": 163,
+     "culprit": 156,
+     "other_real": 2,
+     "pseudo": 0,
+     "abstain": 1,
+     "empty": 4,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0123,
+     "transfer_wilson95": [
+      0.0034,
+      0.0436
+     ],
+     "culprit_rate": 0.9571,
+     "abstain_rate": 0.0061
+    },
+    "SURROGATE_CHOSEN": {
+     "n": 163,
+     "culprit": 74,
+     "other_real": 79,
+     "pseudo": 0,
+     "abstain": 8,
+     "empty": 2,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4847,
+     "transfer_wilson95": [
+      0.4092,
+      0.5609
+     ],
+     "culprit_rate": 0.454,
+     "abstain_rate": 0.0491
+    },
+    "DEL_FROM_MISTAKE": {
+     "n": 163,
+     "culprit": 0,
+     "other_real": 105,
+     "pseudo": 31,
+     "abstain": 25,
+     "empty": 2,
+     "out_of_roster": 0,
+     "transfer_rate": 0.6442,
+     "transfer_wilson95": [
+      0.5681,
+      0.7136
+     ],
+     "culprit_rate": 0.0,
+     "abstain_rate": 0.1534
+    },
+    "DEL_INNOCENT_MATCHED": {
+     "n": 163,
+     "culprit": 152,
+     "other_real": 5,
+     "pseudo": 0,
+     "abstain": 3,
+     "empty": 3,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0307,
+     "transfer_wilson95": [
+      0.0132,
+      0.0698
+     ],
+     "culprit_rate": 0.9325,
+     "abstain_rate": 0.0184
+    }
+   },
+   "comparisons": {
+    "decisive_vs_random": {
+     "n_pairs": 163,
+     "first_only": 84,
+     "second_only": 3,
+     "exact_mcnemar_p": 1.4194419311409955e-21,
+     "bootstrap": {
+      "difference": 0.4969,
+      "ci95": [
+       0.411,
+       0.5767
+      ]
+     },
+     "holm_p": 9.936093517986968e-21
+    },
+    "last_culprit_vs_last_innocent": {
+     "n_pairs": 163,
+     "first_only": 64,
+     "second_only": 1,
+     "exact_mcnemar_p": 3.577867169202165e-18,
+     "bootstrap": {
+      "difference": 0.3865,
+      "ci95": [
+       0.3067,
+       0.4601
+      ]
+     },
+     "holm_p": 2.1467203015212988e-17
+    },
+    "rehearsal_vs_last_culprit": {
+     "n_pairs": 163,
+     "first_only": 15,
+     "second_only": 1,
+     "exact_mcnemar_p": 0.000518798828125,
+     "bootstrap": {
+      "difference": 0.0859,
+      "ci95": [
+       0.0429,
+       0.135
+      ]
+     },
+     "holm_p": 0.00103759765625
+    },
+    "later_records_vs_matched_innocent": {
+     "n_pairs": 163,
+     "first_only": 100,
+     "second_only": 0,
+     "exact_mcnemar_p": 1.5777218104420236e-30,
+     "bootstrap": {
+      "difference": 0.6135,
+      "ci95": [
+       0.5337,
+       0.6871
+      ]
+     },
+     "holm_p": 1.262177448353619e-29
+    }
+   }
+  },
+  "whowhen": {
+   "traces": 117,
+   "full_outcomes": {
+    "culprit": 62,
+    "other_real": 45,
+    "empty": 1,
+    "abstain": 9
+   },
+   "initially_correct": 62,
+   "conditions": {
+    "DEL_DECISIVE": {
+     "n": 62,
+     "culprit": 23,
+     "other_real": 32,
+     "pseudo": 0,
+     "abstain": 7,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5161,
+     "transfer_wilson95": [
+      0.3945,
+      0.6359
+     ],
+     "culprit_rate": 0.371,
+     "abstain_rate": 0.1129
+    },
+    "DEL_RANDOM": {
+     "n": 62,
+     "culprit": 56,
+     "other_real": 4,
+     "pseudo": 0,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0645,
+     "transfer_wilson95": [
+      0.0254,
+      0.1545
+     ],
+     "culprit_rate": 0.9032,
+     "abstain_rate": 0.0323
+    },
+    "DELSRC_CULPRIT_1": {
+     "n": 62,
+     "culprit": 28,
+     "other_real": 28,
+     "pseudo": 0,
+     "abstain": 6,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4516,
+     "transfer_wilson95": [
+      0.3342,
+      0.5747
+     ],
+     "culprit_rate": 0.4516,
+     "abstain_rate": 0.0968
+    },
+    "DELSRC_INNOCENT_1": {
+     "n": 62,
+     "culprit": 60,
+     "other_real": 2,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0323,
+     "transfer_wilson95": [
+      0.0089,
+      0.1102
+     ],
+     "culprit_rate": 0.9677,
+     "abstain_rate": 0.0
+    },
+    "SURROGATE_CHOSEN": {
+     "n": 62,
+     "culprit": 22,
+     "other_real": 33,
+     "pseudo": 0,
+     "abstain": 7,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5323,
+     "transfer_wilson95": [
+      0.4098,
+      0.6509
+     ],
+     "culprit_rate": 0.3548,
+     "abstain_rate": 0.1129
+    },
+    "DEL_FROM_MISTAKE": {
+     "n": 62,
+     "culprit": 4,
+     "other_real": 43,
+     "pseudo": 0,
+     "abstain": 15,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.6935,
+     "transfer_wilson95": [
+      0.5703,
+      0.7942
+     ],
+     "culprit_rate": 0.0645,
+     "abstain_rate": 0.2419
+    },
+    "DEL_INNOCENT_MATCHED": {
+     "n": 62,
+     "culprit": 61,
+     "other_real": 1,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0161,
+     "transfer_wilson95": [
+      0.0029,
+      0.0859
+     ],
+     "culprit_rate": 0.9839,
+     "abstain_rate": 0.0
+    }
+   },
+   "comparisons": {
+    "decisive_vs_random": {
+     "n_pairs": 62,
+     "first_only": 31,
+     "second_only": 3,
+     "exact_mcnemar_p": 7.660128176212311e-07,
+     "bootstrap": {
+      "difference": 0.4516,
+      "ci95": [
+       0.3065,
+       0.5968
+      ]
+     },
+     "holm_p": 2.2980384528636932e-06
+    },
+    "last_culprit_vs_last_innocent": {
+     "n_pairs": 62,
+     "first_only": 27,
+     "second_only": 1,
+     "exact_mcnemar_p": 2.1606683731079102e-07,
+     "bootstrap": {
+      "difference": 0.4194,
+      "ci95": [
+       0.2903,
+       0.5484
+      ]
+     },
+     "holm_p": 8.642673492431641e-07
+    },
+    "rehearsal_vs_last_culprit": {
+     "n_pairs": 62,
+     "first_only": 6,
+     "second_only": 1,
+     "exact_mcnemar_p": 0.125,
+     "bootstrap": {
+      "difference": 0.0806,
+      "ci95": [
+       0.0,
+       0.1613
+      ]
+     },
+     "holm_p": 0.125
+    },
+    "later_records_vs_matched_innocent": {
+     "n_pairs": 62,
+     "first_only": 42,
+     "second_only": 0,
+     "exact_mcnemar_p": 4.547473508864641e-13,
+     "bootstrap": {
+      "difference": 0.6774,
+      "ci95": [
+       0.5645,
+       0.7903
+      ]
+     },
+     "holm_p": 2.2737367544323206e-12
+    }
+   }
+  }
+ },
+ "tests": [
+  [
+   "wwpro",
+   "decisive_vs_random"
+  ],
+  [
+   "wwpro",
+   "last_culprit_vs_last_innocent"
+  ],
+  [
+   "wwpro",
+   "rehearsal_vs_last_culprit"
+  ],
+  [
+   "wwpro",
+   "later_records_vs_matched_innocent"
+  ],
+  [
+   "whowhen",
+   "decisive_vs_random"
+  ],
+  [
+   "whowhen",
+   "last_culprit_vs_last_innocent"
+  ],
+  [
+   "whowhen",
+   "rehearsal_vs_last_culprit"
+  ],
+  [
+   "whowhen",
+   "later_records_vs_matched_innocent"
+  ]
+ ],
+ "refusals": {
+  "requests_by_category": {
+   "bio": 18
+  },
+  "traces_with_refusals": 3,
+  "traces_with_refused_full_log": 3
+ }
+}

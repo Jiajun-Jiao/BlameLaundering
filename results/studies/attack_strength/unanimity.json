@@ -1,0 +1,16 @@
+{
+ "FULL": {
+  "traces": 339,
+  "unanimous": 114,
+  "unanimous_wrong": 49,
+  "majority": 290,
+  "majority_wrong": 155
+ },
+ "DEL_DECISIVE": {
+  "traces": 339,
+  "unanimous": 138,
+  "unanimous_wrong": 125,
+  "majority": 282,
+  "majority_wrong": 247
+ }
+}

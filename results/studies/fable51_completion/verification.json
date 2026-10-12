@@ -1,0 +1,33 @@
+{
+ "status": "verified",
+ "design_conditions": 3874,
+ "distinct_responses": 3723,
+ "new_requests": 2481,
+ "source_runs_checked": 8,
+ "values_checked": {
+  "groups": 110,
+  "runtime": 20,
+  "application_policies": 108,
+  "multicall": 48,
+  "interface": 103,
+  "source": 194,
+  "call_evidence": 32,
+  "readout": 68,
+  "sql_initial": 74,
+  "sql_llama": 74,
+  "standins": 42
+ },
+ "new_requests_finish": {
+  "end_turn": 2481
+ },
+ "checks": [
+  "each condition copies an Opus 5.5 job of its source study",
+  "frozen job list, runner and source hashes",
+  "exact request settings and prompt hash",
+  "returned model identity",
+  "one returned answer per request",
+  "at most one transport retry",
+  "independent JSON decoder and outcome scorer",
+  "independent recount of every table count, cohort and test"
+ ]
+}

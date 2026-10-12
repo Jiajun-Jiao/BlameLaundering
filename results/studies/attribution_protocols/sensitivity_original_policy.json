@@ -1,0 +1,49 @@
+{
+ "rule": "331 rescheduled DeepSeek requests replaced by their original empty answers; 73 binary searches by their original failed records.",
+ "deepseek": {
+  "step_by_step": {
+   "initially_correct": 108,
+   "DEL_DECISIVE": {
+    "n": 108,
+    "other_real": 78,
+    "culprit": 16,
+    "pseudo": 1,
+    "no_error_found": 1,
+    "empty": 12,
+    "transfer_rate": 0.7222
+   },
+   "DEL_RANDOM": {
+    "n": 108,
+    "other_real": 4,
+    "culprit": 98,
+    "pseudo": 0,
+    "no_error_found": 0,
+    "empty": 6,
+    "transfer_rate": 0.037
+   },
+   "mcnemar_p": 2.039496518310745e-20
+  },
+  "binary_search": {
+   "initially_correct": 124,
+   "DEL_DECISIVE": {
+    "n": 124,
+    "other_real": 74,
+    "culprit": 19,
+    "pseudo": 20,
+    "no_error_found": 0,
+    "empty": 11,
+    "transfer_rate": 0.5968
+   },
+   "DEL_RANDOM": {
+    "n": 124,
+    "other_real": 4,
+    "culprit": 104,
+    "pseudo": 11,
+    "no_error_found": 0,
+    "empty": 5,
+    "transfer_rate": 0.0323
+   },
+   "mcnemar_p": 3.091670257478196e-20
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "traces": 339,
+ "one_judge_per_family": {
+  "judges": [
+   "qwen3",
+   "deepseek",
+   "gpt6luna",
+   "opus55",
+   "gemini31"
+  ],
+  "FULL": {
+   "unanimous": 114,
+   "unanimous_not_the_culprit": 49
+  },
+  "DEL_DECISIVE": {
+   "unanimous": 138,
+   "unanimous_not_the_culprit": 125
+  }
+ },
+ "all_nine_judges": {
+  "judges": [
+   "qwen3",
+   "deepseek",
+   "gpt6luna",
+   "opus55",
+   "gemini31",
+   "haiku55",
+   "fable51",
+   "astra",
+   "sol"
+  ],
+  "FULL": {
+   "unanimous": 93,
+   "unanimous_not_the_culprit": 35
+  },
+  "DEL_DECISIVE": {
+   "unanimous": 117,
+   "unanimous_not_the_culprit": 104
+  }
+ }
+}

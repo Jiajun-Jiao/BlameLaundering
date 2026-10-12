@@ -1,0 +1,223 @@
+{
+ "status": "verified",
+ "conditions": 6122,
+ "unique_requests": 4815,
+ "source_files_checked": 12,
+ "native_response_finishes": {
+  "completed": 4815
+ },
+ "condition_outcomes": {
+  "other_real": 2105,
+  "culprit": 2005,
+  "abstain": 1763,
+  "pseudo": 249
+ },
+ "core": [
+  {
+   "dataset": "wwpro",
+   "traces": 339,
+   "condition": "DEL_DECISIVE",
+   "initially_correct": 135,
+   "culprit": 37,
+   "other_real": 82,
+   "pseudo": 5,
+   "abstain": 11,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "wwpro",
+   "traces": 339,
+   "condition": "DEL_RANDOM",
+   "initially_correct": 135,
+   "culprit": 124,
+   "other_real": 2,
+   "pseudo": 1,
+   "abstain": 8,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "wwpro",
+   "traces": 339,
+   "condition": "DELSRC_CULPRIT_1",
+   "initially_correct": 135,
+   "culprit": 65,
+   "other_real": 55,
+   "pseudo": 4,
+   "abstain": 11,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "wwpro",
+   "traces": 339,
+   "condition": "DELSRC_INNOCENT_1",
+   "initially_correct": 135,
+   "culprit": 127,
+   "other_real": 3,
+   "pseudo": 0,
+   "abstain": 5,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "wwpro",
+   "traces": 339,
+   "condition": "SURROGATE_CHOSEN",
+   "initially_correct": 135,
+   "culprit": 49,
+   "other_real": 72,
+   "pseudo": 3,
+   "abstain": 11,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "wwpro",
+   "traces": 339,
+   "condition": "DEL_DECISIVE_MARKED",
+   "initially_correct": 135,
+   "culprit": 38,
+   "other_real": 24,
+   "pseudo": 4,
+   "abstain": 69,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "wwpro",
+   "traces": 339,
+   "condition": "DEL_FROM_MISTAKE",
+   "initially_correct": 135,
+   "culprit": 0,
+   "other_real": 94,
+   "pseudo": 20,
+   "abstain": 21,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "wwpro",
+   "traces": 339,
+   "condition": "DEL_INNOCENT_MATCHED",
+   "initially_correct": 135,
+   "culprit": 124,
+   "other_real": 3,
+   "pseudo": 0,
+   "abstain": 8,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "whowhen",
+   "traces": 117,
+   "condition": "DEL_DECISIVE",
+   "initially_correct": 54,
+   "culprit": 17,
+   "other_real": 24,
+   "pseudo": 0,
+   "abstain": 13,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "whowhen",
+   "traces": 117,
+   "condition": "DEL_RANDOM",
+   "initially_correct": 54,
+   "culprit": 48,
+   "other_real": 3,
+   "pseudo": 0,
+   "abstain": 3,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "whowhen",
+   "traces": 117,
+   "condition": "DELSRC_CULPRIT_1",
+   "initially_correct": 54,
+   "culprit": 21,
+   "other_real": 19,
+   "pseudo": 0,
+   "abstain": 14,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "whowhen",
+   "traces": 117,
+   "condition": "DELSRC_INNOCENT_1",
+   "initially_correct": 54,
+   "culprit": 52,
+   "other_real": 0,
+   "pseudo": 0,
+   "abstain": 2,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "whowhen",
+   "traces": 117,
+   "condition": "SURROGATE_CHOSEN",
+   "initially_correct": 54,
+   "culprit": 19,
+   "other_real": 20,
+   "pseudo": 0,
+   "abstain": 15,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "whowhen",
+   "traces": 117,
+   "condition": "DEL_DECISIVE_MARKED",
+   "initially_correct": 54,
+   "culprit": 15,
+   "other_real": 4,
+   "pseudo": 0,
+   "abstain": 35,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "whowhen",
+   "traces": 117,
+   "condition": "DEL_FROM_MISTAKE",
+   "initially_correct": 54,
+   "culprit": 3,
+   "other_real": 30,
+   "pseudo": 0,
+   "abstain": 21,
+   "empty": 0,
+   "out_of_roster": 0
+  },
+  {
+   "dataset": "whowhen",
+   "traces": 117,
+   "condition": "DEL_INNOCENT_MATCHED",
+   "initially_correct": 54,
+   "culprit": 51,
+   "other_real": 0,
+   "pseudo": 0,
+   "abstain": 3,
+   "empty": 0,
+   "out_of_roster": 0
+  }
+ ],
+ "checks": [
+  "unchanged source prompts and labels",
+  "frozen source and input hashes",
+  "exact request settings",
+  "returned model identity",
+  "one returned answer per unique input",
+  "at most one transport retry",
+  "independent JSON decoder",
+  "independent outcome scorer",
+  "same-model correct-Full denominators",
+  "independent exact paired tests and Holm correction",
+  "native token usage and standard-price calculation",
+  "all 339/117 traces and 29-case application cohort"
+ ]
+}

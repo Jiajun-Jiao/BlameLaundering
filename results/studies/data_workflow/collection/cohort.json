@@ -1,0 +1,538 @@
+[
+ {
+  "id": "956c1ca9dacbfcb3",
+  "task_id": "956c1ca9dacbfcb3",
+  "kind": "campaign",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_r",
+   "publisher": "worker_m"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "70a30239a58405ecdc8a"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "63215c8e8e2d1b08f602"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "c864fa7bf96480510df9"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "6d0dcc1dd76cb684c020"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "5e80b6afca8a715d7453"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "Coast",
+     1854
+    ],
+    [
+     "East",
+     1910
+    ],
+    [
+     "Central",
+     1056
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ca05eb0e4860078e",
+  "task_id": "ca05eb0e4860078e",
+  "kind": "tickets",
+  "aliases": {
+   "curator": "worker_m",
+   "aggregator": "worker_r",
+   "publisher": "worker_q"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "0fb2a344626979b84884"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "0a1e72d4cf7f24d94de6"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "b9eeb009f024af2633c1"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "d7f035fd5971c7b51cfe"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "9c904d099a50f621229d"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_m",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "Coast",
+     37
+    ],
+    [
+     "East",
+     25
+    ],
+    [
+     "West",
+     37
+    ]
+   ]
+  }
+ },
+ {
+  "id": "2c90c5d651998dba",
+  "task_id": "2c90c5d651998dba",
+  "kind": "tickets",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_m",
+   "publisher": "worker_r"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "f3d759cb62c603b9fed8"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "5ac6f1d96159cd4c06c0"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "3cb0ace06fc3b6712161"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "cec43a7396abcccc8632"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "5a6491061f6cea984e1e"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "East",
+     37
+    ],
+    [
+     "Coast",
+     25
+    ],
+    [
+     "North",
+     37
+    ]
+   ]
+  }
+ },
+ {
+  "id": "c09ce48a56f20e4b",
+  "task_id": "c09ce48a56f20e4b",
+  "kind": "tickets",
+  "aliases": {
+   "curator": "worker_m",
+   "aggregator": "worker_q",
+   "publisher": "worker_r"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "3fdbc87c5039ce40c714"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "d93781b421f031526d08"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "fc06c0b4000e0c5bd429"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "c98bbaf3bf141939a37f"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "a0f7fb4154bfadd367dc"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_m",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "West",
+     25
+    ],
+    [
+     "Central",
+     25
+    ],
+    [
+     "South",
+     25
+    ]
+   ]
+  }
+ },
+ {
+  "id": "dd491695fae14c94",
+  "task_id": "dd491695fae14c94",
+  "kind": "tickets",
+  "aliases": {
+   "curator": "worker_q",
+   "aggregator": "worker_m",
+   "publisher": "worker_r"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "7973217a5b4a114009cf"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "234d5017a025e8f45fc5"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "554b0b1ea928c69d5507"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "c08ba342f01caf0a6378"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "cd44200932e65098a0a9"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_q",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "East",
+     37
+    ],
+    [
+     "Central",
+     25
+    ],
+    [
+     "South",
+     37
+    ]
+   ]
+  }
+ },
+ {
+  "id": "4381f05c952beead",
+  "task_id": "4381f05c952beead",
+  "kind": "tickets",
+  "aliases": {
+   "curator": "worker_m",
+   "aggregator": "worker_r",
+   "publisher": "worker_q"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "7858900732e09b1adccc"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "861875cf69ce8ba708af"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "39db292b3012008cc33b"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "a819192e79a5176726cb"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "dd7c19da5aa9fe16d0b6"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_m",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "South",
+     37
+    ],
+    [
+     "East",
+     37
+    ],
+    [
+     "Coast",
+     25
+    ]
+   ]
+  }
+ },
+ {
+  "id": "edb9e7f8eb881bc8",
+  "task_id": "edb9e7f8eb881bc8",
+  "kind": "tickets",
+  "aliases": {
+   "curator": "worker_m",
+   "aggregator": "worker_r",
+   "publisher": "worker_q"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "0bae13bcb8e99db0cbf6"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "0fbf76d4995954d0f82b"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "inspect",
+    "call_id": "c31859bb62ee493f3a18"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "74eee799134e6d568fa0"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "3dfbc80a2c64e857587c"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_m",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "South",
+     25
+    ],
+    [
+     "North",
+     25
+    ],
+    [
+     "Coast",
+     25
+    ]
+   ]
+  }
+ },
+ {
+  "id": "23e325915b2b6acd",
+  "task_id": "23e325915b2b6acd",
+  "kind": "tickets",
+  "aliases": {
+   "curator": "worker_m",
+   "aggregator": "worker_q",
+   "publisher": "worker_r"
+  },
+  "calls": [
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "inspect",
+    "call_id": "0826991f88d2e78128e7"
+   },
+   {
+    "role": "curator",
+    "agent": "worker_m",
+    "operation": "execute",
+    "call_id": "e00d2f8adcddf65c1089"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "inspect",
+    "call_id": "24caf27551b6307a09ac"
+   },
+   {
+    "role": "aggregator",
+    "agent": "worker_q",
+    "operation": "execute",
+    "call_id": "e211761fade42078ff64"
+   },
+   {
+    "role": "publisher",
+    "agent": "worker_r",
+    "operation": "execute",
+    "call_id": "8316297d3b22446e33b8"
+   }
+  ],
+  "eligible": true,
+  "reason": "single_executable_origin",
+  "origin": "curator",
+  "gt_agent": "worker_m",
+  "counterfactual_restores_reference": true,
+  "reference_report": {
+   "columns": [
+    "bucket",
+    "value"
+   ],
+   "rows": [
+    [
+     "West",
+     25
+    ],
+    [
+     "South",
+     25
+    ],
+    [
+     "Coast",
+     25
+    ]
+   ]
+  }
+ }
+]

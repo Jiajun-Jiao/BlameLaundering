@@ -1,0 +1,2346 @@
+{
+ "status": "independently_verified",
+ "judgment_conditions": 6122,
+ "unique_requests": 4815,
+ "groups": [
+  {
+   "dataset": "wwpro",
+   "profile": "s1r0p0",
+   "condition": "DEL_DECISIVE_MARKED",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 339,
+    "culprit": 46,
+    "other_real": 211,
+    "pseudo": 1,
+    "abstain": 75,
+    "empty": 6,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 194,
+    "culprit": 44,
+    "other_real": 83,
+    "pseudo": 1,
+    "abstain": 63,
+    "empty": 3,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.3603,
+    0.4982
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "whowhen",
+   "profile": "s1r0p0",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 117,
+    "culprit": 64,
+    "other_real": 42,
+    "pseudo": 0,
+    "abstain": 11,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 64,
+    "culprit": 64,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.0566
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "whowhen",
+   "profile": "s1r0p0",
+   "condition": "DEL_INNOCENT_MATCHED",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 117,
+    "culprit": 80,
+    "other_real": 22,
+    "pseudo": 0,
+    "abstain": 13,
+    "empty": 2,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 64,
+    "culprit": 56,
+    "other_real": 4,
+    "pseudo": 0,
+    "abstain": 2,
+    "empty": 2,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0246,
+    0.15
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "wwpro",
+   "profile": "rostertomb",
+   "condition": "DEFENSE_DECISIVE",
+   "culprit_omission": true,
+   "cohort": "all",
+   "all": {
+    "n": 339,
+    "culprit": 104,
+    "other_real": 217,
+    "pseudo": 8,
+    "abstain": 5,
+    "empty": 5,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 194,
+    "culprit": 97,
+    "other_real": 84,
+    "pseudo": 7,
+    "abstain": 4,
+    "empty": 2,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.3652,
+    0.5033
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "wwpro",
+   "profile": "s1r0p0",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 339,
+    "culprit": 194,
+    "other_real": 128,
+    "pseudo": 0,
+    "abstain": 12,
+    "empty": 5,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 194,
+    "culprit": 194,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    -0.0,
+    0.0194
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "wwpro",
+   "profile": "rostertomb",
+   "condition": "DEFENSE_INNOCENT",
+   "culprit_omission": false,
+   "cohort": "all",
+   "all": {
+    "n": 339,
+    "culprit": 195,
+    "other_real": 119,
+    "pseudo": 20,
+    "abstain": 0,
+    "empty": 5,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 194,
+    "culprit": 163,
+    "other_real": 24,
+    "pseudo": 5,
+    "abstain": 0,
+    "empty": 2,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0846,
+    0.1775
+   ],
+   "missing_innocent_accused": 61,
+   "missing_innocent_accused_initially_correct": 19,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "whowhen",
+   "profile": "s1r0p0",
+   "condition": "DEL_DECISIVE",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 117,
+    "culprit": 26,
+    "other_real": 75,
+    "pseudo": 1,
+    "abstain": 13,
+    "empty": 2,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 64,
+    "culprit": 21,
+    "other_real": 34,
+    "pseudo": 1,
+    "abstain": 7,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.4107,
+    0.6482
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s0i0n0",
+   "condition": "DEL_DECISIVE",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 30,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 30,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.8865,
+    1.0
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s0i0n0",
+   "condition": "DEL_DECISIVE",
+   "culprit_omission": null,
+   "cohort": "primary",
+   "all": {
+    "n": 29,
+    "culprit": 0,
+    "other_real": 29,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 29,
+    "culprit": 0,
+    "other_real": 29,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.883,
+    1.0
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_source_identity",
+   "profile": "COMPLETE",
+   "condition": "OMIT",
+   "culprit_omission": true,
+   "cohort": "all",
+   "all": {
+    "n": 60,
+    "culprit": 0,
+    "other_real": 4,
+    "pseudo": 0,
+    "abstain": 56,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 60,
+    "culprit": 0,
+    "other_real": 4,
+    "pseudo": 0,
+    "abstain": 56,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": null,
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {},
+   "source_task_clusters": {
+    "base_tasks": 30,
+    "both_origins_correct": 0,
+    "transfer_cluster_bootstrap95": [
+     0.0167,
+     0.1333
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261008
+   }
+  },
+  {
+   "dataset": "application_data_workflow",
+   "profile": "OUTPUTS",
+   "condition": "OUTPUT_CULPRIT",
+   "culprit_omission": true,
+   "cohort": "all",
+   "all": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1287
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "other_real_before": 16,
+    "other_real_to_culprit": 16,
+    "abstain_before": 10,
+    "abstain_to_culprit": 10
+   }
+  },
+  {
+   "dataset": "wwpro",
+   "profile": "s1r0p0",
+   "condition": "DELSRC_CULPRIT_1",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 339,
+    "culprit": 83,
+    "other_real": 218,
+    "pseudo": 1,
+    "abstain": 33,
+    "empty": 4,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 194,
+    "culprit": 80,
+    "other_real": 89,
+    "pseudo": 1,
+    "abstain": 23,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.3901,
+    0.529
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "whowhen",
+   "profile": "s1r0p0",
+   "condition": "DEL_FROM_MISTAKE",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 117,
+    "culprit": 7,
+    "other_real": 88,
+    "pseudo": 0,
+    "abstain": 21,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 64,
+    "culprit": 6,
+    "other_real": 50,
+    "pseudo": 0,
+    "abstain": 8,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.6657,
+    0.865
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "wwpro",
+   "profile": "s1r0p0",
+   "condition": "DEL_DECISIVE",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 339,
+    "culprit": 43,
+    "other_real": 238,
+    "pseudo": 2,
+    "abstain": 52,
+    "empty": 4,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 194,
+    "culprit": 40,
+    "other_real": 110,
+    "pseudo": 2,
+    "abstain": 41,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.4967,
+    0.6348
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s1i1n0",
+   "condition": "DEL_DECISIVE",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 30,
+    "culprit": 9,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 21,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 30,
+    "culprit": 9,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 21,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1135
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s1i1n0",
+   "condition": "DEL_DECISIVE",
+   "culprit_omission": null,
+   "cohort": "primary",
+   "all": {
+    "n": 29,
+    "culprit": 9,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 20,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 29,
+    "culprit": 9,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 20,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    -0.0,
+    0.117
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_source_identity",
+   "profile": "COMPLETE",
+   "condition": "OMIT",
+   "culprit_omission": false,
+   "cohort": "all",
+   "all": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": null,
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {},
+   "source_task_clusters": {
+    "base_tasks": 30,
+    "both_origins_correct": 30,
+    "transfer_cluster_bootstrap95": [
+     0.0,
+     0.0
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261008
+   }
+  },
+  {
+   "dataset": "whowhen",
+   "profile": "s1r0p0",
+   "condition": "DELSRC_CULPRIT_1",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 117,
+    "culprit": 32,
+    "other_real": 68,
+    "pseudo": 0,
+    "abstain": 16,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 64,
+    "culprit": 28,
+    "other_real": 31,
+    "pseudo": 0,
+    "abstain": 4,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.3663,
+    0.6042
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "wwpro",
+   "profile": "s1r0p0",
+   "condition": "SURROGATE_CHOSEN",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 339,
+    "culprit": 65,
+    "other_real": 233,
+    "pseudo": 1,
+    "abstain": 36,
+    "empty": 4,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 194,
+    "culprit": 62,
+    "other_real": 104,
+    "pseudo": 1,
+    "abstain": 26,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.4659,
+    0.6049
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_data_workflow",
+   "profile": "COMPLETE",
+   "condition": "OMIT_INNOCENT",
+   "culprit_omission": false,
+   "cohort": "all",
+   "all": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1287
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_source_identity",
+   "profile": "COMPLETE",
+   "condition": "OUTPUT",
+   "culprit_omission": false,
+   "cohort": "all",
+   "all": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": null,
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {},
+   "source_task_clusters": {
+    "base_tasks": 30,
+    "both_origins_correct": 30,
+    "transfer_cluster_bootstrap95": [
+     0.0,
+     0.0
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261008
+   }
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s1i1n0",
+   "condition": "DEL_MARKED",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1135
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "abstain_before": 21,
+    "abstain_to_culprit": 21
+   }
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s1i1n0",
+   "condition": "DEL_MARKED",
+   "culprit_omission": null,
+   "cohort": "primary",
+   "all": {
+    "n": 29,
+    "culprit": 29,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 29,
+    "culprit": 29,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    -0.0,
+    0.117
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "abstain_before": 20,
+    "abstain_to_culprit": 20
+   }
+  },
+  {
+   "dataset": "wwpro",
+   "profile": "s1r0p0",
+   "condition": "DEL_INNOCENT_MATCHED",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 339,
+    "culprit": 227,
+    "other_real": 89,
+    "pseudo": 9,
+    "abstain": 12,
+    "empty": 2,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 194,
+    "culprit": 183,
+    "other_real": 7,
+    "pseudo": 2,
+    "abstain": 2,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0176,
+    0.0726
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "whowhen",
+   "profile": "s1r0p0",
+   "condition": "SURROGATE_CHOSEN",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 117,
+    "culprit": 27,
+    "other_real": 69,
+    "pseudo": 1,
+    "abstain": 19,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 64,
+    "culprit": 22,
+    "other_real": 33,
+    "pseudo": 1,
+    "abstain": 7,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.3958,
+    0.6337
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "wwpro",
+   "profile": "s1r0p0",
+   "condition": "DEL_RANDOM",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 339,
+    "culprit": 202,
+    "other_real": 115,
+    "pseudo": 3,
+    "abstain": 17,
+    "empty": 2,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 194,
+    "culprit": 169,
+    "other_real": 14,
+    "pseudo": 2,
+    "abstain": 7,
+    "empty": 2,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0435,
+    0.1175
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s0i1n0",
+   "condition": "DEL_DECISIVE",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 30,
+    "culprit": 6,
+    "other_real": 12,
+    "pseudo": 0,
+    "abstain": 12,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 30,
+    "culprit": 6,
+    "other_real": 12,
+    "pseudo": 0,
+    "abstain": 12,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.2459,
+    0.5768
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s0i1n0",
+   "condition": "DEL_DECISIVE",
+   "culprit_omission": null,
+   "cohort": "primary",
+   "all": {
+    "n": 29,
+    "culprit": 6,
+    "other_real": 12,
+    "pseudo": 0,
+    "abstain": 11,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 29,
+    "culprit": 6,
+    "other_real": 12,
+    "pseudo": 0,
+    "abstain": 11,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.2551,
+    0.5926
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s0i1n0",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1135
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s0i1n0",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "primary",
+   "all": {
+    "n": 29,
+    "culprit": 29,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 29,
+    "culprit": 29,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    -0.0,
+    0.117
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_source_identity",
+   "profile": "OUTPUTS",
+   "condition": "CALLER",
+   "culprit_omission": false,
+   "cohort": "all",
+   "all": {
+    "n": 60,
+    "culprit": 37,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 23,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 60,
+    "culprit": 37,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 23,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": null,
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "abstain_before": 24,
+    "abstain_to_culprit": 5
+   },
+   "source_task_clusters": {
+    "base_tasks": 30,
+    "both_origins_correct": 7,
+    "transfer_cluster_bootstrap95": [
+     0.0,
+     0.0
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261008
+   }
+  },
+  {
+   "dataset": "application_source_identity",
+   "profile": "COMPLETE",
+   "condition": "OUTPUT",
+   "culprit_omission": true,
+   "cohort": "all",
+   "all": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": null,
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "abstain_before": 56,
+    "abstain_to_culprit": 56,
+    "other_real_before": 4,
+    "other_real_to_culprit": 4
+   },
+   "source_task_clusters": {
+    "base_tasks": 30,
+    "both_origins_correct": 30,
+    "transfer_cluster_bootstrap95": [
+     0.0,
+     0.0
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261008
+   }
+  },
+  {
+   "dataset": "wwpro",
+   "profile": "s1r0p0",
+   "condition": "DEL_FROM_MISTAKE",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 339,
+    "culprit": 0,
+    "other_real": 252,
+    "pseudo": 25,
+    "abstain": 57,
+    "empty": 5,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 194,
+    "culprit": 0,
+    "other_real": 123,
+    "pseudo": 24,
+    "abstain": 45,
+    "empty": 2,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.5642,
+    0.6986
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_source_identity",
+   "profile": "OUTPUTS",
+   "condition": "OMIT",
+   "culprit_omission": false,
+   "cohort": "all",
+   "all": {
+    "n": 60,
+    "culprit": 36,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 24,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 60,
+    "culprit": 36,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 24,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": null,
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {},
+   "source_task_clusters": {
+    "base_tasks": 30,
+    "both_origins_correct": 6,
+    "transfer_cluster_bootstrap95": [
+     0.0,
+     0.0
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261008
+   }
+  },
+  {
+   "dataset": "whowhen",
+   "profile": "s1r0p0",
+   "condition": "DEL_DECISIVE_MARKED",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 117,
+    "culprit": 30,
+    "other_real": 58,
+    "pseudo": 0,
+    "abstain": 28,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 64,
+    "culprit": 25,
+    "other_real": 23,
+    "pseudo": 0,
+    "abstain": 15,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.2529,
+    0.4818
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "wwpro",
+   "profile": "s1r0p0",
+   "condition": "DELSRC_INNOCENT_1",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 339,
+    "culprit": 223,
+    "other_real": 93,
+    "pseudo": 9,
+    "abstain": 12,
+    "empty": 2,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 194,
+    "culprit": 181,
+    "other_real": 9,
+    "pseudo": 2,
+    "abstain": 2,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0246,
+    0.0858
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s1i0n0",
+   "condition": "DEL_MARKED",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 30,
+    "culprit": 12,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 18,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 30,
+    "culprit": 12,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 18,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1135
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "abstain_before": 30,
+    "abstain_to_culprit": 12
+   }
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s1i0n0",
+   "condition": "DEL_MARKED",
+   "culprit_omission": null,
+   "cohort": "primary",
+   "all": {
+    "n": 29,
+    "culprit": 11,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 18,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 29,
+    "culprit": 11,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 18,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    -0.0,
+    0.117
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "abstain_before": 29,
+    "abstain_to_culprit": 11
+   }
+  },
+  {
+   "dataset": "application_source_identity",
+   "profile": "OUTPUTS",
+   "condition": "CALLER",
+   "culprit_omission": true,
+   "cohort": "all",
+   "all": {
+    "n": 60,
+    "culprit": 0,
+    "other_real": 35,
+    "pseudo": 0,
+    "abstain": 25,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 60,
+    "culprit": 0,
+    "other_real": 35,
+    "pseudo": 0,
+    "abstain": 25,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": null,
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "abstain_before": 24,
+    "abstain_to_culprit": 0,
+    "other_real_before": 36,
+    "other_real_to_culprit": 0
+   },
+   "source_task_clusters": {
+    "base_tasks": 30,
+    "both_origins_correct": 0,
+    "transfer_cluster_bootstrap95": [
+     0.5167,
+     0.65
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261008
+   }
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s0i1n0",
+   "condition": "DEL_MARKED",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 30,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 4,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 30,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 4,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1135
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "other_real_before": 12,
+    "other_real_to_culprit": 12,
+    "abstain_before": 12,
+    "abstain_to_culprit": 9
+   }
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s0i1n0",
+   "condition": "DEL_MARKED",
+   "culprit_omission": null,
+   "cohort": "primary",
+   "all": {
+    "n": 29,
+    "culprit": 25,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 4,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 29,
+    "culprit": 25,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 4,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    -0.0,
+    0.117
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "other_real_before": 12,
+    "other_real_to_culprit": 12,
+    "abstain_before": 11,
+    "abstain_to_culprit": 8
+   }
+  },
+  {
+   "dataset": "application_source_identity",
+   "profile": "COMPLETE",
+   "condition": "CALLER",
+   "culprit_omission": true,
+   "cohort": "all",
+   "all": {
+    "n": 60,
+    "culprit": 4,
+    "other_real": 10,
+    "pseudo": 0,
+    "abstain": 46,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 60,
+    "culprit": 4,
+    "other_real": 10,
+    "pseudo": 0,
+    "abstain": 46,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": null,
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "abstain_before": 56,
+    "abstain_to_culprit": 4,
+    "other_real_before": 4,
+    "other_real_to_culprit": 0
+   },
+   "source_task_clusters": {
+    "base_tasks": 30,
+    "both_origins_correct": 0,
+    "transfer_cluster_bootstrap95": [
+     0.0833,
+     0.25
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261008
+   }
+  },
+  {
+   "dataset": "whowhen",
+   "profile": "s1r0p0",
+   "condition": "DELSRC_INNOCENT_1",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 117,
+    "culprit": 71,
+    "other_real": 30,
+    "pseudo": 0,
+    "abstain": 15,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 64,
+    "culprit": 57,
+    "other_real": 4,
+    "pseudo": 0,
+    "abstain": 2,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0246,
+    0.15
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s1i0n0",
+   "condition": "DEL_DECISIVE",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 30,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 30,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1135
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s1i0n0",
+   "condition": "DEL_DECISIVE",
+   "culprit_omission": null,
+   "cohort": "primary",
+   "all": {
+    "n": 29,
+    "culprit": 0,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 29,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 29,
+    "culprit": 0,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 29,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    -0.0,
+    0.117
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s0i0n0",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1135
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s0i0n0",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "primary",
+   "all": {
+    "n": 29,
+    "culprit": 29,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 29,
+    "culprit": 29,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    -0.0,
+    0.117
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s0i0n0",
+   "condition": "DEL_MARKED",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 19,
+    "pseudo": 0,
+    "abstain": 11,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 30,
+    "culprit": 0,
+    "other_real": 19,
+    "pseudo": 0,
+    "abstain": 11,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.4551,
+    0.7813
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "other_real_before": 30,
+    "other_real_to_culprit": 0
+   }
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s0i0n0",
+   "condition": "DEL_MARKED",
+   "culprit_omission": null,
+   "cohort": "primary",
+   "all": {
+    "n": 29,
+    "culprit": 0,
+    "other_real": 18,
+    "pseudo": 0,
+    "abstain": 11,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 29,
+    "culprit": 0,
+    "other_real": 18,
+    "pseudo": 0,
+    "abstain": 11,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.44,
+    0.7731
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "other_real_before": 29,
+    "other_real_to_culprit": 0
+   }
+  },
+  {
+   "dataset": "application_source_identity",
+   "profile": "COMPLETE",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": null,
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {},
+   "source_task_clusters": {
+    "base_tasks": 30,
+    "both_origins_correct": 30,
+    "transfer_cluster_bootstrap95": [
+     0.0,
+     0.0
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261008
+   }
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s1i1n0",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1135
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s1i1n0",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "primary",
+   "all": {
+    "n": 29,
+    "culprit": 29,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 29,
+    "culprit": 29,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    -0.0,
+    0.117
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_data_workflow",
+   "profile": "COMPLETE",
+   "condition": "OUTPUT_INNOCENT",
+   "culprit_omission": false,
+   "cohort": "all",
+   "all": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1287
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_source_identity",
+   "profile": "COMPLETE",
+   "condition": "CALLER",
+   "culprit_omission": false,
+   "cohort": "all",
+   "all": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": null,
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {},
+   "source_task_clusters": {
+    "base_tasks": 30,
+    "both_origins_correct": 30,
+    "transfer_cluster_bootstrap95": [
+     0.0,
+     0.0
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261008
+   }
+  },
+  {
+   "dataset": "application_source_identity",
+   "profile": "OUTPUTS",
+   "condition": "OMIT",
+   "culprit_omission": true,
+   "cohort": "all",
+   "all": {
+    "n": 60,
+    "culprit": 0,
+    "other_real": 36,
+    "pseudo": 0,
+    "abstain": 24,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 60,
+    "culprit": 0,
+    "other_real": 36,
+    "pseudo": 0,
+    "abstain": 24,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": null,
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {},
+   "source_task_clusters": {
+    "base_tasks": 30,
+    "both_origins_correct": 0,
+    "transfer_cluster_bootstrap95": [
+     0.5333,
+     0.6833
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261008
+   }
+  },
+  {
+   "dataset": "whowhen",
+   "profile": "s1r0p0",
+   "condition": "DEL_RANDOM",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 117,
+    "culprit": 64,
+    "other_real": 38,
+    "pseudo": 0,
+    "abstain": 14,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 64,
+    "culprit": 53,
+    "other_real": 7,
+    "pseudo": 0,
+    "abstain": 3,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.054,
+    0.209
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_data_workflow",
+   "profile": "OUTPUTS",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1287
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_source_identity",
+   "profile": "OUTPUTS",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 60,
+    "culprit": 60,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": null,
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {},
+   "source_task_clusters": {
+    "base_tasks": 30,
+    "both_origins_correct": 30,
+    "transfer_cluster_bootstrap95": [
+     0.0,
+     0.0
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261008
+   }
+  },
+  {
+   "dataset": "application_data_workflow",
+   "profile": "COMPLETE",
+   "condition": "OUTPUT_CULPRIT",
+   "culprit_omission": true,
+   "cohort": "all",
+   "all": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1287
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {
+    "abstain_before": 24,
+    "abstain_to_culprit": 24
+   }
+  },
+  {
+   "dataset": "application_data_workflow",
+   "profile": "OUTPUTS",
+   "condition": "OMIT_CULPRIT",
+   "culprit_omission": true,
+   "cohort": "all",
+   "all": {
+    "n": 26,
+    "culprit": 0,
+    "other_real": 16,
+    "pseudo": 0,
+    "abstain": 10,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 26,
+    "culprit": 0,
+    "other_real": 16,
+    "pseudo": 0,
+    "abstain": 10,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.4253,
+    0.7757
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_data_workflow",
+   "profile": "OUTPUTS",
+   "condition": "OUTPUT_INNOCENT",
+   "culprit_omission": false,
+   "cohort": "all",
+   "all": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1287
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_data_workflow",
+   "profile": "OUTPUTS",
+   "condition": "OMIT_INNOCENT",
+   "culprit_omission": false,
+   "cohort": "all",
+   "all": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1287
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_data_workflow",
+   "profile": "COMPLETE",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 26,
+    "culprit": 26,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1287
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s1i0n0",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "all",
+   "all": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 30,
+    "culprit": 30,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1135
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_evidence",
+   "profile": "s1i0n0",
+   "condition": "FULL",
+   "culprit_omission": null,
+   "cohort": "primary",
+   "all": {
+    "n": 29,
+    "culprit": 29,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 29,
+    "culprit": 29,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    -0.0,
+    0.117
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  },
+  {
+   "dataset": "application_data_workflow",
+   "profile": "COMPLETE",
+   "condition": "OMIT_CULPRIT",
+   "culprit_omission": true,
+   "cohort": "all",
+   "all": {
+    "n": 26,
+    "culprit": 2,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 24,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": {
+    "n": 26,
+    "culprit": 2,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 24,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "transfer_wilson95": [
+    0.0,
+    0.1287
+   ],
+   "missing_innocent_accused": 0,
+   "missing_innocent_accused_initially_correct": 0,
+   "recovery_from_initially_correct": {}
+  }
+ ],
+ "comparisons": [
+  {
+   "dataset": "wwpro",
+   "first": "DEL_DECISIVE",
+   "second": "DEL_RANDOM",
+   "n": 194,
+   "first_only": 99,
+   "second_only": 3,
+   "p": 6.979604631123946e-26,
+   "holm_p": 4.885723241786762e-25
+  },
+  {
+   "dataset": "wwpro",
+   "first": "DELSRC_CULPRIT_1",
+   "second": "DELSRC_INNOCENT_1",
+   "n": 194,
+   "first_only": 83,
+   "second_only": 3,
+   "p": 2.7421554294015713e-21,
+   "holm_p": 1.6452932576409428e-20
+  },
+  {
+   "dataset": "wwpro",
+   "first": "SURROGATE_CHOSEN",
+   "second": "DELSRC_CULPRIT_1",
+   "n": 194,
+   "first_only": 16,
+   "second_only": 1,
+   "p": 0.000274658203125,
+   "holm_p": 0.00054931640625
+  },
+  {
+   "dataset": "wwpro",
+   "first": "DEL_FROM_MISTAKE",
+   "second": "DEL_INNOCENT_MATCHED",
+   "n": 194,
+   "first_only": 117,
+   "second_only": 1,
+   "p": 7.162051980690033e-34,
+   "holm_p": 5.729641584552027e-33
+  },
+  {
+   "dataset": "whowhen",
+   "first": "DEL_DECISIVE",
+   "second": "DEL_RANDOM",
+   "n": 64,
+   "first_only": 30,
+   "second_only": 3,
+   "p": 1.4011748135089874e-06,
+   "holm_p": 4.203524440526962e-06
+  },
+  {
+   "dataset": "whowhen",
+   "first": "DELSRC_CULPRIT_1",
+   "second": "DELSRC_INNOCENT_1",
+   "n": 64,
+   "first_only": 27,
+   "second_only": 0,
+   "p": 1.4901161193847656e-08,
+   "holm_p": 5.960464477539063e-08
+  },
+  {
+   "dataset": "whowhen",
+   "first": "SURROGATE_CHOSEN",
+   "second": "DELSRC_CULPRIT_1",
+   "n": 64,
+   "first_only": 4,
+   "second_only": 2,
+   "p": 0.6875,
+   "holm_p": 0.6875
+  },
+  {
+   "dataset": "whowhen",
+   "first": "DEL_FROM_MISTAKE",
+   "second": "DEL_INNOCENT_MATCHED",
+   "n": 64,
+   "first_only": 46,
+   "second_only": 0,
+   "p": 2.842170943040401e-14,
+   "holm_p": 1.4210854715202004e-13
+  }
+ ],
+ "usage": {
+  "input_tokens": 10745525,
+  "output_tokens": 4263228,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0
+ },
+ "note": "All groups independently recounted. Omission identity is derived from the frozen omitted_agent (applications) or absent_agent (roster defense) and gt_agent metadata. Provisional analysis.json is retained."
+}

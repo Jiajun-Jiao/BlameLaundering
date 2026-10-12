@@ -1,0 +1,20 @@
+{
+ "scope": "descriptive follow-up, no additional hypothesis tests",
+ "confidence": {
+  "transferred": 110,
+  "full_mean": 71.52727272727273,
+  "deleted_mean": 71.35454545454546
+ },
+ "strata": {
+  "mistake_is_last_own": {
+   "traces": 171,
+   "initially_correct": 100,
+   "transferred": 77
+  },
+  "later_own_records": {
+   "traces": 168,
+   "initially_correct": 94,
+   "transferred": 33
+  }
+ }
+}

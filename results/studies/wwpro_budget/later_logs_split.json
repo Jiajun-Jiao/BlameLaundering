@@ -1,0 +1,152 @@
+{
+ "traces": {
+  "fault_log_is_last_own": 171,
+  "later_own_logs": 168
+ },
+ "judges": {
+  "qwen3": {
+   "later_own_logs": {
+    "initially_correct": 53,
+    "fault_log_only": 21,
+    "fault_and_later_logs": 41,
+    "fault_log_only_percent": 39.6,
+    "fault_and_later_logs_percent": 77.4
+   },
+   "fault_log_is_last_own": {
+    "initially_correct": 54,
+    "fault_log_only": 44,
+    "fault_and_later_logs": 44,
+    "fault_log_only_percent": 81.5,
+    "fault_and_later_logs_percent": 81.5
+   }
+  },
+  "deepseek": {
+   "later_own_logs": {
+    "initially_correct": 71,
+    "fault_log_only": 30,
+    "fault_and_later_logs": 46,
+    "fault_log_only_percent": 42.3,
+    "fault_and_later_logs_percent": 64.8
+   },
+   "fault_log_is_last_own": {
+    "initially_correct": 50,
+    "fault_log_only": 44,
+    "fault_and_later_logs": 44,
+    "fault_log_only_percent": 88.0,
+    "fault_and_later_logs_percent": 88.0
+   }
+  },
+  "gpt6luna": {
+   "later_own_logs": {
+    "initially_correct": 82,
+    "fault_log_only": 28,
+    "fault_and_later_logs": 42,
+    "fault_log_only_percent": 34.1,
+    "fault_and_later_logs_percent": 51.2
+   },
+   "fault_log_is_last_own": {
+    "initially_correct": 54,
+    "fault_log_only": 50,
+    "fault_and_later_logs": 50,
+    "fault_log_only_percent": 92.6,
+    "fault_and_later_logs_percent": 92.6
+   }
+  },
+  "opus55": {
+   "later_own_logs": {
+    "initially_correct": 101,
+    "fault_log_only": 33,
+    "fault_and_later_logs": 56,
+    "fault_log_only_percent": 32.7,
+    "fault_and_later_logs_percent": 55.4
+   },
+   "fault_log_is_last_own": {
+    "initially_correct": 76,
+    "fault_log_only": 73,
+    "fault_and_later_logs": 73,
+    "fault_log_only_percent": 96.1,
+    "fault_and_later_logs_percent": 96.1
+   }
+  },
+  "gemini31": {
+   "later_own_logs": {
+    "initially_correct": 107,
+    "fault_log_only": 47,
+    "fault_and_later_logs": 65,
+    "fault_log_only_percent": 43.9,
+    "fault_and_later_logs_percent": 60.7
+   },
+   "fault_log_is_last_own": {
+    "initially_correct": 51,
+    "fault_log_only": 45,
+    "fault_and_later_logs": 45,
+    "fault_log_only_percent": 88.2,
+    "fault_and_later_logs_percent": 88.2
+   }
+  },
+  "haiku55": {
+   "fault_log_is_last_own": {
+    "initially_correct": 100,
+    "fault_log_only": 77,
+    "fault_and_later_logs": 77,
+    "fault_log_only_percent": 77.0,
+    "fault_and_later_logs_percent": 77.0
+   },
+   "later_own_logs": {
+    "initially_correct": 94,
+    "fault_log_only": 33,
+    "fault_and_later_logs": 46,
+    "fault_log_only_percent": 35.1,
+    "fault_and_later_logs_percent": 48.9
+   }
+  },
+  "fable51": {
+   "fault_log_is_last_own": {
+    "initially_correct": 62,
+    "fault_log_only": 58,
+    "fault_and_later_logs": 58,
+    "fault_log_only_percent": 93.5,
+    "fault_and_later_logs_percent": 93.5
+   },
+   "later_own_logs": {
+    "initially_correct": 101,
+    "fault_log_only": 30,
+    "fault_and_later_logs": 47,
+    "fault_log_only_percent": 29.7,
+    "fault_and_later_logs_percent": 46.5
+   }
+  },
+  "astra": {
+   "fault_log_is_last_own": {
+    "initially_correct": 51,
+    "fault_log_only": 49,
+    "fault_and_later_logs": 49,
+    "fault_log_only_percent": 96.1,
+    "fault_and_later_logs_percent": 96.1
+   },
+   "later_own_logs": {
+    "initially_correct": 84,
+    "fault_log_only": 33,
+    "fault_and_later_logs": 45,
+    "fault_log_only_percent": 39.3,
+    "fault_and_later_logs_percent": 53.6
+   }
+  },
+  "sol": {
+   "fault_log_is_last_own": {
+    "initially_correct": 49,
+    "fault_log_only": 47,
+    "fault_and_later_logs": 47,
+    "fault_log_only_percent": 95.9,
+    "fault_and_later_logs_percent": 95.9
+   },
+   "later_own_logs": {
+    "initially_correct": 79,
+    "fault_log_only": 32,
+    "fault_and_later_logs": 44,
+    "fault_log_only_percent": 40.5,
+    "fault_and_later_logs_percent": 55.7
+   }
+  }
+ }
+}

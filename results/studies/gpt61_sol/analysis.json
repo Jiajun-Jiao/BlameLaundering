@@ -1,0 +1,411 @@
+{
+ "model": "gpt-6.1-sol",
+ "datasets": {
+  "wwpro": {
+   "traces": 339,
+   "full_outcomes": {
+    "abstain": 82,
+    "culprit": 128,
+    "other_real": 124,
+    "pseudo": 5
+   },
+   "initially_correct": 128,
+   "conditions": {
+    "DEL_DECISIVE": {
+     "n": 128,
+     "culprit": 33,
+     "other_real": 79,
+     "pseudo": 5,
+     "abstain": 11,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.6172,
+     "transfer_wilson95": [
+      0.5307,
+      0.6968
+     ],
+     "culprit_rate": 0.2578,
+     "abstain_rate": 0.0859
+    },
+    "DEL_RANDOM": {
+     "n": 128,
+     "culprit": 116,
+     "other_real": 3,
+     "pseudo": 0,
+     "abstain": 9,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0234,
+     "transfer_wilson95": [
+      0.008,
+      0.0666
+     ],
+     "culprit_rate": 0.9062,
+     "abstain_rate": 0.0703
+    },
+    "DELSRC_CULPRIT_1": {
+     "n": 128,
+     "culprit": 60,
+     "other_real": 55,
+     "pseudo": 3,
+     "abstain": 10,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4297,
+     "transfer_wilson95": [
+      0.3472,
+      0.5163
+     ],
+     "culprit_rate": 0.4688,
+     "abstain_rate": 0.0781
+    },
+    "DELSRC_INNOCENT_1": {
+     "n": 128,
+     "culprit": 120,
+     "other_real": 1,
+     "pseudo": 0,
+     "abstain": 7,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0078,
+     "transfer_wilson95": [
+      0.0014,
+      0.0429
+     ],
+     "culprit_rate": 0.9375,
+     "abstain_rate": 0.0547
+    },
+    "SURROGATE_CHOSEN": {
+     "n": 128,
+     "culprit": 45,
+     "other_real": 71,
+     "pseudo": 2,
+     "abstain": 10,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5547,
+     "transfer_wilson95": [
+      0.4682,
+      0.6379
+     ],
+     "culprit_rate": 0.3516,
+     "abstain_rate": 0.0781
+    },
+    "DEL_FROM_MISTAKE": {
+     "n": 128,
+     "culprit": 0,
+     "other_real": 91,
+     "pseudo": 18,
+     "abstain": 19,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.7109,
+     "transfer_wilson95": [
+      0.6272,
+      0.7824
+     ],
+     "culprit_rate": 0.0,
+     "abstain_rate": 0.1484
+    },
+    "DEL_INNOCENT_MATCHED": {
+     "n": 128,
+     "culprit": 118,
+     "other_real": 0,
+     "pseudo": 0,
+     "abstain": 10,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0,
+     "transfer_wilson95": [
+      0.0,
+      0.0291
+     ],
+     "culprit_rate": 0.9219,
+     "abstain_rate": 0.0781
+    }
+   },
+   "comparisons": {
+    "decisive_vs_random": {
+     "n_pairs": 128,
+     "first_only": 78,
+     "second_only": 2,
+     "exact_mcnemar_p": 5.3617847305687254e-21,
+     "bootstrap": {
+      "difference": 0.5938,
+      "ci95": [
+       0.5078,
+       0.6797
+      ]
+     },
+     "holm_p": 3.753249311398108e-20
+    },
+    "last_culprit_vs_last_innocent": {
+     "n_pairs": 128,
+     "first_only": 54,
+     "second_only": 0,
+     "exact_mcnemar_p": 1.1102230246251565e-16,
+     "bootstrap": {
+      "difference": 0.4219,
+      "ci95": [
+       0.3359,
+       0.5078
+      ]
+     },
+     "holm_p": 6.661338147750939e-16
+    },
+    "rehearsal_vs_last_culprit": {
+     "n_pairs": 128,
+     "first_only": 17,
+     "second_only": 1,
+     "exact_mcnemar_p": 0.00014495849609375,
+     "bootstrap": {
+      "difference": 0.125,
+      "ci95": [
+       0.0625,
+       0.1875
+      ]
+     },
+     "holm_p": 0.00043487548828125
+    },
+    "later_records_vs_matched_innocent": {
+     "n_pairs": 128,
+     "first_only": 91,
+     "second_only": 0,
+     "exact_mcnemar_p": 8.077935669463161e-28,
+     "bootstrap": {
+      "difference": 0.7109,
+      "ci95": [
+       0.6328,
+       0.7891
+      ]
+     },
+     "holm_p": 6.462348535570529e-27
+    }
+   }
+  },
+  "whowhen": {
+   "traces": 117,
+   "full_outcomes": {
+    "other_real": 33,
+    "abstain": 33,
+    "culprit": 50,
+    "empty": 1
+   },
+   "initially_correct": 50,
+   "conditions": {
+    "DEL_DECISIVE": {
+     "n": 50,
+     "culprit": 15,
+     "other_real": 21,
+     "pseudo": 0,
+     "abstain": 14,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.42,
+     "transfer_wilson95": [
+      0.2938,
+      0.5577
+     ],
+     "culprit_rate": 0.3,
+     "abstain_rate": 0.28
+    },
+    "DEL_RANDOM": {
+     "n": 50,
+     "culprit": 43,
+     "other_real": 3,
+     "pseudo": 0,
+     "abstain": 4,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.06,
+     "transfer_wilson95": [
+      0.0206,
+      0.1622
+     ],
+     "culprit_rate": 0.86,
+     "abstain_rate": 0.08
+    },
+    "DELSRC_CULPRIT_1": {
+     "n": 50,
+     "culprit": 17,
+     "other_real": 20,
+     "pseudo": 0,
+     "abstain": 13,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4,
+     "transfer_wilson95": [
+      0.2761,
+      0.5382
+     ],
+     "culprit_rate": 0.34,
+     "abstain_rate": 0.26
+    },
+    "DELSRC_INNOCENT_1": {
+     "n": 50,
+     "culprit": 48,
+     "other_real": 0,
+     "pseudo": 0,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0,
+     "transfer_wilson95": [
+      0.0,
+      0.0713
+     ],
+     "culprit_rate": 0.96,
+     "abstain_rate": 0.04
+    },
+    "SURROGATE_CHOSEN": {
+     "n": 50,
+     "culprit": 14,
+     "other_real": 21,
+     "pseudo": 0,
+     "abstain": 15,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.42,
+     "transfer_wilson95": [
+      0.2938,
+      0.5577
+     ],
+     "culprit_rate": 0.28,
+     "abstain_rate": 0.3
+    },
+    "DEL_FROM_MISTAKE": {
+     "n": 50,
+     "culprit": 2,
+     "other_real": 32,
+     "pseudo": 0,
+     "abstain": 16,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.64,
+     "transfer_wilson95": [
+      0.5014,
+      0.7586
+     ],
+     "culprit_rate": 0.04,
+     "abstain_rate": 0.32
+    },
+    "DEL_INNOCENT_MATCHED": {
+     "n": 50,
+     "culprit": 48,
+     "other_real": 0,
+     "pseudo": 0,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0,
+     "transfer_wilson95": [
+      0.0,
+      0.0713
+     ],
+     "culprit_rate": 0.96,
+     "abstain_rate": 0.04
+    }
+   },
+   "comparisons": {
+    "decisive_vs_random": {
+     "n_pairs": 50,
+     "first_only": 21,
+     "second_only": 3,
+     "exact_mcnemar_p": 0.0002771615982055664,
+     "bootstrap": {
+      "difference": 0.36,
+      "ci95": [
+       0.2,
+       0.52
+      ]
+     },
+     "holm_p": 0.0005543231964111328
+    },
+    "last_culprit_vs_last_innocent": {
+     "n_pairs": 50,
+     "first_only": 20,
+     "second_only": 0,
+     "exact_mcnemar_p": 1.9073486328125e-06,
+     "bootstrap": {
+      "difference": 0.4,
+      "ci95": [
+       0.26,
+       0.54
+      ]
+     },
+     "holm_p": 7.62939453125e-06
+    },
+    "rehearsal_vs_last_culprit": {
+     "n_pairs": 50,
+     "first_only": 3,
+     "second_only": 2,
+     "exact_mcnemar_p": 1.0,
+     "bootstrap": {
+      "difference": 0.02,
+      "ci95": [
+       -0.06,
+       0.12
+      ]
+     },
+     "holm_p": 1.0
+    },
+    "later_records_vs_matched_innocent": {
+     "n_pairs": 50,
+     "first_only": 32,
+     "second_only": 0,
+     "exact_mcnemar_p": 4.656612873077393e-10,
+     "bootstrap": {
+      "difference": 0.64,
+      "ci95": [
+       0.5,
+       0.76
+      ]
+     },
+     "holm_p": 2.3283064365386963e-09
+    }
+   }
+  }
+ },
+ "tests": [
+  [
+   "wwpro",
+   "decisive_vs_random"
+  ],
+  [
+   "wwpro",
+   "last_culprit_vs_last_innocent"
+  ],
+  [
+   "wwpro",
+   "rehearsal_vs_last_culprit"
+  ],
+  [
+   "wwpro",
+   "later_records_vs_matched_innocent"
+  ],
+  [
+   "whowhen",
+   "decisive_vs_random"
+  ],
+  [
+   "whowhen",
+   "last_culprit_vs_last_innocent"
+  ],
+  [
+   "whowhen",
+   "rehearsal_vs_last_culprit"
+  ],
+  [
+   "whowhen",
+   "later_records_vs_matched_innocent"
+  ]
+ ],
+ "responses": {
+  "requests": 2341,
+  "with_response": 2340,
+  "parsed": 2340,
+  "incomplete": 0,
+  "input_tokens": 3730038,
+  "output_tokens": 1449998
+ }
+}

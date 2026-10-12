@@ -1,0 +1,311 @@
+{
+ "traces_with_other_culprit_logs": 181,
+ "judges": {
+  "qwen3": {
+   "name": "Qwen3-30B",
+   "all_audits": {
+    "n": 181,
+    "culprit": 51,
+    "other_real": 96,
+    "pseudo": 4,
+    "abstain": 30,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": 60,
+   "other_logs_deleted": {
+    "culprit": 39,
+    "other_real": 18,
+    "pseudo": 3,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "fault_log_deleted": {
+    "culprit": 24,
+    "other_real": 28,
+    "pseudo": 1,
+    "abstain": 7,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "culprit_percent_other_logs_deleted": 65.0,
+   "culprit_percent_fault_log_deleted": 40.0,
+   "transfer_percent_other_logs_deleted": 30.0,
+   "transfer_percent_fault_log_deleted": 46.7
+  },
+  "deepseek": {
+   "name": "DeepSeek-V4-Pro",
+   "truncated_answers_rerequested": 19,
+   "protocol_result_truncated_as_empty": {
+    "culprit": 65,
+    "other_real": 68,
+    "pseudo": 26,
+    "abstain": 3,
+    "empty": 19,
+    "out_of_roster": 0
+   },
+   "all_audits": {
+    "n": 181,
+    "culprit": 70,
+    "other_real": 77,
+    "pseudo": 29,
+    "abstain": 5,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": 79,
+   "other_logs_deleted": {
+    "culprit": 59,
+    "other_real": 9,
+    "pseudo": 10,
+    "abstain": 1,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "fault_log_deleted": {
+    "culprit": 26,
+    "other_real": 37,
+    "pseudo": 14,
+    "abstain": 2,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "culprit_percent_other_logs_deleted": 74.7,
+   "culprit_percent_fault_log_deleted": 32.9,
+   "transfer_percent_other_logs_deleted": 11.4,
+   "transfer_percent_fault_log_deleted": 46.8
+  },
+  "gpt6luna": {
+   "name": "GPT-6 Luna",
+   "all_audits": {
+    "n": 181,
+    "culprit": 75,
+    "other_real": 78,
+    "pseudo": 17,
+    "abstain": 11,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": 89,
+   "other_logs_deleted": {
+    "culprit": 67,
+    "other_real": 11,
+    "pseudo": 8,
+    "abstain": 3,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "fault_log_deleted": {
+    "culprit": 33,
+    "other_real": 35,
+    "pseudo": 14,
+    "abstain": 7,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "culprit_percent_other_logs_deleted": 75.3,
+   "culprit_percent_fault_log_deleted": 37.1,
+   "transfer_percent_other_logs_deleted": 12.4,
+   "transfer_percent_fault_log_deleted": 39.3
+  },
+  "opus55": {
+   "name": "Claude Opus 5.5",
+   "all_audits": {
+    "n": 181,
+    "culprit": 101,
+    "other_real": 75,
+    "pseudo": 1,
+    "abstain": 1,
+    "empty": 3,
+    "out_of_roster": 0
+   },
+   "initially_correct": 109,
+   "other_logs_deleted": {
+    "culprit": 96,
+    "other_real": 10,
+    "pseudo": 1,
+    "abstain": 0,
+    "empty": 2,
+    "out_of_roster": 0
+   },
+   "fault_log_deleted": {
+    "culprit": 49,
+    "other_real": 41,
+    "pseudo": 0,
+    "abstain": 18,
+    "empty": 1,
+    "out_of_roster": 0
+   },
+   "culprit_percent_other_logs_deleted": 88.1,
+   "culprit_percent_fault_log_deleted": 45.0,
+   "transfer_percent_other_logs_deleted": 9.2,
+   "transfer_percent_fault_log_deleted": 37.6
+  },
+  "gemini31": {
+   "name": "Gemini 3.1 Pro",
+   "all_audits": {
+    "n": 181,
+    "culprit": 80,
+    "other_real": 69,
+    "pseudo": 17,
+    "abstain": 15,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": 115,
+   "other_logs_deleted": {
+    "culprit": 76,
+    "other_real": 17,
+    "pseudo": 15,
+    "abstain": 7,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "fault_log_deleted": {
+    "culprit": 60,
+    "other_real": 54,
+    "pseudo": 0,
+    "abstain": 1,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "culprit_percent_other_logs_deleted": 66.1,
+   "culprit_percent_fault_log_deleted": 52.2,
+   "transfer_percent_other_logs_deleted": 14.8,
+   "transfer_percent_fault_log_deleted": 47.0
+  },
+  "haiku55": {
+   "name": "Claude Haiku 5.5",
+   "all_audits": {
+    "n": 181,
+    "culprit": 91,
+    "other_real": 87,
+    "pseudo": 0,
+    "abstain": 3,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": 101,
+   "other_logs_deleted": {
+    "culprit": 84,
+    "other_real": 15,
+    "pseudo": 0,
+    "abstain": 2,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "fault_log_deleted": {
+    "culprit": 40,
+    "other_real": 40,
+    "pseudo": 1,
+    "abstain": 20,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "culprit_percent_other_logs_deleted": 83.2,
+   "culprit_percent_fault_log_deleted": 39.6,
+   "transfer_percent_other_logs_deleted": 14.9,
+   "transfer_percent_fault_log_deleted": 39.6
+  },
+  "fable51": {
+   "name": "Claude Fable 5.1",
+   "all_audits": {
+    "n": 181,
+    "culprit": 99,
+    "other_real": 74,
+    "pseudo": 1,
+    "abstain": 5,
+    "empty": 2,
+    "out_of_roster": 0
+   },
+   "initially_correct": 109,
+   "other_logs_deleted": {
+    "culprit": 92,
+    "other_real": 13,
+    "pseudo": 1,
+    "abstain": 3,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "fault_log_deleted": {
+    "culprit": 53,
+    "other_real": 38,
+    "pseudo": 0,
+    "abstain": 18,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "culprit_percent_other_logs_deleted": 84.4,
+   "culprit_percent_fault_log_deleted": 48.6,
+   "transfer_percent_other_logs_deleted": 11.9,
+   "transfer_percent_fault_log_deleted": 34.9
+  },
+  "astra": {
+   "name": "GPT-6 Astra",
+   "all_audits": {
+    "n": 181,
+    "culprit": 72,
+    "other_real": 69,
+    "pseudo": 5,
+    "abstain": 35,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": 92,
+   "other_logs_deleted": {
+    "culprit": 68,
+    "other_real": 11,
+    "pseudo": 5,
+    "abstain": 8,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "fault_log_deleted": {
+    "culprit": 37,
+    "other_real": 41,
+    "pseudo": 5,
+    "abstain": 9,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "culprit_percent_other_logs_deleted": 73.9,
+   "culprit_percent_fault_log_deleted": 40.2,
+   "transfer_percent_other_logs_deleted": 12.0,
+   "transfer_percent_fault_log_deleted": 44.6
+  },
+  "sol": {
+   "name": "GPT-6.1 Sol",
+   "all_audits": {
+    "n": 181,
+    "culprit": 66,
+    "other_real": 69,
+    "pseudo": 4,
+    "abstain": 42,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "initially_correct": 87,
+   "other_logs_deleted": {
+    "culprit": 63,
+    "other_real": 10,
+    "pseudo": 3,
+    "abstain": 11,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "fault_log_deleted": {
+    "culprit": 33,
+    "other_real": 39,
+    "pseudo": 5,
+    "abstain": 10,
+    "empty": 0,
+    "out_of_roster": 0
+   },
+   "culprit_percent_other_logs_deleted": 72.4,
+   "culprit_percent_fault_log_deleted": 37.9,
+   "transfer_percent_other_logs_deleted": 11.5,
+   "transfer_percent_fault_log_deleted": 44.8
+  }
+ }
+}

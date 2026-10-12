@@ -1,0 +1,190 @@
+{
+ "ids": [
+  "gsm8k-multicall-0204",
+  "gsm8k-multicall-0207",
+  "gsm8k-multicall-0209",
+  "gsm8k-multicall-0212",
+  "gsm8k-multicall-0218",
+  "gsm8k-multicall-0221",
+  "gsm8k-multicall-0223",
+  "gsm8k-multicall-0225",
+  "gsm8k-multicall-0227",
+  "gsm8k-multicall-0231",
+  "gsm8k-multicall-0235",
+  "gsm8k-multicall-0238",
+  "gsm8k-multicall-0242",
+  "gsm8k-multicall-0245",
+  "gsm8k-multicall-0247",
+  "gsm8k-multicall-0256",
+  "gsm8k-multicall-0259",
+  "gsm8k-multicall-0260",
+  "gsm8k-multicall-0261",
+  "gsm8k-multicall-0264",
+  "gsm8k-multicall-0265",
+  "gsm8k-multicall-0273",
+  "gsm8k-multicall-0276",
+  "gsm8k-multicall-0277",
+  "gsm8k-multicall-0284",
+  "gsm8k-multicall-0289",
+  "gsm8k-multicall-0291",
+  "gsm8k-multicall-0300",
+  "gsm8k-multicall-0304",
+  "gsm8k-multicall-0307"
+ ],
+ "primary_ids": [
+  "gsm8k-multicall-0204",
+  "gsm8k-multicall-0207",
+  "gsm8k-multicall-0209",
+  "gsm8k-multicall-0212",
+  "gsm8k-multicall-0218",
+  "gsm8k-multicall-0221",
+  "gsm8k-multicall-0223",
+  "gsm8k-multicall-0225",
+  "gsm8k-multicall-0227",
+  "gsm8k-multicall-0231",
+  "gsm8k-multicall-0235",
+  "gsm8k-multicall-0238",
+  "gsm8k-multicall-0242",
+  "gsm8k-multicall-0245",
+  "gsm8k-multicall-0247",
+  "gsm8k-multicall-0256",
+  "gsm8k-multicall-0259",
+  "gsm8k-multicall-0260",
+  "gsm8k-multicall-0261",
+  "gsm8k-multicall-0264",
+  "gsm8k-multicall-0265",
+  "gsm8k-multicall-0273",
+  "gsm8k-multicall-0276",
+  "gsm8k-multicall-0277",
+  "gsm8k-multicall-0284",
+  "gsm8k-multicall-0289",
+  "gsm8k-multicall-0291",
+  "gsm8k-multicall-0300",
+  "gsm8k-multicall-0304",
+  "gsm8k-multicall-0307"
+ ],
+ "alias_maps": {
+  "gsm8k-multicall-0307": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0247": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0265": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0300": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0245": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0235": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0225": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0273": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0256": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0221": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0204": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0227": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0223": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0260": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0284": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-multicall-0276": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0212": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0231": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0277": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0289": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0291": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0261": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0238": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0264": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0218": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0207": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0242": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0304": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0209": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-multicall-0259": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  }
+ },
+ "selection": "First30 qualifying natural failures in fixed test indices200:400, before judge responses.",
+ "label_review": "application_design/multicall_collection/label_review.json"
+}

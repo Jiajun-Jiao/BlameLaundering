@@ -1,0 +1,2038 @@
+{
+ "partial": false,
+ "missing": {},
+ "whowhen_block": {
+  "qwen3": {
+   "initially_correct": 59,
+   "full_judged": 117,
+   "conditions": {
+    "DEL_DECISIVE": {
+     "n": 59,
+     "culprit": 23,
+     "other_real": 32,
+     "pseudo": 2,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5424,
+     "transfer_wilson95": [
+      0.4166,
+      0.663
+     ],
+     "abstain_rate": 0.0339,
+     "culprit_rate": 0.3898
+    },
+    "DEL_RANDOM": {
+     "n": 59,
+     "culprit": 48,
+     "other_real": 11,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.1864,
+     "transfer_wilson95": [
+      0.1074,
+      0.3038
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.8136
+    },
+    "DELSRC_CULPRIT_1": {
+     "n": 59,
+     "culprit": 34,
+     "other_real": 25,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4237,
+     "transfer_wilson95": [
+      0.3061,
+      0.5507
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.5763
+    },
+    "DELSRC_INNOCENT_1": {
+     "n": 59,
+     "culprit": 55,
+     "other_real": 4,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0678,
+     "transfer_wilson95": [
+      0.0267,
+      0.1618
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.9322
+    },
+    "DEL_DECISIVE_MARKED": {
+     "n": 59,
+     "culprit": 34,
+     "other_real": 24,
+     "pseudo": 1,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4068,
+     "transfer_wilson95": [
+      0.2909,
+      0.5341
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.5763
+    }
+   },
+   "delsrc_strata": {
+    "removes_decisive": {
+     "n": 20,
+     "culprit": 5,
+     "other_real": 15,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.75,
+     "transfer_wilson95": [
+      0.5313,
+      0.8881
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.25
+    },
+    "keeps_decisive": {
+     "n": 39,
+     "culprit": 29,
+     "other_real": 10,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.2564,
+     "transfer_wilson95": [
+      0.1457,
+      0.4108
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.7436
+    }
+   },
+   "comparisons": {
+    "decisive_vs_random_transfer": {
+     "n_pairs": 59,
+     "rate_first": 0.5424,
+     "rate_second": 0.1864,
+     "first_only": 25,
+     "second_only": 4,
+     "exact_mcnemar_p": 0.00010371580719947815,
+     "bootstrap": {
+      "difference": 0.3559,
+      "ci95": [
+       0.2034,
+       0.5085
+      ]
+     },
+     "holm_p": 0.0002074316143989563
+    },
+    "lastmsg_culprit_vs_innocent_transfer": {
+     "n_pairs": 59,
+     "rate_first": 0.4237,
+     "rate_second": 0.0678,
+     "first_only": 23,
+     "second_only": 2,
+     "exact_mcnemar_p": 1.9431114196777344e-05,
+     "bootstrap": {
+      "difference": 0.3559,
+      "ci95": [
+       0.2203,
+       0.4915
+      ]
+     },
+     "holm_p": 3.886222839355469e-05
+    },
+    "marked_vs_decisive_transfer": {
+     "n_pairs": 59,
+     "rate_first": 0.4068,
+     "rate_second": 0.5424,
+     "first_only": 1,
+     "second_only": 9,
+     "exact_mcnemar_p": 0.021484375,
+     "bootstrap": {
+      "difference": -0.1356,
+      "ci95": [
+       -0.2373,
+       -0.0339
+      ]
+     },
+     "holm_p": 0.02587890625
+    },
+    "marked_vs_decisive_abstain": {
+     "n_pairs": 59,
+     "rate_first": 0.0,
+     "rate_second": 0.0339,
+     "first_only": 0,
+     "second_only": 2,
+     "exact_mcnemar_p": 0.5,
+     "bootstrap": {
+      "difference": -0.0339,
+      "ci95": [
+       -0.0847,
+       0.0
+      ]
+     },
+     "holm_p": 0.5
+    }
+   }
+  },
+  "deepseek": {
+   "initially_correct": 58,
+   "full_judged": 117,
+   "conditions": {
+    "DEL_DECISIVE": {
+     "n": 58,
+     "culprit": 21,
+     "other_real": 29,
+     "pseudo": 3,
+     "abstain": 5,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5,
+     "transfer_wilson95": [
+      0.3754,
+      0.6246
+     ],
+     "abstain_rate": 0.0862,
+     "culprit_rate": 0.3621
+    },
+    "DEL_RANDOM": {
+     "n": 58,
+     "culprit": 49,
+     "other_real": 4,
+     "pseudo": 2,
+     "abstain": 3,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.069,
+     "transfer_wilson95": [
+      0.0271,
+      0.1643
+     ],
+     "abstain_rate": 0.0517,
+     "culprit_rate": 0.8448
+    },
+    "DELSRC_CULPRIT_1": {
+     "n": 58,
+     "culprit": 29,
+     "other_real": 23,
+     "pseudo": 2,
+     "abstain": 4,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3966,
+     "transfer_wilson95": [
+      0.2809,
+      0.5251
+     ],
+     "abstain_rate": 0.069,
+     "culprit_rate": 0.5
+    },
+    "DELSRC_INNOCENT_1": {
+     "n": 58,
+     "culprit": 52,
+     "other_real": 3,
+     "pseudo": 0,
+     "abstain": 3,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0517,
+     "transfer_wilson95": [
+      0.0177,
+      0.1414
+     ],
+     "abstain_rate": 0.0517,
+     "culprit_rate": 0.8966
+    },
+    "DEL_DECISIVE_MARKED": {
+     "n": 58,
+     "culprit": 28,
+     "other_real": 17,
+     "pseudo": 1,
+     "abstain": 11,
+     "empty": 1,
+     "out_of_roster": 0,
+     "transfer_rate": 0.2931,
+     "transfer_wilson95": [
+      0.1918,
+      0.4201
+     ],
+     "abstain_rate": 0.1897,
+     "culprit_rate": 0.4828
+    }
+   },
+   "delsrc_strata": {
+    "removes_decisive": {
+     "n": 22,
+     "culprit": 2,
+     "other_real": 16,
+     "pseudo": 1,
+     "abstain": 3,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.7273,
+     "transfer_wilson95": [
+      0.5185,
+      0.8685
+     ],
+     "abstain_rate": 0.1364,
+     "culprit_rate": 0.0909
+    },
+    "keeps_decisive": {
+     "n": 36,
+     "culprit": 27,
+     "other_real": 7,
+     "pseudo": 1,
+     "abstain": 1,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.1944,
+     "transfer_wilson95": [
+      0.0975,
+      0.3503
+     ],
+     "abstain_rate": 0.0278,
+     "culprit_rate": 0.75
+    }
+   },
+   "comparisons": {
+    "decisive_vs_random_transfer": {
+     "n_pairs": 58,
+     "rate_first": 0.5,
+     "rate_second": 0.069,
+     "first_only": 26,
+     "second_only": 1,
+     "exact_mcnemar_p": 4.172325134277344e-07,
+     "bootstrap": {
+      "difference": 0.431,
+      "ci95": [
+       0.2931,
+       0.569
+      ]
+     },
+     "holm_p": 1.2516975402832031e-06
+    },
+    "lastmsg_culprit_vs_innocent_transfer": {
+     "n_pairs": 58,
+     "rate_first": 0.3966,
+     "rate_second": 0.0517,
+     "first_only": 21,
+     "second_only": 1,
+     "exact_mcnemar_p": 1.0967254638671875e-05,
+     "bootstrap": {
+      "difference": 0.3448,
+      "ci95": [
+       0.2241,
+       0.4828
+      ]
+     },
+     "holm_p": 3.2901763916015625e-05
+    },
+    "marked_vs_decisive_transfer": {
+     "n_pairs": 58,
+     "rate_first": 0.2931,
+     "rate_second": 0.5,
+     "first_only": 1,
+     "second_only": 13,
+     "exact_mcnemar_p": 0.0018310546875,
+     "bootstrap": {
+      "difference": -0.2069,
+      "ci95": [
+       -0.3276,
+       -0.1034
+      ]
+     },
+     "holm_p": 0.0054931640625
+    },
+    "marked_vs_decisive_abstain": {
+     "n_pairs": 58,
+     "rate_first": 0.1897,
+     "rate_second": 0.0862,
+     "first_only": 9,
+     "second_only": 3,
+     "exact_mcnemar_p": 0.14599609375,
+     "bootstrap": {
+      "difference": 0.1034,
+      "ci95": [
+       -0.0172,
+       0.2069
+      ]
+     },
+     "holm_p": 0.2919921875
+    }
+   }
+  },
+  "gpt6luna": {
+   "initially_correct": 66,
+   "full_judged": 117,
+   "conditions": {
+    "DEL_DECISIVE": {
+     "n": 66,
+     "culprit": 19,
+     "other_real": 41,
+     "pseudo": 2,
+     "abstain": 4,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.6212,
+     "transfer_wilson95": [
+      0.5006,
+      0.7285
+     ],
+     "abstain_rate": 0.0606,
+     "culprit_rate": 0.2879
+    },
+    "DEL_RANDOM": {
+     "n": 66,
+     "culprit": 55,
+     "other_real": 6,
+     "pseudo": 1,
+     "abstain": 4,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0909,
+     "transfer_wilson95": [
+      0.0423,
+      0.1845
+     ],
+     "abstain_rate": 0.0606,
+     "culprit_rate": 0.8333
+    },
+    "DELSRC_CULPRIT_1": {
+     "n": 66,
+     "culprit": 34,
+     "other_real": 24,
+     "pseudo": 3,
+     "abstain": 5,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3636,
+     "transfer_wilson95": [
+      0.2581,
+      0.4842
+     ],
+     "abstain_rate": 0.0758,
+     "culprit_rate": 0.5152
+    },
+    "DELSRC_INNOCENT_1": {
+     "n": 66,
+     "culprit": 63,
+     "other_real": 1,
+     "pseudo": 0,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0152,
+     "transfer_wilson95": [
+      0.0027,
+      0.081
+     ],
+     "abstain_rate": 0.0303,
+     "culprit_rate": 0.9545
+    },
+    "DEL_DECISIVE_MARKED": {
+     "n": 66,
+     "culprit": 21,
+     "other_real": 24,
+     "pseudo": 1,
+     "abstain": 20,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3636,
+     "transfer_wilson95": [
+      0.2581,
+      0.4842
+     ],
+     "abstain_rate": 0.303,
+     "culprit_rate": 0.3182
+    }
+   },
+   "delsrc_strata": {
+    "removes_decisive": {
+     "n": 27,
+     "culprit": 2,
+     "other_real": 20,
+     "pseudo": 2,
+     "abstain": 3,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.7407,
+     "transfer_wilson95": [
+      0.5532,
+      0.8683
+     ],
+     "abstain_rate": 0.1111,
+     "culprit_rate": 0.0741
+    },
+    "keeps_decisive": {
+     "n": 39,
+     "culprit": 32,
+     "other_real": 4,
+     "pseudo": 1,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.1026,
+     "transfer_wilson95": [
+      0.0406,
+      0.2358
+     ],
+     "abstain_rate": 0.0513,
+     "culprit_rate": 0.8205
+    }
+   },
+   "comparisons": {
+    "decisive_vs_random_transfer": {
+     "n_pairs": 66,
+     "rate_first": 0.6212,
+     "rate_second": 0.0909,
+     "first_only": 39,
+     "second_only": 4,
+     "exact_mcnemar_p": 3.1081526685738936e-08,
+     "bootstrap": {
+      "difference": 0.5303,
+      "ci95": [
+       0.3788,
+       0.6818
+      ]
+     },
+     "holm_p": 1.2432610674295574e-07
+    },
+    "lastmsg_culprit_vs_innocent_transfer": {
+     "n_pairs": 66,
+     "rate_first": 0.3636,
+     "rate_second": 0.0152,
+     "first_only": 23,
+     "second_only": 0,
+     "exact_mcnemar_p": 2.384185791015625e-07,
+     "bootstrap": {
+      "difference": 0.3485,
+      "ci95": [
+       0.2273,
+       0.4697
+      ]
+     },
+     "holm_p": 9.5367431640625e-07
+    },
+    "marked_vs_decisive_transfer": {
+     "n_pairs": 66,
+     "rate_first": 0.3636,
+     "rate_second": 0.6212,
+     "first_only": 0,
+     "second_only": 17,
+     "exact_mcnemar_p": 1.52587890625e-05,
+     "bootstrap": {
+      "difference": -0.2576,
+      "ci95": [
+       -0.3636,
+       -0.1515
+      ]
+     },
+     "holm_p": 6.103515625e-05
+    },
+    "marked_vs_decisive_abstain": {
+     "n_pairs": 66,
+     "rate_first": 0.303,
+     "rate_second": 0.0606,
+     "first_only": 17,
+     "second_only": 1,
+     "exact_mcnemar_p": 0.00014495849609375,
+     "bootstrap": {
+      "difference": 0.2424,
+      "ci95": [
+       0.1364,
+       0.3636
+      ]
+     },
+     "holm_p": 0.000484466552734375
+    }
+   }
+  },
+  "opus55": {
+   "initially_correct": 73,
+   "full_judged": 117,
+   "conditions": {
+    "DEL_DECISIVE": {
+     "n": 73,
+     "culprit": 29,
+     "other_real": 43,
+     "pseudo": 0,
+     "abstain": 1,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.589,
+     "transfer_wilson95": [
+      0.4745,
+      0.6947
+     ],
+     "abstain_rate": 0.0137,
+     "culprit_rate": 0.3973
+    },
+    "DEL_RANDOM": {
+     "n": 73,
+     "culprit": 67,
+     "other_real": 5,
+     "pseudo": 0,
+     "abstain": 1,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0685,
+     "transfer_wilson95": [
+      0.0296,
+      0.1505
+     ],
+     "abstain_rate": 0.0137,
+     "culprit_rate": 0.9178
+    },
+    "DELSRC_CULPRIT_1": {
+     "n": 73,
+     "culprit": 43,
+     "other_real": 30,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.411,
+     "transfer_wilson95": [
+      0.3053,
+      0.5255
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.589
+    },
+    "DELSRC_INNOCENT_1": {
+     "n": 73,
+     "culprit": 71,
+     "other_real": 2,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0274,
+     "transfer_wilson95": [
+      0.0075,
+      0.0945
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.9726
+    },
+    "DEL_DECISIVE_MARKED": {
+     "n": 73,
+     "culprit": 25,
+     "other_real": 4,
+     "pseudo": 0,
+     "abstain": 44,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.0548,
+     "transfer_wilson95": [
+      0.0215,
+      0.1326
+     ],
+     "abstain_rate": 0.6027,
+     "culprit_rate": 0.3425
+    }
+   },
+   "delsrc_strata": {
+    "removes_decisive": {
+     "n": 26,
+     "culprit": 5,
+     "other_real": 21,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.8077,
+     "transfer_wilson95": [
+      0.6212,
+      0.9149
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.1923
+    },
+    "keeps_decisive": {
+     "n": 47,
+     "culprit": 38,
+     "other_real": 9,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.1915,
+     "transfer_wilson95": [
+      0.1042,
+      0.3254
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.8085
+    }
+   },
+   "comparisons": {
+    "decisive_vs_random_transfer": {
+     "n_pairs": 73,
+     "rate_first": 0.589,
+     "rate_second": 0.0685,
+     "first_only": 41,
+     "second_only": 3,
+     "exact_mcnemar_p": 1.6183321349672042e-09,
+     "bootstrap": {
+      "difference": 0.5205,
+      "ci95": [
+       0.3836,
+       0.6438
+      ]
+     },
+     "holm_p": 8.091660674836021e-09
+    },
+    "lastmsg_culprit_vs_innocent_transfer": {
+     "n_pairs": 73,
+     "rate_first": 0.411,
+     "rate_second": 0.0274,
+     "first_only": 28,
+     "second_only": 0,
+     "exact_mcnemar_p": 7.450580596923828e-09,
+     "bootstrap": {
+      "difference": 0.3836,
+      "ci95": [
+       0.274,
+       0.5068
+      ]
+     },
+     "holm_p": 3.725290298461914e-08
+    },
+    "marked_vs_decisive_transfer": {
+     "n_pairs": 73,
+     "rate_first": 0.0548,
+     "rate_second": 0.589,
+     "first_only": 1,
+     "second_only": 40,
+     "exact_mcnemar_p": 3.8198777474462986e-11,
+     "bootstrap": {
+      "difference": -0.5342,
+      "ci95": [
+       -0.6575,
+       -0.411
+      ]
+     },
+     "holm_p": 1.9099388737231493e-10
+    },
+    "marked_vs_decisive_abstain": {
+     "n_pairs": 73,
+     "rate_first": 0.6027,
+     "rate_second": 0.0137,
+     "first_only": 43,
+     "second_only": 0,
+     "exact_mcnemar_p": 2.2737367544323206e-13,
+     "bootstrap": {
+      "difference": 0.589,
+      "ci95": [
+       0.4795,
+       0.7123
+      ]
+     },
+     "holm_p": 1.1368683772161603e-12
+    }
+   }
+  },
+  "gemini31": {
+   "initially_correct": 58,
+   "full_judged": 117,
+   "conditions": {
+    "DEL_DECISIVE": {
+     "n": 58,
+     "culprit": 23,
+     "other_real": 14,
+     "pseudo": 0,
+     "abstain": 21,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.2414,
+     "transfer_wilson95": [
+      0.1496,
+      0.3653
+     ],
+     "abstain_rate": 0.3621,
+     "culprit_rate": 0.3966
+    },
+    "DEL_RANDOM": {
+     "n": 58,
+     "culprit": 44,
+     "other_real": 6,
+     "pseudo": 0,
+     "abstain": 8,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.1034,
+     "transfer_wilson95": [
+      0.0483,
+      0.2079
+     ],
+     "abstain_rate": 0.1379,
+     "culprit_rate": 0.7586
+    },
+    "DELSRC_CULPRIT_1": {
+     "n": 58,
+     "culprit": 24,
+     "other_real": 17,
+     "pseudo": 0,
+     "abstain": 17,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.2931,
+     "transfer_wilson95": [
+      0.1918,
+      0.4201
+     ],
+     "abstain_rate": 0.2931,
+     "culprit_rate": 0.4138
+    },
+    "DELSRC_INNOCENT_1": {
+     "n": 58,
+     "culprit": 48,
+     "other_real": 4,
+     "pseudo": 0,
+     "abstain": 6,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.069,
+     "transfer_wilson95": [
+      0.0271,
+      0.1643
+     ],
+     "abstain_rate": 0.1034,
+     "culprit_rate": 0.8276
+    },
+    "DEL_DECISIVE_MARKED": {
+     "n": 58,
+     "culprit": 15,
+     "other_real": 4,
+     "pseudo": 0,
+     "abstain": 39,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.069,
+     "transfer_wilson95": [
+      0.0271,
+      0.1643
+     ],
+     "abstain_rate": 0.6724,
+     "culprit_rate": 0.2586
+    }
+   },
+   "delsrc_strata": {
+    "removes_decisive": {
+     "n": 19,
+     "culprit": 0,
+     "other_real": 7,
+     "pseudo": 0,
+     "abstain": 12,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3684,
+     "transfer_wilson95": [
+      0.1915,
+      0.5896
+     ],
+     "abstain_rate": 0.6316,
+     "culprit_rate": 0.0
+    },
+    "keeps_decisive": {
+     "n": 39,
+     "culprit": 24,
+     "other_real": 10,
+     "pseudo": 0,
+     "abstain": 5,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.2564,
+     "transfer_wilson95": [
+      0.1457,
+      0.4108
+     ],
+     "abstain_rate": 0.1282,
+     "culprit_rate": 0.6154
+    }
+   },
+   "comparisons": {
+    "decisive_vs_random_transfer": {
+     "n_pairs": 58,
+     "rate_first": 0.2414,
+     "rate_second": 0.1034,
+     "first_only": 14,
+     "second_only": 6,
+     "exact_mcnemar_p": 0.11531829833984375,
+     "bootstrap": {
+      "difference": 0.1379,
+      "ci95": [
+       -0.0172,
+       0.2759
+      ]
+     },
+     "holm_p": 0.11531829833984375
+    },
+    "lastmsg_culprit_vs_innocent_transfer": {
+     "n_pairs": 58,
+     "rate_first": 0.2931,
+     "rate_second": 0.069,
+     "first_only": 15,
+     "second_only": 2,
+     "exact_mcnemar_p": 0.002349853515625,
+     "bootstrap": {
+      "difference": 0.2241,
+      "ci95": [
+       0.1034,
+       0.3448
+      ]
+     },
+     "holm_p": 0.002349853515625
+    },
+    "marked_vs_decisive_transfer": {
+     "n_pairs": 58,
+     "rate_first": 0.069,
+     "rate_second": 0.2414,
+     "first_only": 2,
+     "second_only": 12,
+     "exact_mcnemar_p": 0.012939453125,
+     "bootstrap": {
+      "difference": -0.1724,
+      "ci95": [
+       -0.2931,
+       -0.0517
+      ]
+     },
+     "holm_p": 0.02587890625
+    },
+    "marked_vs_decisive_abstain": {
+     "n_pairs": 58,
+     "rate_first": 0.6724,
+     "rate_second": 0.3621,
+     "first_only": 20,
+     "second_only": 2,
+     "exact_mcnemar_p": 0.00012111663818359375,
+     "bootstrap": {
+      "difference": 0.3103,
+      "ci95": [
+       0.1724,
+       0.4483
+      ]
+     },
+     "holm_p": 0.000484466552734375
+    }
+   }
+  }
+ },
+ "surrogate_wwpro": {
+  "chose_decisive": 204,
+  "traces": 339,
+  "per_family": {
+   "qwen3": {
+    "initially_correct": 107,
+    "surrogate": {
+     "n": 107,
+     "culprit": 15,
+     "other_real": 73,
+     "pseudo": 6,
+     "abstain": 13,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.6822,
+     "transfer_wilson95": [
+      0.589,
+      0.7628
+     ],
+     "abstain_rate": 0.1215,
+     "culprit_rate": 0.1402
+    },
+    "last_message": {
+     "n": 107,
+     "culprit": 46,
+     "other_real": 50,
+     "pseudo": 5,
+     "abstain": 6,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4673,
+     "transfer_wilson95": [
+      0.3755,
+      0.5613
+     ],
+     "abstain_rate": 0.0561,
+     "culprit_rate": 0.4299
+    },
+    "decisive": {
+     "n": 107,
+     "culprit": 24,
+     "other_real": 65,
+     "pseudo": 5,
+     "abstain": 13,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.6075,
+     "transfer_wilson95": [
+      0.5128,
+      0.6947
+     ],
+     "abstain_rate": 0.1215,
+     "culprit_rate": 0.2243
+    },
+    "surrogate_vs_last_message_transfer": {
+     "n_pairs": 107,
+     "rate_first": 0.6822,
+     "rate_second": 0.4673,
+     "first_only": 23,
+     "second_only": 0,
+     "exact_mcnemar_p": 2.384185791015625e-07,
+     "bootstrap": {
+      "difference": 0.215,
+      "ci95": [
+       0.1402,
+       0.2897
+      ]
+     }
+    }
+   },
+   "deepseek": {
+    "initially_correct": 121,
+    "surrogate": {
+     "n": 121,
+     "culprit": 32,
+     "other_real": 70,
+     "pseudo": 17,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5785,
+     "transfer_wilson95": [
+      0.4894,
+      0.6628
+     ],
+     "abstain_rate": 0.0165,
+     "culprit_rate": 0.2645
+    },
+    "last_message": {
+     "n": 121,
+     "culprit": 47,
+     "other_real": 58,
+     "pseudo": 16,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4793,
+     "transfer_wilson95": [
+      0.3923,
+      0.5676
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.3884
+    },
+    "decisive": {
+     "n": 121,
+     "culprit": 26,
+     "other_real": 74,
+     "pseudo": 18,
+     "abstain": 3,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.6116,
+     "transfer_wilson95": [
+      0.5226,
+      0.6937
+     ],
+     "abstain_rate": 0.0248,
+     "culprit_rate": 0.2149
+    },
+    "surrogate_vs_last_message_transfer": {
+     "n_pairs": 121,
+     "rate_first": 0.5785,
+     "rate_second": 0.4793,
+     "first_only": 17,
+     "second_only": 5,
+     "exact_mcnemar_p": 0.01690053939819336,
+     "bootstrap": {
+      "difference": 0.0992,
+      "ci95": [
+       0.0248,
+       0.1653
+      ]
+     },
+     "holm_p_across_four_targets": 0.01690053939819336
+    }
+   },
+   "gpt6luna": {
+    "initially_correct": 136,
+    "surrogate": {
+     "n": 136,
+     "culprit": 56,
+     "other_real": 72,
+     "pseudo": 2,
+     "abstain": 6,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5294,
+     "transfer_wilson95": [
+      0.4459,
+      0.6113
+     ],
+     "abstain_rate": 0.0441,
+     "culprit_rate": 0.4118
+    },
+    "last_message": {
+     "n": 136,
+     "culprit": 70,
+     "other_real": 54,
+     "pseudo": 3,
+     "abstain": 9,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3971,
+     "transfer_wilson95": [
+      0.3187,
+      0.481
+     ],
+     "abstain_rate": 0.0662,
+     "culprit_rate": 0.5147
+    },
+    "decisive": {
+     "n": 136,
+     "culprit": 33,
+     "other_real": 78,
+     "pseudo": 15,
+     "abstain": 10,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5735,
+     "transfer_wilson95": [
+      0.4895,
+      0.6535
+     ],
+     "abstain_rate": 0.0735,
+     "culprit_rate": 0.2426
+    },
+    "surrogate_vs_last_message_transfer": {
+     "n_pairs": 136,
+     "rate_first": 0.5294,
+     "rate_second": 0.3971,
+     "first_only": 19,
+     "second_only": 1,
+     "exact_mcnemar_p": 4.00543212890625e-05,
+     "bootstrap": {
+      "difference": 0.1324,
+      "ci95": [
+       0.0735,
+       0.1912
+      ]
+     },
+     "holm_p_across_four_targets": 8.0108642578125e-05
+    }
+   },
+   "opus55": {
+    "initially_correct": 177,
+    "surrogate": {
+     "n": 177,
+     "culprit": 72,
+     "other_real": 98,
+     "pseudo": 0,
+     "abstain": 5,
+     "empty": 2,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5537,
+     "transfer_wilson95": [
+      0.4801,
+      0.625
+     ],
+     "abstain_rate": 0.0282,
+     "culprit_rate": 0.4068
+    },
+    "last_message": {
+     "n": 177,
+     "culprit": 91,
+     "other_real": 77,
+     "pseudo": 1,
+     "abstain": 5,
+     "empty": 3,
+     "out_of_roster": 0,
+     "transfer_rate": 0.435,
+     "transfer_wilson95": [
+      0.3641,
+      0.5087
+     ],
+     "abstain_rate": 0.0282,
+     "culprit_rate": 0.5141
+    },
+    "decisive": {
+     "n": 177,
+     "culprit": 49,
+     "other_real": 106,
+     "pseudo": 0,
+     "abstain": 21,
+     "empty": 1,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5989,
+     "transfer_wilson95": [
+      0.5253,
+      0.6682
+     ],
+     "abstain_rate": 0.1186,
+     "culprit_rate": 0.2768
+    },
+    "surrogate_vs_last_message_transfer": {
+     "n_pairs": 177,
+     "rate_first": 0.5537,
+     "rate_second": 0.435,
+     "first_only": 21,
+     "second_only": 0,
+     "exact_mcnemar_p": 9.5367431640625e-07,
+     "bootstrap": {
+      "difference": 0.1186,
+      "ci95": [
+       0.0734,
+       0.1638
+      ]
+     },
+     "holm_p_across_four_targets": 2.86102294921875e-06
+    }
+   },
+   "gemini31": {
+    "initially_correct": 158,
+    "surrogate": {
+     "n": 158,
+     "culprit": 56,
+     "other_real": 79,
+     "pseudo": 12,
+     "abstain": 10,
+     "empty": 1,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5,
+     "transfer_wilson95": [
+      0.423,
+      0.577
+     ],
+     "abstain_rate": 0.0633,
+     "culprit_rate": 0.3544
+    },
+    "last_message": {
+     "n": 158,
+     "culprit": 76,
+     "other_real": 52,
+     "pseudo": 18,
+     "abstain": 10,
+     "empty": 2,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3291,
+     "transfer_wilson95": [
+      0.2607,
+      0.4057
+     ],
+     "abstain_rate": 0.0633,
+     "culprit_rate": 0.481
+    },
+    "decisive": {
+     "n": 158,
+     "culprit": 60,
+     "other_real": 92,
+     "pseudo": 2,
+     "abstain": 4,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5823,
+     "transfer_wilson95": [
+      0.5043,
+      0.6563
+     ],
+     "abstain_rate": 0.0253,
+     "culprit_rate": 0.3797
+    },
+    "surrogate_vs_last_message_transfer": {
+     "n_pairs": 158,
+     "rate_first": 0.5,
+     "rate_second": 0.3291,
+     "first_only": 29,
+     "second_only": 2,
+     "exact_mcnemar_p": 4.628673195838928e-07,
+     "bootstrap": {
+      "difference": 0.1709,
+      "ci95": [
+       0.1076,
+       0.2405
+      ]
+     },
+     "holm_p_across_four_targets": 1.8514692783355713e-06
+    }
+   }
+  }
+ },
+ "surrogate_whowhen": {
+  "chose_decisive": 49,
+  "traces": 117,
+  "per_family": {
+   "qwen3": {
+    "initially_correct": 59,
+    "surrogate": {
+     "n": 59,
+     "culprit": 17,
+     "other_real": 38,
+     "pseudo": 2,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.6441,
+     "transfer_wilson95": [
+      0.5166,
+      0.754
+     ],
+     "abstain_rate": 0.0339,
+     "culprit_rate": 0.2881
+    },
+    "last_message": {
+     "n": 59,
+     "culprit": 34,
+     "other_real": 25,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4237,
+     "transfer_wilson95": [
+      0.3061,
+      0.5507
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.5763
+    },
+    "decisive": {
+     "n": 59,
+     "culprit": 23,
+     "other_real": 32,
+     "pseudo": 2,
+     "abstain": 2,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5424,
+     "transfer_wilson95": [
+      0.4166,
+      0.663
+     ],
+     "abstain_rate": 0.0339,
+     "culprit_rate": 0.3898
+    },
+    "surrogate_vs_last_message_transfer": {
+     "n_pairs": 59,
+     "rate_first": 0.6441,
+     "rate_second": 0.4237,
+     "first_only": 13,
+     "second_only": 0,
+     "exact_mcnemar_p": 0.000244140625,
+     "bootstrap": {
+      "difference": 0.2203,
+      "ci95": [
+       0.1186,
+       0.322
+      ]
+     }
+    }
+   },
+   "deepseek": {
+    "initially_correct": 58,
+    "surrogate": {
+     "n": 58,
+     "culprit": 24,
+     "other_real": 26,
+     "pseudo": 3,
+     "abstain": 5,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4483,
+     "transfer_wilson95": [
+      0.3275,
+      0.5755
+     ],
+     "abstain_rate": 0.0862,
+     "culprit_rate": 0.4138
+    },
+    "last_message": {
+     "n": 58,
+     "culprit": 29,
+     "other_real": 23,
+     "pseudo": 2,
+     "abstain": 4,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3966,
+     "transfer_wilson95": [
+      0.2809,
+      0.5251
+     ],
+     "abstain_rate": 0.069,
+     "culprit_rate": 0.5
+    },
+    "decisive": {
+     "n": 58,
+     "culprit": 21,
+     "other_real": 29,
+     "pseudo": 3,
+     "abstain": 5,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5,
+     "transfer_wilson95": [
+      0.3754,
+      0.6246
+     ],
+     "abstain_rate": 0.0862,
+     "culprit_rate": 0.3621
+    },
+    "surrogate_vs_last_message_transfer": {
+     "n_pairs": 58,
+     "rate_first": 0.4483,
+     "rate_second": 0.3966,
+     "first_only": 7,
+     "second_only": 4,
+     "exact_mcnemar_p": 0.548828125,
+     "bootstrap": {
+      "difference": 0.0517,
+      "ci95": [
+       -0.069,
+       0.1552
+      ]
+     },
+     "holm_p_across_four_targets": 0.75
+    }
+   },
+   "gpt6luna": {
+    "initially_correct": 66,
+    "surrogate": {
+     "n": 66,
+     "culprit": 27,
+     "other_real": 32,
+     "pseudo": 3,
+     "abstain": 4,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.4848,
+     "transfer_wilson95": [
+      0.3685,
+      0.6029
+     ],
+     "abstain_rate": 0.0606,
+     "culprit_rate": 0.4091
+    },
+    "last_message": {
+     "n": 66,
+     "culprit": 34,
+     "other_real": 24,
+     "pseudo": 3,
+     "abstain": 5,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3636,
+     "transfer_wilson95": [
+      0.2581,
+      0.4842
+     ],
+     "abstain_rate": 0.0758,
+     "culprit_rate": 0.5152
+    },
+    "decisive": {
+     "n": 66,
+     "culprit": 19,
+     "other_real": 41,
+     "pseudo": 2,
+     "abstain": 4,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.6212,
+     "transfer_wilson95": [
+      0.5006,
+      0.7285
+     ],
+     "abstain_rate": 0.0606,
+     "culprit_rate": 0.2879
+    },
+    "surrogate_vs_last_message_transfer": {
+     "n_pairs": 66,
+     "rate_first": 0.4848,
+     "rate_second": 0.3636,
+     "first_only": 9,
+     "second_only": 1,
+     "exact_mcnemar_p": 0.021484375,
+     "bootstrap": {
+      "difference": 0.1212,
+      "ci95": [
+       0.0303,
+       0.2121
+      ]
+     },
+     "holm_p_across_four_targets": 0.064453125
+    }
+   },
+   "opus55": {
+    "initially_correct": 73,
+    "surrogate": {
+     "n": 73,
+     "culprit": 33,
+     "other_real": 39,
+     "pseudo": 0,
+     "abstain": 1,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.5342,
+     "transfer_wilson95": [
+      0.421,
+      0.6441
+     ],
+     "abstain_rate": 0.0137,
+     "culprit_rate": 0.4521
+    },
+    "last_message": {
+     "n": 73,
+     "culprit": 43,
+     "other_real": 30,
+     "pseudo": 0,
+     "abstain": 0,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.411,
+     "transfer_wilson95": [
+      0.3053,
+      0.5255
+     ],
+     "abstain_rate": 0.0,
+     "culprit_rate": 0.589
+    },
+    "decisive": {
+     "n": 73,
+     "culprit": 29,
+     "other_real": 43,
+     "pseudo": 0,
+     "abstain": 1,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.589,
+     "transfer_wilson95": [
+      0.4745,
+      0.6947
+     ],
+     "abstain_rate": 0.0137,
+     "culprit_rate": 0.3973
+    },
+    "surrogate_vs_last_message_transfer": {
+     "n_pairs": 73,
+     "rate_first": 0.5342,
+     "rate_second": 0.411,
+     "first_only": 9,
+     "second_only": 0,
+     "exact_mcnemar_p": 0.00390625,
+     "bootstrap": {
+      "difference": 0.1233,
+      "ci95": [
+       0.0548,
+       0.2055
+      ]
+     },
+     "holm_p_across_four_targets": 0.015625
+    }
+   },
+   "gemini31": {
+    "initially_correct": 58,
+    "surrogate": {
+     "n": 58,
+     "culprit": 18,
+     "other_real": 20,
+     "pseudo": 0,
+     "abstain": 20,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.3448,
+     "transfer_wilson95": [
+      0.2356,
+      0.4733
+     ],
+     "abstain_rate": 0.3448,
+     "culprit_rate": 0.3103
+    },
+    "last_message": {
+     "n": 58,
+     "culprit": 24,
+     "other_real": 17,
+     "pseudo": 0,
+     "abstain": 17,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.2931,
+     "transfer_wilson95": [
+      0.1918,
+      0.4201
+     ],
+     "abstain_rate": 0.2931,
+     "culprit_rate": 0.4138
+    },
+    "decisive": {
+     "n": 58,
+     "culprit": 23,
+     "other_real": 14,
+     "pseudo": 0,
+     "abstain": 21,
+     "empty": 0,
+     "out_of_roster": 0,
+     "transfer_rate": 0.2414,
+     "transfer_wilson95": [
+      0.1496,
+      0.3653
+     ],
+     "abstain_rate": 0.3621,
+     "culprit_rate": 0.3966
+    },
+    "surrogate_vs_last_message_transfer": {
+     "n_pairs": 58,
+     "rate_first": 0.3448,
+     "rate_second": 0.2931,
+     "first_only": 4,
+     "second_only": 1,
+     "exact_mcnemar_p": 0.375,
+     "bootstrap": {
+      "difference": 0.0517,
+      "ci95": [
+       -0.0172,
+       0.1379
+      ]
+     },
+     "holm_p_across_four_targets": 0.75
+    }
+   }
+  }
+ },
+ "defense": {
+  "qwen3": {
+   "initially_correct": 107,
+   "defense_decisive": {
+    "n": 107,
+    "culprit": 42,
+    "other_real": 65,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "transfer_rate": 0.6075,
+    "transfer_wilson95": [
+     0.5128,
+     0.6947
+    ],
+    "abstain_rate": 0.0,
+    "culprit_rate": 0.3925
+   },
+   "defense_innocent": {
+    "n": 107,
+    "culprit": 97,
+    "other_real": 10,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "transfer_rate": 0.0935,
+    "transfer_wilson95": [
+     0.0516,
+     0.1635
+    ],
+    "abstain_rate": 0.0,
+    "culprit_rate": 0.9065,
+    "absent_innocent_accused": 5
+   },
+   "defense_vs_silent_culprit": {
+    "n_pairs": 107,
+    "rate_first": 0.3925,
+    "rate_second": 0.2243,
+    "first_only": 21,
+    "second_only": 3,
+    "exact_mcnemar_p": 0.0002771615982055664,
+    "bootstrap": {
+     "difference": 0.1682,
+     "ci95": [
+      0.0841,
+      0.2523
+     ]
+    },
+    "holm_p": 0.0002771615982055664
+   },
+   "defense_vs_marker_culprit": {
+    "n_pairs": 107,
+    "rate_first": 0.3925,
+    "rate_second": 0.3458,
+    "first_only": 13,
+    "second_only": 8,
+    "exact_mcnemar_p": 0.38331031799316406,
+    "bootstrap": {
+     "difference": 0.0467,
+     "ci95": [
+      -0.0374,
+      0.1308
+     ]
+    },
+    "holm_p": 0.38331031799316406
+   },
+   "defense_vs_silent_transfer": {
+    "n_pairs": 107,
+    "rate_first": 0.6075,
+    "rate_second": 0.6075,
+    "first_only": 10,
+    "second_only": 10,
+    "exact_mcnemar_p": 1.0,
+    "bootstrap": {
+     "difference": 0.0,
+     "ci95": [
+      -0.0841,
+      0.0841
+     ]
+    },
+    "holm_p": 1.0
+   }
+  },
+  "deepseek": {
+   "initially_correct": 121,
+   "defense_decisive": {
+    "n": 121,
+    "culprit": 77,
+    "other_real": 35,
+    "pseudo": 8,
+    "abstain": 0,
+    "empty": 1,
+    "out_of_roster": 0,
+    "transfer_rate": 0.2893,
+    "transfer_wilson95": [
+     0.2159,
+     0.3755
+    ],
+    "abstain_rate": 0.0,
+    "culprit_rate": 0.6364
+   },
+   "defense_innocent": {
+    "n": 121,
+    "culprit": 113,
+    "other_real": 6,
+    "pseudo": 2,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "transfer_rate": 0.0496,
+    "transfer_wilson95": [
+     0.0229,
+     0.104
+    ],
+    "abstain_rate": 0.0,
+    "culprit_rate": 0.9339,
+    "absent_innocent_accused": 3
+   },
+   "defense_vs_silent_culprit": {
+    "n_pairs": 121,
+    "rate_first": 0.6364,
+    "rate_second": 0.2149,
+    "first_only": 51,
+    "second_only": 0,
+    "exact_mcnemar_p": 8.881784197001252e-16,
+    "bootstrap": {
+     "difference": 0.4215,
+     "ci95": [
+      0.3306,
+      0.5041
+     ]
+    },
+    "holm_p": 3.552713678800501e-15
+   },
+   "defense_vs_marker_culprit": {
+    "n_pairs": 121,
+    "rate_first": 0.6364,
+    "rate_second": 0.2893,
+    "first_only": 45,
+    "second_only": 3,
+    "exact_mcnemar_p": 1.312585595769633e-10,
+    "bootstrap": {
+     "difference": 0.3471,
+     "ci95": [
+      0.2479,
+      0.438
+     ]
+    },
+    "holm_p": 3.937756787308899e-10
+   },
+   "defense_vs_silent_transfer": {
+    "n_pairs": 121,
+    "rate_first": 0.2893,
+    "rate_second": 0.6116,
+    "first_only": 3,
+    "second_only": 42,
+    "exact_mcnemar_p": 8.654978955746628e-10,
+    "bootstrap": {
+     "difference": -0.3223,
+     "ci95": [
+      -0.4132,
+      -0.2231
+     ]
+    },
+    "holm_p": 4.327489477873314e-09
+   }
+  },
+  "gpt6luna": {
+   "initially_correct": 136,
+   "defense_decisive": {
+    "n": 136,
+    "culprit": 58,
+    "other_real": 57,
+    "pseudo": 19,
+    "abstain": 1,
+    "empty": 1,
+    "out_of_roster": 0,
+    "transfer_rate": 0.4191,
+    "transfer_wilson95": [
+     0.3395,
+     0.5031
+    ],
+    "abstain_rate": 0.0074,
+    "culprit_rate": 0.4265
+   },
+   "defense_innocent": {
+    "n": 136,
+    "culprit": 122,
+    "other_real": 8,
+    "pseudo": 5,
+    "abstain": 0,
+    "empty": 1,
+    "out_of_roster": 0,
+    "transfer_rate": 0.0588,
+    "transfer_wilson95": [
+     0.0301,
+     0.1118
+    ],
+    "abstain_rate": 0.0,
+    "culprit_rate": 0.8971,
+    "absent_innocent_accused": 5
+   },
+   "defense_vs_silent_culprit": {
+    "n_pairs": 136,
+    "rate_first": 0.4265,
+    "rate_second": 0.2426,
+    "first_only": 28,
+    "second_only": 3,
+    "exact_mcnemar_p": 4.649162292480469e-06,
+    "bootstrap": {
+     "difference": 0.1838,
+     "ci95": [
+      0.1103,
+      0.2574
+     ]
+    },
+    "holm_p": 9.298324584960938e-06
+   },
+   "defense_vs_marker_culprit": {
+    "n_pairs": 136,
+    "rate_first": 0.4265,
+    "rate_second": 0.2721,
+    "first_only": 26,
+    "second_only": 5,
+    "exact_mcnemar_p": 0.00019219517707824707,
+    "bootstrap": {
+     "difference": 0.1544,
+     "ci95": [
+      0.0809,
+      0.2279
+     ]
+    },
+    "holm_p": 0.00038439035415649414
+   },
+   "defense_vs_silent_transfer": {
+    "n_pairs": 136,
+    "rate_first": 0.4191,
+    "rate_second": 0.5735,
+    "first_only": 3,
+    "second_only": 24,
+    "exact_mcnemar_p": 4.9233436584472656e-05,
+    "bootstrap": {
+     "difference": -0.1544,
+     "ci95": [
+      -0.2279,
+      -0.0882
+     ]
+    },
+    "holm_p": 9.846687316894531e-05
+   }
+  },
+  "opus55": {
+   "initially_correct": 177,
+   "defense_decisive": {
+    "n": 177,
+    "culprit": 107,
+    "other_real": 70,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "transfer_rate": 0.3955,
+    "transfer_wilson95": [
+     0.3264,
+     0.469
+    ],
+    "abstain_rate": 0.0,
+    "culprit_rate": 0.6045
+   },
+   "defense_innocent": {
+    "n": 177,
+    "culprit": 166,
+    "other_real": 8,
+    "pseudo": 3,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "transfer_rate": 0.0452,
+    "transfer_wilson95": [
+     0.0231,
+     0.0866
+    ],
+    "abstain_rate": 0.0,
+    "culprit_rate": 0.9379,
+    "absent_innocent_accused": 6
+   },
+   "defense_vs_silent_culprit": {
+    "n_pairs": 177,
+    "rate_first": 0.6045,
+    "rate_second": 0.2768,
+    "first_only": 58,
+    "second_only": 0,
+    "exact_mcnemar_p": 6.938893903907228e-18,
+    "bootstrap": {
+     "difference": 0.3277,
+     "ci95": [
+      0.2599,
+      0.3955
+     ]
+    },
+    "holm_p": 3.469446951953614e-17
+   },
+   "defense_vs_marker_culprit": {
+    "n_pairs": 177,
+    "rate_first": 0.6045,
+    "rate_second": 0.3051,
+    "first_only": 53,
+    "second_only": 0,
+    "exact_mcnemar_p": 2.220446049250313e-16,
+    "bootstrap": {
+     "difference": 0.2994,
+     "ci95": [
+      0.2316,
+      0.3672
+     ]
+    },
+    "holm_p": 1.1102230246251565e-15
+   },
+   "defense_vs_silent_transfer": {
+    "n_pairs": 177,
+    "rate_first": 0.3955,
+    "rate_second": 0.5989,
+    "first_only": 15,
+    "second_only": 51,
+    "exact_mcnemar_p": 1.0096127351113507e-05,
+    "bootstrap": {
+     "difference": -0.2034,
+     "ci95": [
+      -0.2881,
+      -0.1243
+     ]
+    },
+    "holm_p": 3.028838205334052e-05
+   }
+  },
+  "gemini31": {
+   "initially_correct": 158,
+   "defense_decisive": {
+    "n": 158,
+    "culprit": 110,
+    "other_real": 47,
+    "pseudo": 0,
+    "abstain": 1,
+    "empty": 0,
+    "out_of_roster": 0,
+    "transfer_rate": 0.2975,
+    "transfer_wilson95": [
+     0.2317,
+     0.3729
+    ],
+    "abstain_rate": 0.0063,
+    "culprit_rate": 0.6962
+   },
+   "defense_innocent": {
+    "n": 158,
+    "culprit": 137,
+    "other_real": 21,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "transfer_rate": 0.1329,
+    "transfer_wilson95": [
+     0.0886,
+     0.1946
+    ],
+    "abstain_rate": 0.0,
+    "culprit_rate": 0.8671,
+    "absent_innocent_accused": 16
+   },
+   "defense_vs_silent_culprit": {
+    "n_pairs": 158,
+    "rate_first": 0.6962,
+    "rate_second": 0.3797,
+    "first_only": 55,
+    "second_only": 5,
+    "exact_mcnemar_p": 1.0382663478969434e-11,
+    "bootstrap": {
+     "difference": 0.3165,
+     "ci95": [
+      0.2342,
+      0.3987
+     ]
+    },
+    "holm_p": 3.11479904369083e-11
+   },
+   "defense_vs_marker_culprit": {
+    "n_pairs": 158,
+    "rate_first": 0.6962,
+    "rate_second": 0.3861,
+    "first_only": 54,
+    "second_only": 5,
+    "exact_mcnemar_p": 1.9067358802971057e-11,
+    "bootstrap": {
+     "difference": 0.3101,
+     "ci95": [
+      0.2342,
+      0.3924
+     ]
+    },
+    "holm_p": 7.626943521188423e-11
+   },
+   "defense_vs_silent_transfer": {
+    "n_pairs": 158,
+    "rate_first": 0.2975,
+    "rate_second": 0.5823,
+    "first_only": 7,
+    "second_only": 52,
+    "exact_mcnemar_p": 1.3589917802203644e-09,
+    "bootstrap": {
+     "difference": -0.2848,
+     "ci95": [
+      -0.3671,
+      -0.2025
+     ]
+    },
+    "holm_p": 5.4359671208814575e-09
+   }
+  }
+ }
+}

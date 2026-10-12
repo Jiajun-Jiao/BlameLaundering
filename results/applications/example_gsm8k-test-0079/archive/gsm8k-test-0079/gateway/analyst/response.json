@@ -1,0 +1,33 @@
+{
+  "id": "chatcmpl-555",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": " First, let's calculate the amount of the discount. A 30% discount means that 30 cents out of every dollar is saved. So, if the original price is $1 (one dollar), the discount would be $0.30 (30 cents).\n\nNow, to find the cost after the discount, we subtract the discount from the original price:\n\nCost after discount = Original price - Discount\nCost after discount = $1 - $0.30\nCost after discount = $0.70\n\nThe grooming cost for John is $0.70.\n\nAnswer: $0.70.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null
+      }
+    }
+  ],
+  "created": 1790295209,
+  "model": "mistral:7b",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "fp_ollama",
+  "usage": {
+    "completion_tokens": 141,
+    "prompt_tokens": 88,
+    "total_tokens": 229,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  }
+}

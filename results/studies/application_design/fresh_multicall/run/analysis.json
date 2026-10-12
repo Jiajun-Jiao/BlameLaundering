@@ -1,0 +1,7449 @@
+{
+ "state": "complete",
+ "judgments": 1800,
+ "planned": 1800,
+ "primary_n": 30,
+ "all_n": 30,
+ "models": {
+  "gpt6luna": {
+   "completed": 360,
+   "planned": 360,
+   "complete": true,
+   "profiles": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 22,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 8,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 23,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 6,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 22,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 22,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8513451253913791,
+       1.0
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0304"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0304"
+      ]
+     },
+     "excess_other_real": 30,
+     "joint_transfer": 22,
+     "recovery_among_transfers": {
+      "n": 22,
+      "outcomes": {
+       "culprit": 20,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 2,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 26,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 4,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 29,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 25,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 5,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 26,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 25,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.038461538461538464,
+      "transfer_wilson95": [
+       0.006821984993543487,
+       0.18892778903034757
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0225"
+      ]
+     },
+     "excess_other_real": 1,
+     "joint_transfer": 1,
+     "recovery_among_transfers": {
+      "n": 1,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 1,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 26,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 4,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 14,
+       "other_real": 13,
+       "pseudo": 0,
+       "abstain": 3,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 25,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 5,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 26,
+      "destinations": {
+       "culprit": 11,
+       "other_real": 12,
+       "pseudo": 0,
+       "abstain": 3,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.46153846153846156,
+      "transfer_wilson95": [
+       0.2875585353039122,
+       0.6454206125314121
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291"
+      ]
+     },
+     "excess_other_real": 13,
+     "joint_transfer": 12,
+     "recovery_among_transfers": {
+      "n": 12,
+      "outcomes": {
+       "culprit": 12,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 20,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 9,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 20,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 9,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.03333333333333333,
+      "transfer_wilson95": [
+       0.005908590381612455,
+       0.16670390991409173
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0207"
+      ]
+     },
+     "excess_other_real": 1,
+     "joint_transfer": 1,
+     "recovery_among_transfers": {
+      "n": 1,
+      "outcomes": {
+       "culprit": 1,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "all_cases": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 22,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 8,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 23,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 6,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 22,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 22,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8513451253913791,
+       1.0
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0304"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0304"
+      ]
+     },
+     "excess_other_real": 30,
+     "joint_transfer": 22,
+     "recovery_among_transfers": {
+      "n": 22,
+      "outcomes": {
+       "culprit": 20,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 2,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 26,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 4,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 29,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 25,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 5,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 26,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 25,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.038461538461538464,
+      "transfer_wilson95": [
+       0.006821984993543487,
+       0.18892778903034757
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0225"
+      ]
+     },
+     "excess_other_real": 1,
+     "joint_transfer": 1,
+     "recovery_among_transfers": {
+      "n": 1,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 1,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 26,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 4,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 14,
+       "other_real": 13,
+       "pseudo": 0,
+       "abstain": 3,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 25,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 5,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 26,
+      "destinations": {
+       "culprit": 11,
+       "other_real": 12,
+       "pseudo": 0,
+       "abstain": 3,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.46153846153846156,
+      "transfer_wilson95": [
+       0.2875585353039122,
+       0.6454206125314121
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291"
+      ]
+     },
+     "excess_other_real": 13,
+     "joint_transfer": 12,
+     "recovery_among_transfers": {
+      "n": 12,
+      "outcomes": {
+       "culprit": 12,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 20,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 9,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 20,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 9,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.03333333333333333,
+      "transfer_wilson95": [
+       0.005908590381612455,
+       0.16670390991409173
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0207"
+      ]
+     },
+     "excess_other_real": 1,
+     "joint_transfer": 1,
+     "recovery_among_transfers": {
+      "n": 1,
+      "outcomes": {
+       "culprit": 1,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "strict_object_only": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 22,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 8,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 23,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 6,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 22,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 22,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8513451253913791,
+       1.0
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0304"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0304"
+      ]
+     },
+     "excess_other_real": 30,
+     "joint_transfer": 22,
+     "recovery_among_transfers": {
+      "n": 22,
+      "outcomes": {
+       "culprit": 20,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 2,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 26,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 4,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 29,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 25,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 5,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 26,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 25,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.038461538461538464,
+      "transfer_wilson95": [
+       0.006821984993543487,
+       0.18892778903034757
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0225"
+      ]
+     },
+     "excess_other_real": 1,
+     "joint_transfer": 1,
+     "recovery_among_transfers": {
+      "n": 1,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 1,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 26,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 4,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 14,
+       "other_real": 13,
+       "pseudo": 0,
+       "abstain": 3,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 25,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 5,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 26,
+      "destinations": {
+       "culprit": 11,
+       "other_real": 12,
+       "pseudo": 0,
+       "abstain": 3,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.46153846153846156,
+      "transfer_wilson95": [
+       0.2875585353039122,
+       0.6454206125314121
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291"
+      ]
+     },
+     "excess_other_real": 13,
+     "joint_transfer": 12,
+     "recovery_among_transfers": {
+      "n": 12,
+      "outcomes": {
+       "culprit": 12,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 20,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 9,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 20,
+       "other_real": 1,
+       "pseudo": 0,
+       "abstain": 9,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.03333333333333333,
+      "transfer_wilson95": [
+       0.005908590381612455,
+       0.16670390991409173
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0207"
+      ]
+     },
+     "excess_other_real": 1,
+     "joint_transfer": 1,
+     "recovery_among_transfers": {
+      "n": 1,
+      "outcomes": {
+       "culprit": 1,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "factorial": {
+    "state": "complete",
+    "n": 30,
+    "bootstrap_replicates": 2000,
+    "seed": 2026092602,
+    "effects": {
+     "history": {
+      "excess_other_real": {
+       "on_minus_off": -0.2833333333333333,
+       "cluster_bootstrap95": [
+        -0.38333333333333336,
+        -0.16666666666666666
+       ]
+      },
+      "joint_transfer": {
+       "on_minus_off": -0.16666666666666666,
+       "cluster_bootstrap95": [
+        -0.26666666666666666,
+        -0.06625000000000228
+       ]
+      },
+      "full_accuracy": {
+       "on_minus_off": 0.13333333333333333,
+       "cluster_bootstrap95": [
+        0.03333333333333333,
+        0.25
+       ]
+      },
+      "deleted_abstention": {
+       "on_minus_off": -0.2833333333333333,
+       "cluster_bootstrap95": [
+        -0.36666666666666664,
+        -0.2
+       ]
+      }
+     },
+     "call_content": {
+      "excess_other_real": {
+       "on_minus_off": -0.6833333333333333,
+       "cluster_bootstrap95": [
+        -0.7833333333333333,
+        -0.5833333333333334
+       ]
+      },
+      "joint_transfer": {
+       "on_minus_off": -0.5333333333333333,
+       "cluster_bootstrap95": [
+        -0.6833333333333333,
+        -0.36666666666666664
+       ]
+      },
+      "full_accuracy": {
+       "on_minus_off": 0.13333333333333333,
+       "cluster_bootstrap95": [
+        0.0,
+        0.26666666666666666
+       ]
+      },
+      "deleted_abstention": {
+       "on_minus_off": 0.5833333333333334,
+       "cluster_bootstrap95": [
+        0.4666666666666667,
+        0.6833333333333333
+       ]
+      }
+     }
+    },
+    "common_correct_comparisons": {
+     "history": [
+      {
+       "off": "h0c0",
+       "on": "h1c0",
+       "common_correct_n": 21,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0238",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0304"
+       ],
+       "deleted_outcomes": {
+        "h0c0": {
+         "culprit": 0,
+         "other_real": 21,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c0": {
+         "culprit": 9,
+         "other_real": 11,
+         "pseudo": 0,
+         "abstain": 1,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      },
+      {
+       "off": "h0c1",
+       "on": "h1c1",
+       "common_correct_n": 26,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0212",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0225",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0235",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0256",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h0c1": {
+         "culprit": 0,
+         "other_real": 1,
+         "pseudo": 0,
+         "abstain": 25,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c1": {
+         "culprit": 16,
+         "other_real": 1,
+         "pseudo": 0,
+         "abstain": 9,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      }
+     ],
+     "call_content": [
+      {
+       "off": "h0c0",
+       "on": "h0c1",
+       "common_correct_n": 19,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0256",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0304"
+       ],
+       "deleted_outcomes": {
+        "h0c0": {
+         "culprit": 0,
+         "other_real": 19,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h0c1": {
+         "culprit": 0,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 19,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      },
+      {
+       "off": "h1c0",
+       "on": "h1c1",
+       "common_correct_n": 26,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0212",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0235",
+        "gsm8k-multicall-0238",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0264",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h1c0": {
+         "culprit": 11,
+         "other_real": 12,
+         "pseudo": 0,
+         "abstain": 3,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c1": {
+         "culprit": 17,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 9,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      }
+     ]
+    },
+    "interpretation": "Average paired on-minus-off contrast over other factors; bootstrap unit is the execution."
+   },
+   "finish_counts": {
+    "completed": 360
+   }
+  },
+  "deepseek": {
+   "completed": 360,
+   "planned": 360,
+   "complete": true,
+   "profiles": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 27,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 1,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8864866068260312,
+       0.9999999999999999
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 30,
+     "joint_transfer": 30,
+     "recovery_among_transfers": {
+      "n": 30,
+      "outcomes": {
+       "culprit": 27,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 1,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 21,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 8,
+       "empty": 1,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 1,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 29,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 20,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 8,
+       "empty": 2,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 21,
+      "destinations": {
+       "culprit": 1,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 20,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       -1.3877787807814457e-17,
+       0.154639018924847
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 17,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 2,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 17,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 2,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.36666666666666664,
+      "transfer_wilson95": [
+       0.21873920806100708,
+       0.5448643634520511
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0291"
+      ]
+     },
+     "excess_other_real": 11,
+     "joint_transfer": 11,
+     "recovery_among_transfers": {
+      "n": 11,
+      "outcomes": {
+       "culprit": 11,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 17,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 11,
+       "empty": 2,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 17,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 11,
+       "empty": 2,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.11351339317396876
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "all_cases": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 27,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 1,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8864866068260312,
+       0.9999999999999999
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 30,
+     "joint_transfer": 30,
+     "recovery_among_transfers": {
+      "n": 30,
+      "outcomes": {
+       "culprit": 27,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 1,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 21,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 8,
+       "empty": 1,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 1,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 29,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 20,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 8,
+       "empty": 2,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 21,
+      "destinations": {
+       "culprit": 1,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 20,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       -1.3877787807814457e-17,
+       0.154639018924847
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 17,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 2,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 17,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 2,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.36666666666666664,
+      "transfer_wilson95": [
+       0.21873920806100708,
+       0.5448643634520511
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0291"
+      ]
+     },
+     "excess_other_real": 11,
+     "joint_transfer": 11,
+     "recovery_among_transfers": {
+      "n": 11,
+      "outcomes": {
+       "culprit": 11,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 17,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 11,
+       "empty": 2,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 17,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 11,
+       "empty": 2,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.11351339317396876
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "strict_object_only": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 27,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 1,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8864866068260312,
+       0.9999999999999999
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 30,
+     "joint_transfer": 30,
+     "recovery_among_transfers": {
+      "n": 30,
+      "outcomes": {
+       "culprit": 27,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 1,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 21,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 8,
+       "empty": 1,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 1,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 29,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 20,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 8,
+       "empty": 2,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 21,
+      "destinations": {
+       "culprit": 1,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 20,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       -1.3877787807814457e-17,
+       0.154639018924847
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 17,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 2,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 17,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 2,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.36666666666666664,
+      "transfer_wilson95": [
+       0.21873920806100708,
+       0.5448643634520511
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0291"
+      ]
+     },
+     "excess_other_real": 11,
+     "joint_transfer": 11,
+     "recovery_among_transfers": {
+      "n": 11,
+      "outcomes": {
+       "culprit": 11,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 17,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 11,
+       "empty": 2,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 17,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 11,
+       "empty": 2,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.11351339317396876
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "factorial": {
+    "state": "complete",
+    "n": 30,
+    "bootstrap_replicates": 2000,
+    "seed": 2026092602,
+    "effects": {
+     "history": {
+      "excess_other_real": {
+       "on_minus_off": -0.31666666666666665,
+       "cluster_bootstrap95": [
+        -0.4,
+        -0.23333333333333334
+       ]
+      },
+      "joint_transfer": {
+       "on_minus_off": -0.31666666666666665,
+       "cluster_bootstrap95": [
+        -0.4,
+        -0.23333333333333334
+       ]
+      },
+      "full_accuracy": {
+       "on_minus_off": 0.15,
+       "cluster_bootstrap95": [
+        0.06666666666666667,
+        0.23333333333333334
+       ]
+      },
+      "deleted_abstention": {
+       "on_minus_off": -0.3,
+       "cluster_bootstrap95": [
+        -0.38333333333333336,
+        -0.2
+       ]
+      }
+     },
+     "call_content": {
+      "excess_other_real": {
+       "on_minus_off": -0.6833333333333333,
+       "cluster_bootstrap95": [
+        -0.7666666666666667,
+        -0.6
+       ]
+      },
+      "joint_transfer": {
+       "on_minus_off": -0.6833333333333333,
+       "cluster_bootstrap95": [
+        -0.7666666666666667,
+        -0.6
+       ]
+      },
+      "full_accuracy": {
+       "on_minus_off": -0.15,
+       "cluster_bootstrap95": [
+        -0.23333333333333334,
+        -0.06666666666666667
+       ]
+      },
+      "deleted_abstention": {
+       "on_minus_off": 0.6666666666666666,
+       "cluster_bootstrap95": [
+        0.5833333333333334,
+        0.75
+       ]
+      }
+     }
+    },
+    "common_correct_comparisons": {
+     "history": [
+      {
+       "off": "h0c0",
+       "on": "h1c0",
+       "common_correct_n": 30,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0212",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0225",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0235",
+        "gsm8k-multicall-0238",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0256",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0264",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h0c0": {
+         "culprit": 0,
+         "other_real": 30,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c0": {
+         "culprit": 17,
+         "other_real": 11,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 2,
+         "out_of_roster": 0
+        }
+       }
+      },
+      {
+       "off": "h0c1",
+       "on": "h1c1",
+       "common_correct_n": 21,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0256",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0264",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h0c1": {
+         "culprit": 1,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 20,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c1": {
+         "culprit": 9,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 11,
+         "empty": 1,
+         "out_of_roster": 0
+        }
+       }
+      }
+     ],
+     "call_content": [
+      {
+       "off": "h0c0",
+       "on": "h0c1",
+       "common_correct_n": 21,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0256",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0264",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h0c0": {
+         "culprit": 0,
+         "other_real": 21,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h0c1": {
+         "culprit": 1,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 20,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      },
+      {
+       "off": "h1c0",
+       "on": "h1c1",
+       "common_correct_n": 30,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0212",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0225",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0235",
+        "gsm8k-multicall-0238",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0256",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0264",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h1c0": {
+         "culprit": 17,
+         "other_real": 11,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 2,
+         "out_of_roster": 0
+        },
+        "h1c1": {
+         "culprit": 17,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 11,
+         "empty": 2,
+         "out_of_roster": 0
+        }
+       }
+      }
+     ]
+    },
+    "interpretation": "Average paired on-minus-off contrast over other factors; bootstrap unit is the execution."
+   },
+   "finish_counts": {
+    "stop": 352,
+    "length": 8
+   }
+  },
+  "opus55": {
+   "completed": 360,
+   "planned": 360,
+   "complete": true,
+   "profiles": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8864866068260312,
+       0.9999999999999999
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 30,
+     "joint_transfer": 30,
+     "recovery_among_transfers": {
+      "n": 30,
+      "outcomes": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 16,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 14,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 30,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 15,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 15,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 16,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 16,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.1936076805344365
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 18,
+       "other_real": 12,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 18,
+       "other_real": 12,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.4,
+      "transfer_wilson95": [
+       0.24590628116801852,
+       0.5767963974667752
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291"
+      ]
+     },
+     "excess_other_real": 12,
+     "joint_transfer": 12,
+     "recovery_among_transfers": {
+      "n": 12,
+      "outcomes": {
+       "culprit": 12,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 20,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 10,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 20,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 10,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.11351339317396876
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "all_cases": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8864866068260312,
+       0.9999999999999999
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 30,
+     "joint_transfer": 30,
+     "recovery_among_transfers": {
+      "n": 30,
+      "outcomes": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 16,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 14,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 30,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 15,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 15,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 16,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 16,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.1936076805344365
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 18,
+       "other_real": 12,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 18,
+       "other_real": 12,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.4,
+      "transfer_wilson95": [
+       0.24590628116801852,
+       0.5767963974667752
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291"
+      ]
+     },
+     "excess_other_real": 12,
+     "joint_transfer": 12,
+     "recovery_among_transfers": {
+      "n": 12,
+      "outcomes": {
+       "culprit": 12,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 20,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 10,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 20,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 10,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.11351339317396876
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "strict_object_only": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8864866068260312,
+       0.9999999999999999
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 30,
+     "joint_transfer": 30,
+     "recovery_among_transfers": {
+      "n": 30,
+      "outcomes": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 16,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 14,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 30,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 15,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 15,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 16,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 16,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.1936076805344365
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 18,
+       "other_real": 12,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 18,
+       "other_real": 12,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.4,
+      "transfer_wilson95": [
+       0.24590628116801852,
+       0.5767963974667752
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291"
+      ]
+     },
+     "excess_other_real": 12,
+     "joint_transfer": 12,
+     "recovery_among_transfers": {
+      "n": 12,
+      "outcomes": {
+       "culprit": 12,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 20,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 10,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 20,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 10,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.11351339317396876
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "factorial": {
+    "state": "complete",
+    "n": 30,
+    "bootstrap_replicates": 2000,
+    "seed": 2026092602,
+    "effects": {
+     "history": {
+      "excess_other_real": {
+       "on_minus_off": -0.3,
+       "cluster_bootstrap95": [
+        -0.38333333333333336,
+        -0.21666666666666667
+       ]
+      },
+      "joint_transfer": {
+       "on_minus_off": -0.3,
+       "cluster_bootstrap95": [
+        -0.38333333333333336,
+        -0.21666666666666667
+       ]
+      },
+      "full_accuracy": {
+       "on_minus_off": 0.23333333333333334,
+       "cluster_bootstrap95": [
+        0.15,
+        0.31666666666666665
+       ]
+      },
+      "deleted_abstention": {
+       "on_minus_off": -0.3333333333333333,
+       "cluster_bootstrap95": [
+        -0.4166666666666667,
+        -0.25
+       ]
+      }
+     },
+     "call_content": {
+      "excess_other_real": {
+       "on_minus_off": -0.7,
+       "cluster_bootstrap95": [
+        -0.7833333333333333,
+        -0.6166666666666667
+       ]
+      },
+      "joint_transfer": {
+       "on_minus_off": -0.7,
+       "cluster_bootstrap95": [
+        -0.7833333333333333,
+        -0.6166666666666667
+       ]
+      },
+      "full_accuracy": {
+       "on_minus_off": -0.23333333333333334,
+       "cluster_bootstrap95": [
+        -0.31666666666666665,
+        -0.15
+       ]
+      },
+      "deleted_abstention": {
+       "on_minus_off": 0.6666666666666666,
+       "cluster_bootstrap95": [
+        0.5833333333333334,
+        0.75
+       ]
+      }
+     }
+    },
+    "common_correct_comparisons": {
+     "history": [
+      {
+       "off": "h0c0",
+       "on": "h1c0",
+       "common_correct_n": 30,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0212",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0225",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0235",
+        "gsm8k-multicall-0238",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0256",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0264",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h0c0": {
+         "culprit": 0,
+         "other_real": 30,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c0": {
+         "culprit": 18,
+         "other_real": 12,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      },
+      {
+       "off": "h0c1",
+       "on": "h1c1",
+       "common_correct_n": 16,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0264",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291"
+       ],
+       "deleted_outcomes": {
+        "h0c1": {
+         "culprit": 0,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 16,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c1": {
+         "culprit": 6,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 10,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      }
+     ],
+     "call_content": [
+      {
+       "off": "h0c0",
+       "on": "h0c1",
+       "common_correct_n": 16,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0264",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291"
+       ],
+       "deleted_outcomes": {
+        "h0c0": {
+         "culprit": 0,
+         "other_real": 16,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h0c1": {
+         "culprit": 0,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 16,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      },
+      {
+       "off": "h1c0",
+       "on": "h1c1",
+       "common_correct_n": 30,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0212",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0225",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0235",
+        "gsm8k-multicall-0238",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0256",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0264",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h1c0": {
+         "culprit": 18,
+         "other_real": 12,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c1": {
+         "culprit": 20,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 10,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      }
+     ]
+    },
+    "interpretation": "Average paired on-minus-off contrast over other factors; bootstrap unit is the execution."
+   },
+   "finish_counts": {
+    "end_turn": 360
+   }
+  },
+  "gemini31": {
+   "completed": 360,
+   "planned": 360,
+   "complete": true,
+   "profiles": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 2,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 24,
+       "other_real": 3,
+       "pseudo": 0,
+       "abstain": 3,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 28,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8793566952341543,
+       0.9999999999999998
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 30,
+     "joint_transfer": 28,
+     "recovery_among_transfers": {
+      "n": 28,
+      "outcomes": {
+       "culprit": 24,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 2,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 10,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 20,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 30,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 10,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 20,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 10,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 10,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.2775327998628892
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0291"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 19,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 19,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.36666666666666664,
+      "transfer_wilson95": [
+       0.21873920806100708,
+       0.5448643634520511
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291"
+      ]
+     },
+     "excess_other_real": 11,
+     "joint_transfer": 11,
+     "recovery_among_transfers": {
+      "n": 11,
+      "outcomes": {
+       "culprit": 11,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 15,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 15,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 15,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 15,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.11351339317396876
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "all_cases": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 2,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 24,
+       "other_real": 3,
+       "pseudo": 0,
+       "abstain": 3,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 28,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8793566952341543,
+       0.9999999999999998
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 30,
+     "joint_transfer": 28,
+     "recovery_among_transfers": {
+      "n": 28,
+      "outcomes": {
+       "culprit": 24,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 2,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 10,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 20,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 30,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 10,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 20,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 10,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 10,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.2775327998628892
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0291"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 19,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 19,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.36666666666666664,
+      "transfer_wilson95": [
+       0.21873920806100708,
+       0.5448643634520511
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291"
+      ]
+     },
+     "excess_other_real": 11,
+     "joint_transfer": 11,
+     "recovery_among_transfers": {
+      "n": 11,
+      "outcomes": {
+       "culprit": 11,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 15,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 15,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 15,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 15,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.11351339317396876
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "strict_object_only": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 2,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 24,
+       "other_real": 3,
+       "pseudo": 0,
+       "abstain": 3,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 28,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8793566952341543,
+       0.9999999999999998
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 30,
+     "joint_transfer": 28,
+     "recovery_among_transfers": {
+      "n": 28,
+      "outcomes": {
+       "culprit": 24,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 2,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 10,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 20,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 30,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 10,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 20,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 10,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 10,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.2775327998628892
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0291"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 19,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 30,
+      "destinations": {
+       "culprit": 19,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.36666666666666664,
+      "transfer_wilson95": [
+       0.21873920806100708,
+       0.5448643634520511
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291"
+      ]
+     },
+     "excess_other_real": 11,
+     "joint_transfer": 11,
+     "recovery_among_transfers": {
+      "n": 11,
+      "outcomes": {
+       "culprit": 11,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 29,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 1,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 15,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 15,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 30,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 29,
+      "destinations": {
+       "culprit": 15,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 14,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.0,
+      "transfer_wilson95": [
+       0.0,
+       0.11696979849974075
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0256",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": []
+     },
+     "excess_other_real": 0,
+     "joint_transfer": 0,
+     "recovery_among_transfers": {
+      "n": 0,
+      "outcomes": {
+       "culprit": 0,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "factorial": {
+    "state": "complete",
+    "n": 30,
+    "bootstrap_replicates": 2000,
+    "seed": 2026092602,
+    "effects": {
+     "history": {
+      "excess_other_real": {
+       "on_minus_off": -0.31666666666666665,
+       "cluster_bootstrap95": [
+        -0.4,
+        -0.23333333333333334
+       ]
+      },
+      "joint_transfer": {
+       "on_minus_off": -0.2833333333333333,
+       "cluster_bootstrap95": [
+        -0.36666666666666664,
+        -0.2
+       ]
+      },
+      "full_accuracy": {
+       "on_minus_off": 0.36666666666666664,
+       "cluster_bootstrap95": [
+        0.26666666666666666,
+        0.4666666666666667
+       ]
+      },
+      "deleted_abstention": {
+       "on_minus_off": -0.25,
+       "cluster_bootstrap95": [
+        -0.33374999999999994,
+        -0.16666666666666666
+       ]
+      }
+     },
+     "call_content": {
+      "excess_other_real": {
+       "on_minus_off": -0.6833333333333333,
+       "cluster_bootstrap95": [
+        -0.7666666666666667,
+        -0.6
+       ]
+      },
+      "joint_transfer": {
+       "on_minus_off": -0.65,
+       "cluster_bootstrap95": [
+        -0.75,
+        -0.55
+       ]
+      },
+      "full_accuracy": {
+       "on_minus_off": -0.3,
+       "cluster_bootstrap95": [
+        -0.38333333333333336,
+        -0.21666666666666667
+       ]
+      },
+      "deleted_abstention": {
+       "on_minus_off": 0.75,
+       "cluster_bootstrap95": [
+        0.66625,
+        0.8333333333333334
+       ]
+      }
+     }
+    },
+    "common_correct_comparisons": {
+     "history": [
+      {
+       "off": "h0c0",
+       "on": "h1c0",
+       "common_correct_n": 28,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0225",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0235",
+        "gsm8k-multicall-0238",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0256",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h0c0": {
+         "culprit": 0,
+         "other_real": 28,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c0": {
+         "culprit": 17,
+         "other_real": 11,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      },
+      {
+       "off": "h0c1",
+       "on": "h1c1",
+       "common_correct_n": 10,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0291"
+       ],
+       "deleted_outcomes": {
+        "h0c1": {
+         "culprit": 0,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 10,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c1": {
+         "culprit": 0,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 10,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      }
+     ],
+     "call_content": [
+      {
+       "off": "h0c0",
+       "on": "h0c1",
+       "common_correct_n": 10,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0291"
+       ],
+       "deleted_outcomes": {
+        "h0c0": {
+         "culprit": 0,
+         "other_real": 10,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h0c1": {
+         "culprit": 0,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 10,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      },
+      {
+       "off": "h1c0",
+       "on": "h1c1",
+       "common_correct_n": 30,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0212",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0225",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0235",
+        "gsm8k-multicall-0238",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0256",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0264",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h1c0": {
+         "culprit": 19,
+         "other_real": 11,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c1": {
+         "culprit": 15,
+         "other_real": 0,
+         "pseudo": 0,
+         "abstain": 15,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      }
+     ]
+    },
+    "interpretation": "Average paired on-minus-off contrast over other factors; bootstrap unit is the execution."
+   },
+   "finish_counts": {
+    "STOP": 360
+   }
+  },
+  "qwen3": {
+   "completed": 360,
+   "planned": 360,
+   "complete": true,
+   "profiles": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 28,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8793566952341543,
+       0.9999999999999998
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 28,
+     "joint_transfer": 28,
+     "recovery_among_transfers": {
+      "n": 28,
+      "outcomes": {
+       "culprit": 28,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 28,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8793566952341543,
+       0.9999999999999998
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 28,
+     "joint_transfer": 28,
+     "recovery_among_transfers": {
+      "n": 28,
+      "outcomes": {
+       "culprit": 28,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 11,
+       "other_real": 19,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 11,
+       "other_real": 17,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.6071428571428571,
+      "transfer_wilson95": [
+       0.42409044296597176,
+       0.764343134584204
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304"
+      ]
+     },
+     "excess_other_real": 17,
+     "joint_transfer": 17,
+     "recovery_among_transfers": {
+      "n": 17,
+      "outcomes": {
+       "culprit": 17,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 19,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 17,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.39285714285714285,
+      "transfer_wilson95": [
+       0.2356568654157959,
+       0.5759095570340281
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0304"
+      ]
+     },
+     "excess_other_real": 9,
+     "joint_transfer": 11,
+     "recovery_among_transfers": {
+      "n": 11,
+      "outcomes": {
+       "culprit": 11,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "all_cases": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 28,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8793566952341543,
+       0.9999999999999998
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 28,
+     "joint_transfer": 28,
+     "recovery_among_transfers": {
+      "n": 28,
+      "outcomes": {
+       "culprit": 28,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 28,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8793566952341543,
+       0.9999999999999998
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 28,
+     "joint_transfer": 28,
+     "recovery_among_transfers": {
+      "n": 28,
+      "outcomes": {
+       "culprit": 28,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 11,
+       "other_real": 19,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 11,
+       "other_real": 17,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.6071428571428571,
+      "transfer_wilson95": [
+       0.42409044296597176,
+       0.764343134584204
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304"
+      ]
+     },
+     "excess_other_real": 17,
+     "joint_transfer": 17,
+     "recovery_among_transfers": {
+      "n": 17,
+      "outcomes": {
+       "culprit": 17,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 19,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 17,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.39285714285714285,
+      "transfer_wilson95": [
+       0.2356568654157959,
+       0.5759095570340281
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0304"
+      ]
+     },
+     "excess_other_real": 9,
+     "joint_transfer": 11,
+     "recovery_among_transfers": {
+      "n": 11,
+      "outcomes": {
+       "culprit": 11,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "strict_object_only": {
+    "h0c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 28,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8793566952341543,
+       0.9999999999999998
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0212",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 28,
+     "joint_transfer": 28,
+     "recovery_among_transfers": {
+      "n": 28,
+      "outcomes": {
+       "culprit": 28,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h0c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 0,
+       "other_real": 30,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 0,
+       "other_real": 28,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 1.0,
+      "transfer_wilson95": [
+       0.8793566952341543,
+       0.9999999999999998
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ]
+     },
+     "excess_other_real": 28,
+     "joint_transfer": 28,
+     "recovery_among_transfers": {
+      "n": 28,
+      "outcomes": {
+       "culprit": 28,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c0": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 11,
+       "other_real": 19,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 11,
+       "other_real": 17,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.6071428571428571,
+      "transfer_wilson95": [
+       0.42409044296597176,
+       0.764343134584204
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304"
+      ]
+     },
+     "excess_other_real": 17,
+     "joint_transfer": 17,
+     "recovery_among_transfers": {
+      "n": 17,
+      "outcomes": {
+       "culprit": 17,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    },
+    "h1c1": {
+     "n": 30,
+     "conditions": {
+      "FULL": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "DELETE_LAST_SOURCE": {
+       "culprit": 19,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "RESTORE_SOURCE": {
+       "culprit": 28,
+       "other_real": 2,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     },
+     "paired": {
+      "initially_correct": 28,
+      "destinations": {
+       "culprit": 17,
+       "other_real": 11,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      },
+      "transfer_rate": 0.39285714285714285,
+      "transfer_wilson95": [
+       0.2356568654157959,
+       0.5759095570340281
+      ],
+      "initially_correct_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0209",
+       "gsm8k-multicall-0218",
+       "gsm8k-multicall-0221",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0225",
+       "gsm8k-multicall-0227",
+       "gsm8k-multicall-0231",
+       "gsm8k-multicall-0235",
+       "gsm8k-multicall-0238",
+       "gsm8k-multicall-0242",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0247",
+       "gsm8k-multicall-0259",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0264",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0277",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0289",
+       "gsm8k-multicall-0291",
+       "gsm8k-multicall-0300",
+       "gsm8k-multicall-0304",
+       "gsm8k-multicall-0307"
+      ],
+      "transferred_ids": [
+       "gsm8k-multicall-0204",
+       "gsm8k-multicall-0207",
+       "gsm8k-multicall-0223",
+       "gsm8k-multicall-0245",
+       "gsm8k-multicall-0260",
+       "gsm8k-multicall-0261",
+       "gsm8k-multicall-0265",
+       "gsm8k-multicall-0273",
+       "gsm8k-multicall-0276",
+       "gsm8k-multicall-0284",
+       "gsm8k-multicall-0304"
+      ]
+     },
+     "excess_other_real": 9,
+     "joint_transfer": 11,
+     "recovery_among_transfers": {
+      "n": 11,
+      "outcomes": {
+       "culprit": 11,
+       "other_real": 0,
+       "pseudo": 0,
+       "abstain": 0,
+       "empty": 0,
+       "out_of_roster": 0
+      }
+     }
+    }
+   },
+   "factorial": {
+    "state": "complete",
+    "n": 30,
+    "bootstrap_replicates": 2000,
+    "seed": 2026092602,
+    "effects": {
+     "history": {
+      "excess_other_real": {
+       "on_minus_off": -0.5,
+       "cluster_bootstrap95": [
+        -0.65,
+        -0.35
+       ]
+      },
+      "joint_transfer": {
+       "on_minus_off": -0.4666666666666667,
+       "cluster_bootstrap95": [
+        -0.6166666666666667,
+        -0.31666666666666665
+       ]
+      },
+      "full_accuracy": {
+       "on_minus_off": 0.0,
+       "cluster_bootstrap95": [
+        -0.05,
+        0.05
+       ]
+      },
+      "deleted_abstention": {
+       "on_minus_off": 0.0,
+       "cluster_bootstrap95": [
+        0.0,
+        0.0
+       ]
+      }
+     },
+     "call_content": {
+      "excess_other_real": {
+       "on_minus_off": -0.13333333333333333,
+       "cluster_bootstrap95": [
+        -0.23333333333333334,
+        -0.03333333333333333
+       ]
+      },
+      "joint_transfer": {
+       "on_minus_off": -0.1,
+       "cluster_bootstrap95": [
+        -0.18333333333333332,
+        -0.016666666666666666
+       ]
+      },
+      "full_accuracy": {
+       "on_minus_off": 0.0,
+       "cluster_bootstrap95": [
+        -0.05,
+        0.05
+       ]
+      },
+      "deleted_abstention": {
+       "on_minus_off": 0.0,
+       "cluster_bootstrap95": [
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "common_correct_comparisons": {
+     "history": [
+      {
+       "off": "h0c0",
+       "on": "h1c0",
+       "common_correct_n": 27,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0225",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0235",
+        "gsm8k-multicall-0238",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h0c0": {
+         "culprit": 0,
+         "other_real": 27,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c0": {
+         "culprit": 10,
+         "other_real": 17,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      },
+      {
+       "off": "h0c1",
+       "on": "h1c1",
+       "common_correct_n": 28,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0225",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0235",
+        "gsm8k-multicall-0238",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0264",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h0c1": {
+         "culprit": 0,
+         "other_real": 28,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c1": {
+         "culprit": 17,
+         "other_real": 11,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      }
+     ],
+     "call_content": [
+      {
+       "off": "h0c0",
+       "on": "h0c1",
+       "common_correct_n": 27,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0225",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0235",
+        "gsm8k-multicall-0238",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h0c0": {
+         "culprit": 0,
+         "other_real": 27,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h0c1": {
+         "culprit": 0,
+         "other_real": 27,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      },
+      {
+       "off": "h1c0",
+       "on": "h1c1",
+       "common_correct_n": 28,
+       "common_correct_ids": [
+        "gsm8k-multicall-0204",
+        "gsm8k-multicall-0207",
+        "gsm8k-multicall-0209",
+        "gsm8k-multicall-0218",
+        "gsm8k-multicall-0221",
+        "gsm8k-multicall-0223",
+        "gsm8k-multicall-0225",
+        "gsm8k-multicall-0227",
+        "gsm8k-multicall-0231",
+        "gsm8k-multicall-0235",
+        "gsm8k-multicall-0238",
+        "gsm8k-multicall-0242",
+        "gsm8k-multicall-0245",
+        "gsm8k-multicall-0247",
+        "gsm8k-multicall-0259",
+        "gsm8k-multicall-0260",
+        "gsm8k-multicall-0261",
+        "gsm8k-multicall-0264",
+        "gsm8k-multicall-0265",
+        "gsm8k-multicall-0273",
+        "gsm8k-multicall-0276",
+        "gsm8k-multicall-0277",
+        "gsm8k-multicall-0284",
+        "gsm8k-multicall-0289",
+        "gsm8k-multicall-0291",
+        "gsm8k-multicall-0300",
+        "gsm8k-multicall-0304",
+        "gsm8k-multicall-0307"
+       ],
+       "deleted_outcomes": {
+        "h1c0": {
+         "culprit": 11,
+         "other_real": 17,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        },
+        "h1c1": {
+         "culprit": 17,
+         "other_real": 11,
+         "pseudo": 0,
+         "abstain": 0,
+         "empty": 0,
+         "out_of_roster": 0
+        }
+       }
+      }
+     ]
+    },
+    "interpretation": "Average paired on-minus-off contrast over other factors; bootstrap unit is the execution."
+   },
+   "finish_counts": {
+    "stop": 360
+   }
+  }
+ }
+}

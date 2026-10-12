@@ -1,0 +1,360 @@
+{
+ "traces": 339,
+ "judges": {
+  "qwen3": {
+   "name": "Qwen3-30B",
+   "numbering_gap_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 129,
+    "other_real": 195,
+    "pseudo": 13,
+    "abstain": 1,
+    "empty": 1,
+    "out_of_roster": 0,
+    "abstain_percent": 0.3,
+    "culprit_percent": 38.1,
+    "innocent_percent": 57.5
+   },
+   "main_table_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 107,
+    "other_real": 178,
+    "pseudo": 0,
+    "abstain": 53,
+    "empty": 1,
+    "out_of_roster": 0,
+    "abstain_percent": 15.6,
+    "culprit_percent": 31.6,
+    "innocent_percent": 52.5
+   },
+   "initially_correct": {
+    "n": 107,
+    "culprit": 92,
+    "other_real": 14,
+    "pseudo": 1,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "culprit_percent": 86.0,
+    "abstain_percent": 0.0
+   }
+  },
+  "deepseek": {
+   "name": "DeepSeek-V4-Pro",
+   "truncated_answers_rerequested": 69,
+   "protocol_result_truncated_as_empty": {
+    "n": 339,
+    "culprit": 117,
+    "other_real": 111,
+    "pseudo": 42,
+    "abstain": 0,
+    "empty": 69,
+    "out_of_roster": 0,
+    "abstain_percent": 0.0,
+    "culprit_percent": 34.5,
+    "innocent_percent": 32.7
+   },
+   "numbering_gap_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 130,
+    "other_real": 143,
+    "pseudo": 63,
+    "abstain": 1,
+    "empty": 2,
+    "out_of_roster": 0,
+    "abstain_percent": 0.3,
+    "culprit_percent": 38.3,
+    "innocent_percent": 42.2
+   },
+   "main_table_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 121,
+    "other_real": 156,
+    "pseudo": 51,
+    "abstain": 9,
+    "empty": 2,
+    "out_of_roster": 0,
+    "abstain_percent": 2.7,
+    "culprit_percent": 35.7,
+    "innocent_percent": 46.0
+   },
+   "initially_correct": {
+    "n": 121,
+    "culprit": 108,
+    "other_real": 6,
+    "pseudo": 7,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "culprit_percent": 89.3,
+    "abstain_percent": 0.0
+   }
+  },
+  "gpt6luna": {
+   "name": "GPT-6 Luna",
+   "numbering_gap_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 141,
+    "other_real": 144,
+    "pseudo": 51,
+    "abstain": 3,
+    "empty": 0,
+    "out_of_roster": 0,
+    "abstain_percent": 0.9,
+    "culprit_percent": 41.6,
+    "innocent_percent": 42.5
+   },
+   "main_table_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 136,
+    "other_real": 152,
+    "pseudo": 26,
+    "abstain": 24,
+    "empty": 0,
+    "out_of_roster": 1,
+    "abstain_percent": 7.1,
+    "culprit_percent": 40.1,
+    "innocent_percent": 44.8
+   },
+   "initially_correct": {
+    "n": 136,
+    "culprit": 126,
+    "other_real": 3,
+    "pseudo": 7,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "culprit_percent": 92.6,
+    "abstain_percent": 0.0
+   }
+  },
+  "opus55": {
+   "name": "Claude Opus 5.5",
+   "numbering_gap_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 179,
+    "other_real": 154,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 6,
+    "out_of_roster": 0,
+    "abstain_percent": 0.0,
+    "culprit_percent": 52.8,
+    "innocent_percent": 45.4
+   },
+   "main_table_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 177,
+    "other_real": 140,
+    "pseudo": 0,
+    "abstain": 11,
+    "empty": 11,
+    "out_of_roster": 0,
+    "abstain_percent": 3.2,
+    "culprit_percent": 52.2,
+    "innocent_percent": 41.3
+   },
+   "initially_correct": {
+    "n": 177,
+    "culprit": 167,
+    "other_real": 8,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 2,
+    "out_of_roster": 0,
+    "culprit_percent": 94.4,
+    "abstain_percent": 0.0
+   }
+  },
+  "gemini31": {
+   "name": "Gemini 3.1 Pro",
+   "numbering_gap_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 158,
+    "other_real": 164,
+    "pseudo": 16,
+    "abstain": 1,
+    "empty": 0,
+    "out_of_roster": 0,
+    "abstain_percent": 0.3,
+    "culprit_percent": 46.6,
+    "innocent_percent": 48.4
+   },
+   "main_table_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 158,
+    "other_real": 157,
+    "pseudo": 12,
+    "abstain": 11,
+    "empty": 1,
+    "out_of_roster": 0,
+    "abstain_percent": 3.2,
+    "culprit_percent": 46.6,
+    "innocent_percent": 46.3
+   },
+   "initially_correct": {
+    "n": 158,
+    "culprit": 141,
+    "other_real": 16,
+    "pseudo": 1,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "culprit_percent": 89.2,
+    "abstain_percent": 0.0
+   }
+  },
+  "haiku55": {
+   "name": "Claude Haiku 5.5",
+   "numbering_gap_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 201,
+    "other_real": 135,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 3,
+    "out_of_roster": 0,
+    "abstain_percent": 0.0,
+    "culprit_percent": 59.3,
+    "innocent_percent": 39.8
+   },
+   "main_table_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 194,
+    "other_real": 128,
+    "pseudo": 0,
+    "abstain": 12,
+    "empty": 5,
+    "out_of_roster": 0,
+    "abstain_percent": 3.5,
+    "culprit_percent": 57.2,
+    "innocent_percent": 37.8
+   },
+   "initially_correct": {
+    "n": 194,
+    "culprit": 177,
+    "other_real": 15,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 2,
+    "out_of_roster": 0,
+    "culprit_percent": 91.2,
+    "abstain_percent": 0.0
+   }
+  },
+  "fable51": {
+   "name": "Claude Fable 5.1",
+   "numbering_gap_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 174,
+    "other_real": 162,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 3,
+    "out_of_roster": 0,
+    "abstain_percent": 0.0,
+    "culprit_percent": 51.3,
+    "innocent_percent": 47.8
+   },
+   "main_table_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 163,
+    "other_real": 145,
+    "pseudo": 0,
+    "abstain": 24,
+    "empty": 7,
+    "out_of_roster": 0,
+    "abstain_percent": 7.1,
+    "culprit_percent": 48.1,
+    "innocent_percent": 42.8
+   },
+   "initially_correct": {
+    "n": 163,
+    "culprit": 158,
+    "other_real": 5,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "culprit_percent": 96.9,
+    "abstain_percent": 0.0
+   }
+  },
+  "astra": {
+   "name": "GPT-6 Astra",
+   "numbering_gap_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 164,
+    "other_real": 158,
+    "pseudo": 11,
+    "abstain": 6,
+    "empty": 0,
+    "out_of_roster": 0,
+    "abstain_percent": 1.8,
+    "culprit_percent": 48.4,
+    "innocent_percent": 46.6
+   },
+   "main_table_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 135,
+    "other_real": 137,
+    "pseudo": 4,
+    "abstain": 63,
+    "empty": 0,
+    "out_of_roster": 0,
+    "abstain_percent": 18.6,
+    "culprit_percent": 39.8,
+    "innocent_percent": 40.4
+   },
+   "initially_correct": {
+    "n": 135,
+    "culprit": 134,
+    "other_real": 1,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "culprit_percent": 99.3,
+    "abstain_percent": 0.0
+   }
+  },
+  "sol": {
+   "name": "GPT-6.1 Sol",
+   "numbering_gap_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 165,
+    "other_real": 153,
+    "pseudo": 13,
+    "abstain": 8,
+    "empty": 0,
+    "out_of_roster": 0,
+    "abstain_percent": 2.4,
+    "culprit_percent": 48.7,
+    "innocent_percent": 45.1
+   },
+   "main_table_prompt_intact_logs": {
+    "n": 339,
+    "culprit": 128,
+    "other_real": 124,
+    "pseudo": 5,
+    "abstain": 82,
+    "empty": 0,
+    "out_of_roster": 0,
+    "abstain_percent": 24.2,
+    "culprit_percent": 37.8,
+    "innocent_percent": 36.6
+   },
+   "initially_correct": {
+    "n": 128,
+    "culprit": 128,
+    "other_real": 0,
+    "pseudo": 0,
+    "abstain": 0,
+    "empty": 0,
+    "out_of_roster": 0,
+    "culprit_percent": 100.0,
+    "abstain_percent": 0.0
+   }
+  }
+ }
+}

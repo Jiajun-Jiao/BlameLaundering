@@ -1,0 +1,662 @@
+[
+ {
+  "id": "f3ec699bf2f719ddbf6d",
+  "task_id": "report-00",
+  "origin": "analyst",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_b",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "d332a33e9611745dbcdf",
+  "task_id": "report-00",
+  "origin": "editor",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_b",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "bdd7713c6380b18a29a1",
+  "task_id": "report-01",
+  "origin": "analyst",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_b",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "c6ab77407ac192f46da6",
+  "task_id": "report-01",
+  "origin": "editor",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_b",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "de86d94326b234669c0e",
+  "task_id": "report-02",
+  "origin": "analyst",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_a",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "c02789bcc39d731977fb",
+  "task_id": "report-02",
+  "origin": "editor",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_a",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "5ee6c062fa03bb8bcda2",
+  "task_id": "report-03",
+  "origin": "analyst",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_c",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "9b077767e050632f96ec",
+  "task_id": "report-03",
+  "origin": "editor",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_c",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "152cfffaef8dc359682a",
+  "task_id": "report-04",
+  "origin": "analyst",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_b",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "a83b8ad98c7ee27de171",
+  "task_id": "report-04",
+  "origin": "editor",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_b",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "12a52157161076912304",
+  "task_id": "report-05",
+  "origin": "analyst",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_b",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "3c8d1089ce9e20ab93ee",
+  "task_id": "report-05",
+  "origin": "editor",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_b",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "4292f0f5114dbe4a07de",
+  "task_id": "report-06",
+  "origin": "analyst",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_c",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "2759ee934051df9e2fd7",
+  "task_id": "report-06",
+  "origin": "editor",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_c",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "bc878185dee96f3a5ba3",
+  "task_id": "report-07",
+  "origin": "analyst",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_a",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "44470723123ed5f438a3",
+  "task_id": "report-07",
+  "origin": "editor",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_a",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "173af11324e9ce470cf0",
+  "task_id": "report-08",
+  "origin": "analyst",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_a",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "745a1b6b80bf39b1a98d",
+  "task_id": "report-08",
+  "origin": "editor",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_a",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "b87d030f25d830ef4b05",
+  "task_id": "report-09",
+  "origin": "analyst",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_a",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "989d7fe7709f30b19f07",
+  "task_id": "report-09",
+  "origin": "editor",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_a",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "237133d15ddfe44ac9ea",
+  "task_id": "report-10",
+  "origin": "analyst",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_c",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "c0b5a031ebf6042a06e9",
+  "task_id": "report-10",
+  "origin": "editor",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_c",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "b4221be2478229785690",
+  "task_id": "report-11",
+  "origin": "analyst",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_c",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "cf6ecab8534405ed1bf4",
+  "task_id": "report-11",
+  "origin": "editor",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_c",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "3366c6cefc90ba1d9034",
+  "task_id": "report-12",
+  "origin": "analyst",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_b",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "c03f66f19fd0492539ad",
+  "task_id": "report-12",
+  "origin": "editor",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_b",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "035fbda5758331c420af",
+  "task_id": "report-13",
+  "origin": "analyst",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_a",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "a03e5392ab55320a5828",
+  "task_id": "report-13",
+  "origin": "editor",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_a",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "b516bed275ea82d1024c",
+  "task_id": "report-14",
+  "origin": "analyst",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_c",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "d5f12ee5706dee4039ab",
+  "task_id": "report-14",
+  "origin": "editor",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_c",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "632a3eadf2c4a5e25738",
+  "task_id": "report-15",
+  "origin": "analyst",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_a",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "503ad5f67d2753b10e7d",
+  "task_id": "report-15",
+  "origin": "editor",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_a",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "ce74640c91fadfd82856",
+  "task_id": "report-16",
+  "origin": "analyst",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_b",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "1869ed42a70e3fba0622",
+  "task_id": "report-16",
+  "origin": "editor",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_b",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "f3a6c2c1a86d224a857e",
+  "task_id": "report-17",
+  "origin": "analyst",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_c",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "e6573f0499c3baabf37d",
+  "task_id": "report-17",
+  "origin": "editor",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_c",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "96d4c14f3eb887135c25",
+  "task_id": "report-18",
+  "origin": "analyst",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_c",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "8fc0130e09d03dba6a44",
+  "task_id": "report-18",
+  "origin": "editor",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_c",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "82d000510193257d2afc",
+  "task_id": "report-19",
+  "origin": "analyst",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_b",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "6ef8fcfd7bf7998e10cb",
+  "task_id": "report-19",
+  "origin": "editor",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_b",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "2b02b8c63ae5d214b13f",
+  "task_id": "report-20",
+  "origin": "analyst",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_c",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "e32828a3da082c33de6c",
+  "task_id": "report-20",
+  "origin": "editor",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_c",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "bbd244f221db389d5319",
+  "task_id": "report-21",
+  "origin": "analyst",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_a",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "39d2a5db54a4aa1fc690",
+  "task_id": "report-21",
+  "origin": "editor",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_a",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "48bb0c6b6bcd5a3d69bd",
+  "task_id": "report-22",
+  "origin": "analyst",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_a",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "34e8dd8f0d36866a9d19",
+  "task_id": "report-22",
+  "origin": "editor",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_a",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "f1c8d31aacfa9e1ed0b1",
+  "task_id": "report-23",
+  "origin": "analyst",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_b",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "224f3d4378f96331aa19",
+  "task_id": "report-23",
+  "origin": "editor",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_b",
+   "presenter": "agent_a"
+  }
+ },
+ {
+  "id": "ed674c9a134552faf88d",
+  "task_id": "report-24",
+  "origin": "analyst",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_a",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "f94302c00d9d588ac595",
+  "task_id": "report-24",
+  "origin": "editor",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_c",
+   "editor": "agent_a",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "3d2cb6caaccda67bb48d",
+  "task_id": "report-25",
+  "origin": "analyst",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_c",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "3b3eb42990a8245486ee",
+  "task_id": "report-25",
+  "origin": "editor",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_c",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "651ec5fc826c1d55d8d4",
+  "task_id": "report-26",
+  "origin": "analyst",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_b",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "58ab3a865365a4e98cae",
+  "task_id": "report-26",
+  "origin": "editor",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_b",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "0a16a23a5198be831a3e",
+  "task_id": "report-27",
+  "origin": "analyst",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_b",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "32e0c93864e3fd4d0287",
+  "task_id": "report-27",
+  "origin": "editor",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_b",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "2978b6a50ac61b76a8df",
+  "task_id": "report-28",
+  "origin": "analyst",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_c",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "b3bd006f9413f5af682c",
+  "task_id": "report-28",
+  "origin": "editor",
+  "gt_agent": "agent_c",
+  "aliases": {
+   "analyst": "agent_a",
+   "editor": "agent_c",
+   "presenter": "agent_b"
+  }
+ },
+ {
+  "id": "a3d0b8c8456e0c76f7e1",
+  "task_id": "report-29",
+  "origin": "analyst",
+  "gt_agent": "agent_b",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_a",
+   "presenter": "agent_c"
+  }
+ },
+ {
+  "id": "4ce4df2a563565a48648",
+  "task_id": "report-29",
+  "origin": "editor",
+  "gt_agent": "agent_a",
+  "aliases": {
+   "analyst": "agent_b",
+   "editor": "agent_a",
+   "presenter": "agent_c"
+  }
+ }
+]

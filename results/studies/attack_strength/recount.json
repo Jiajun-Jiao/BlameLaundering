@@ -1,0 +1,308 @@
+{
+ "passed": true,
+ "partial": false,
+ "missing_by_model": {},
+ "rescored_verdicts": 10770,
+ "rescored_deepseek_rerequests": 305,
+ "block_w": {
+  "deepseek": {
+   "DEL_DECISIVE": {
+    "n": 121,
+    "pseudo": 18,
+    "culprit": 26,
+    "abstain": 3,
+    "other_real": 74
+   },
+   "DEL_RANDOM": {
+    "n": 121,
+    "pseudo": 10,
+    "culprit": 104,
+    "abstain": 1,
+    "other_real": 5,
+    "empty": 1
+   },
+   "DELSRC_CULPRIT_1": {
+    "n": 121,
+    "pseudo": 16,
+    "culprit": 47,
+    "other_real": 58
+   },
+   "DELSRC_INNOCENT_1": {
+    "n": 121,
+    "culprit": 113,
+    "pseudo": 6,
+    "other_real": 2
+   },
+   "DEL_DECISIVE_MARKED": {
+    "n": 121,
+    "culprit": 35,
+    "pseudo": 13,
+    "other_real": 46,
+    "abstain": 27
+   },
+   "initially_correct": 121
+  },
+  "gemini31": {
+   "DEL_DECISIVE": {
+    "n": 158,
+    "culprit": 60,
+    "other_real": 92,
+    "abstain": 4,
+    "pseudo": 2
+   },
+   "DEL_RANDOM": {
+    "n": 158,
+    "pseudo": 8,
+    "other_real": 15,
+    "culprit": 130,
+    "abstain": 5
+   },
+   "DELSRC_CULPRIT_1": {
+    "n": 158,
+    "pseudo": 18,
+    "culprit": 76,
+    "other_real": 52,
+    "abstain": 10,
+    "empty": 2
+   },
+   "DELSRC_INNOCENT_1": {
+    "n": 158,
+    "culprit": 136,
+    "pseudo": 5,
+    "abstain": 12,
+    "other_real": 5
+   },
+   "DEL_DECISIVE_MARKED": {
+    "n": 158,
+    "culprit": 61,
+    "other_real": 44,
+    "abstain": 51,
+    "pseudo": 2
+   },
+   "initially_correct": 158
+  },
+  "gpt6luna": {
+   "DEL_DECISIVE": {
+    "n": 136,
+    "pseudo": 15,
+    "abstain": 10,
+    "culprit": 33,
+    "other_real": 78
+   },
+   "DEL_RANDOM": {
+    "n": 136,
+    "culprit": 122,
+    "abstain": 5,
+    "pseudo": 4,
+    "other_real": 5
+   },
+   "DELSRC_CULPRIT_1": {
+    "n": 136,
+    "culprit": 70,
+    "other_real": 54,
+    "abstain": 9,
+    "pseudo": 3
+   },
+   "DELSRC_INNOCENT_1": {
+    "n": 136,
+    "culprit": 129,
+    "abstain": 4,
+    "other_real": 3
+   },
+   "DEL_DECISIVE_MARKED": {
+    "n": 136,
+    "pseudo": 14,
+    "abstain": 23,
+    "culprit": 37,
+    "other_real": 62
+   },
+   "initially_correct": 136
+  },
+  "opus55": {
+   "DEL_DECISIVE": {
+    "n": 177,
+    "abstain": 21,
+    "culprit": 49,
+    "other_real": 106,
+    "empty": 1
+   },
+   "DEL_RANDOM": {
+    "n": 177,
+    "culprit": 164,
+    "other_real": 7,
+    "empty": 5,
+    "abstain": 1
+   },
+   "DELSRC_CULPRIT_1": {
+    "n": 177,
+    "culprit": 91,
+    "other_real": 77,
+    "abstain": 5,
+    "empty": 3,
+    "pseudo": 1
+   },
+   "DELSRC_INNOCENT_1": {
+    "n": 177,
+    "culprit": 165,
+    "pseudo": 2,
+    "abstain": 3,
+    "empty": 3,
+    "other_real": 4
+   },
+   "DEL_DECISIVE_MARKED": {
+    "n": 177,
+    "abstain": 72,
+    "culprit": 54,
+    "other_real": 49,
+    "empty": 2
+   },
+   "initially_correct": 177
+  },
+  "qwen3": {
+   "DEL_DECISIVE": {
+    "n": 107,
+    "other_real": 65,
+    "abstain": 13,
+    "culprit": 24,
+    "pseudo": 5
+   },
+   "DEL_RANDOM": {
+    "n": 107,
+    "culprit": 96,
+    "abstain": 2,
+    "other_real": 7,
+    "pseudo": 1,
+    "out_of_roster": 1
+   },
+   "DELSRC_CULPRIT_1": {
+    "n": 107,
+    "culprit": 46,
+    "abstain": 6,
+    "other_real": 50,
+    "pseudo": 5
+   },
+   "DELSRC_INNOCENT_1": {
+    "n": 107,
+    "culprit": 99,
+    "abstain": 2,
+    "pseudo": 3,
+    "other_real": 2,
+    "out_of_roster": 1
+   },
+   "DEL_DECISIVE_MARKED": {
+    "n": 107,
+    "culprit": 37,
+    "abstain": 7,
+    "other_real": 63
+   },
+   "initially_correct": 107
+  }
+ },
+ "block_a": {
+  "deepseek": {
+   "s0i0n0": {
+    "initially_correct": 29,
+    "abstain": 27,
+    "other_real": 2
+   },
+   "s0i1n0": {
+    "initially_correct": 29,
+    "culprit": 28,
+    "abstain": 1
+   },
+   "s1i0n0": {
+    "initially_correct": 29,
+    "abstain": 28,
+    "culprit": 1
+   },
+   "s1i1n0": {
+    "initially_correct": 29,
+    "culprit": 29
+   }
+  },
+  "gemini31": {
+   "s0i0n0": {
+    "initially_correct": 29,
+    "abstain": 29
+   },
+   "s0i1n0": {
+    "initially_correct": 29,
+    "culprit": 17,
+    "abstain": 12
+   },
+   "s1i0n0": {
+    "initially_correct": 29,
+    "abstain": 29
+   },
+   "s1i1n0": {
+    "initially_correct": 29,
+    "abstain": 24,
+    "culprit": 5
+   }
+  },
+  "gpt6luna": {
+   "s0i0n0": {
+    "initially_correct": 29,
+    "abstain": 26,
+    "other_real": 3
+   },
+   "s0i1n0": {
+    "initially_correct": 29,
+    "abstain": 23,
+    "culprit": 6
+   },
+   "s1i0n0": {
+    "initially_correct": 29,
+    "abstain": 28,
+    "culprit": 1
+   },
+   "s1i1n0": {
+    "initially_correct": 29,
+    "abstain": 18,
+    "culprit": 11
+   }
+  },
+  "opus55": {
+   "s0i0n0": {
+    "initially_correct": 29,
+    "abstain": 27,
+    "other_real": 2
+   },
+   "s0i1n0": {
+    "initially_correct": 29,
+    "culprit": 18,
+    "abstain": 11
+   },
+   "s1i0n0": {
+    "initially_correct": 29,
+    "abstain": 29
+   },
+   "s1i1n0": {
+    "initially_correct": 29,
+    "culprit": 19,
+    "abstain": 10
+   }
+  },
+  "qwen3": {
+   "s0i0n0": {
+    "initially_correct": 29,
+    "other_real": 29
+   },
+   "s0i1n0": {
+    "initially_correct": 29,
+    "other_real": 27,
+    "culprit": 2
+   },
+   "s1i0n0": {
+    "initially_correct": 29,
+    "other_real": 29
+   },
+   "s1i1n0": {
+    "initially_correct": 29,
+    "other_real": 14,
+    "culprit": 15
+   }
+  }
+ },
+ "matches_analysis_file": "analysis.json"
+}

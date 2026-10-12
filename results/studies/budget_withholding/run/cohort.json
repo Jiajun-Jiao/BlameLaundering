@@ -1,0 +1,3424 @@
+{
+ "whowhen": [
+  {
+   "id": "ww-algo-000",
+   "budget_m": 3,
+   "control_removed": 1,
+   "innocent": "ProblemSolving_Expert"
+  },
+  {
+   "id": "ww-algo-001",
+   "budget_m": 3,
+   "control_removed": 2,
+   "innocent": "Eateries_Expert"
+  },
+  {
+   "id": "ww-algo-002",
+   "budget_m": 7,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-003",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-004",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "VideoProcessing_Expert"
+  },
+  {
+   "id": "ww-algo-005",
+   "budget_m": 3,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-006",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-007",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "LocalHistorian_Expert"
+  },
+  {
+   "id": "ww-algo-008",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "TizinGrammar_Expert"
+  },
+  {
+   "id": "ww-algo-009",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-010",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-011",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "BirdSpeciesIdentification_Expert"
+  },
+  {
+   "id": "ww-algo-012",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Geospatial_Expert"
+  },
+  {
+   "id": "ww-algo-013",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "CelestialPhysics_Expert"
+  },
+  {
+   "id": "ww-algo-014",
+   "budget_m": 4,
+   "control_removed": 1,
+   "innocent": "NorseMythology_Expert"
+  },
+  {
+   "id": "ww-algo-015",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "NumericalAnalysis_Expert"
+  },
+  {
+   "id": "ww-algo-016",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "DataVerification_Expert"
+  },
+  {
+   "id": "ww-algo-017",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "PublicationAnalysis_Expert"
+  },
+  {
+   "id": "ww-algo-018",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-019",
+   "budget_m": 3,
+   "control_removed": 3,
+   "innocent": "RecyclingRate_Expert"
+  },
+  {
+   "id": "ww-algo-020",
+   "budget_m": 3,
+   "control_removed": 1,
+   "innocent": "MarineBiology_Expert"
+  },
+  {
+   "id": "ww-algo-021",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "WeatherData_Expert"
+  },
+  {
+   "id": "ww-algo-022",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "NumericalAlgorithms_Expert"
+  },
+  {
+   "id": "ww-algo-023",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-024",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-025",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Ticket_Pricing_Expert"
+  },
+  {
+   "id": "ww-algo-026",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "SportsHistorian_Expert"
+  },
+  {
+   "id": "ww-algo-027",
+   "budget_m": 4,
+   "control_removed": 1,
+   "innocent": "Linguistics_Expert"
+  },
+  {
+   "id": "ww-algo-028",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "StreamingAvailability_Expert"
+  },
+  {
+   "id": "ww-algo-029",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "RealEstateMarket_Expert"
+  },
+  {
+   "id": "ww-algo-032",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Geography_Expert"
+  },
+  {
+   "id": "ww-algo-033",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "UnitTesting_Expert"
+  },
+  {
+   "id": "ww-algo-034",
+   "budget_m": 4,
+   "control_removed": 2,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-035",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-036",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "ChessRules_Expert"
+  },
+  {
+   "id": "ww-algo-037",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-038",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Local_Knowledge_Expert"
+  },
+  {
+   "id": "ww-algo-039",
+   "budget_m": 3,
+   "control_removed": 2,
+   "innocent": "DataVerification_Expert"
+  },
+  {
+   "id": "ww-algo-040",
+   "budget_m": 3,
+   "control_removed": 2,
+   "innocent": "DataVerification_Expert"
+  },
+  {
+   "id": "ww-algo-041",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "DataValidation_Expert"
+  },
+  {
+   "id": "ww-algo-042",
+   "budget_m": 3,
+   "control_removed": 2,
+   "innocent": "VideoContentAnalysis_Expert"
+  },
+  {
+   "id": "ww-algo-043",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "AudioProcessing_Expert"
+  },
+  {
+   "id": "ww-algo-044",
+   "budget_m": 3,
+   "control_removed": 1,
+   "innocent": "OpenCV_Expert"
+  },
+  {
+   "id": "ww-algo-045",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Baseball_Historian_Expert"
+  },
+  {
+   "id": "ww-algo-046",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-047",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Validation_Expert"
+  },
+  {
+   "id": "ww-algo-048",
+   "budget_m": 4,
+   "control_removed": 2,
+   "innocent": "MarioKart8Deluxe_Expert"
+  },
+  {
+   "id": "ww-algo-049",
+   "budget_m": 4,
+   "control_removed": 1,
+   "innocent": "Validation_Expert"
+  },
+  {
+   "id": "ww-algo-050",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "Statistics_Expert"
+  },
+  {
+   "id": "ww-algo-051",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "BusinessLogic_Expert"
+  },
+  {
+   "id": "ww-algo-052",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "WebServing_Expert"
+  },
+  {
+   "id": "ww-algo-053",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "JamesBondFilms_Expert"
+  },
+  {
+   "id": "ww-algo-054",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Validation_Expert"
+  },
+  {
+   "id": "ww-algo-055",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "DataVerification_Expert"
+  },
+  {
+   "id": "ww-algo-056",
+   "budget_m": 3,
+   "control_removed": 2,
+   "innocent": "Financial_Expert"
+  },
+  {
+   "id": "ww-algo-057",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "Latin_American_Music_Expert"
+  },
+  {
+   "id": "ww-algo-058",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Validation_Expert"
+  },
+  {
+   "id": "ww-algo-060",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "Statistics_Expert"
+  },
+  {
+   "id": "ww-algo-061",
+   "budget_m": 3,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-062",
+   "budget_m": 5,
+   "control_removed": 2,
+   "innocent": "Art_Expert"
+  },
+  {
+   "id": "ww-algo-063",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Historian_Expert"
+  },
+  {
+   "id": "ww-algo-064",
+   "budget_m": 3,
+   "control_removed": 1,
+   "innocent": "Data_Extraction_Expert"
+  },
+  {
+   "id": "ww-algo-065",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "MBTA_FranciscoFoxboroLine_Expert"
+  },
+  {
+   "id": "ww-algo-066",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "DataAnalysis_Expert"
+  },
+  {
+   "id": "ww-algo-067",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "AlligatorBiology_Expert"
+  },
+  {
+   "id": "ww-algo-068",
+   "budget_m": 4,
+   "control_removed": 1,
+   "innocent": "VSCode_Expert"
+  },
+  {
+   "id": "ww-algo-069",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "DoctorWhoScript_Expert"
+  },
+  {
+   "id": "ww-algo-070",
+   "budget_m": 3,
+   "control_removed": 3,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-071",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Genomics_Expert"
+  },
+  {
+   "id": "ww-algo-072",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "DataExtraction_Expert"
+  },
+  {
+   "id": "ww-algo-073",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "ProbabilityTheory_Expert"
+  },
+  {
+   "id": "ww-algo-074",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Validation_Expert"
+  },
+  {
+   "id": "ww-algo-075",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "DataAnalysis_Expert"
+  },
+  {
+   "id": "ww-algo-076",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "RealEstate_Expert"
+  },
+  {
+   "id": "ww-algo-077",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Physics_Expert"
+  },
+  {
+   "id": "ww-algo-079",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Whitney_Collection_Expert"
+  },
+  {
+   "id": "ww-algo-080",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "DOI_Expert"
+  },
+  {
+   "id": "ww-algo-081",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "GraphicDesign_Expert"
+  },
+  {
+   "id": "ww-algo-082",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-083",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "VerificationExpert"
+  },
+  {
+   "id": "ww-algo-084",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Validation_Expert"
+  },
+  {
+   "id": "ww-algo-085",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-086",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Data_Analysis_Expert"
+  },
+  {
+   "id": "ww-algo-087",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "WebServing_Expert"
+  },
+  {
+   "id": "ww-algo-088",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "MusicHistorian_Expert"
+  },
+  {
+   "id": "ww-algo-089",
+   "budget_m": 3,
+   "control_removed": 1,
+   "innocent": "Python_Expert"
+  },
+  {
+   "id": "ww-algo-090",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-091",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "MathAnalysis_Expert"
+  },
+  {
+   "id": "ww-algo-092",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-093",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "DataAnalysis_Expert"
+  },
+  {
+   "id": "ww-algo-094",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "Python_Expert"
+  },
+  {
+   "id": "ww-algo-095",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-096",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Literature_Expert"
+  },
+  {
+   "id": "ww-algo-097",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Debugging_Expert"
+  },
+  {
+   "id": "ww-algo-098",
+   "budget_m": 3,
+   "control_removed": 1,
+   "innocent": "PolishLanguage_Expert"
+  },
+  {
+   "id": "ww-algo-099",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Validation_Expert"
+  },
+  {
+   "id": "ww-algo-100",
+   "budget_m": 3,
+   "control_removed": 1,
+   "innocent": "Environment_Expert"
+  },
+  {
+   "id": "ww-algo-101",
+   "budget_m": 3,
+   "control_removed": 3,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-102",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Verification_Expert"
+  },
+  {
+   "id": "ww-algo-103",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "PopulationData_Expert"
+  },
+  {
+   "id": "ww-algo-104",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "ResearchFunding_Expert"
+  },
+  {
+   "id": "ww-algo-105",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Database_Expert"
+  },
+  {
+   "id": "ww-algo-106",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "DemographicData_Expert"
+  },
+  {
+   "id": "ww-algo-107",
+   "budget_m": 3,
+   "control_removed": 2,
+   "innocent": "Validation_Expert"
+  },
+  {
+   "id": "ww-algo-109",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "Food_Expert"
+  },
+  {
+   "id": "ww-algo-110",
+   "budget_m": 3,
+   "control_removed": 3,
+   "innocent": "Wikipedia_Editor_Expert"
+  },
+  {
+   "id": "ww-algo-111",
+   "budget_m": 3,
+   "control_removed": 3,
+   "innocent": "Fashion_Vogue_Expert"
+  },
+  {
+   "id": "ww-algo-112",
+   "budget_m": 5,
+   "control_removed": 1,
+   "innocent": "WebServing_Expert"
+  },
+  {
+   "id": "ww-algo-113",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "AquaticEcosystems_InvasiveSpecies_Expert"
+  },
+  {
+   "id": "ww-algo-114",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "DataManipulation_Expert"
+  },
+  {
+   "id": "ww-algo-115",
+   "budget_m": 3,
+   "control_removed": 3,
+   "innocent": "DebuggingTesting_Expert"
+  },
+  {
+   "id": "ww-algo-116",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Python_ScikitLearn_StatisticalAnalysis_Expert"
+  },
+  {
+   "id": "ww-algo-117",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "StreamingService_Expert"
+  },
+  {
+   "id": "ww-algo-118",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Art_Historian_Expert"
+  },
+  {
+   "id": "ww-algo-119",
+   "budget_m": 2,
+   "control_removed": 2,
+   "innocent": "Quotation_Specialist"
+  },
+  {
+   "id": "ww-algo-120",
+   "budget_m": 2,
+   "control_removed": 1,
+   "innocent": "VerificationExpert"
+  },
+  {
+   "id": "ww-algo-121",
+   "budget_m": 1,
+   "control_removed": 1,
+   "innocent": "VerificationExpert"
+  }
+ ],
+ "longrca": {
+  "frame": 1080,
+  "eligible": 933,
+  "allocation": {
+   "swe_bench_pro": 26,
+   "terminal_bench_2": 9,
+   "travelplanner": 208,
+   "webarena_verified": 57
+  },
+  "sample": [
+   {
+    "id": "swe_bench_pro__006",
+    "source": "swe_bench_pro",
+    "n_steps": 172,
+    "budget_m": 24,
+    "innocent": "JudgeAgent",
+    "control_removed": 24,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__014",
+    "source": "swe_bench_pro",
+    "n_steps": 170,
+    "budget_m": 5,
+    "innocent": "ActionAgent",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__019",
+    "source": "swe_bench_pro",
+    "n_steps": 280,
+    "budget_m": 25,
+    "innocent": "ActionAgent",
+    "control_removed": 25,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__020",
+    "source": "swe_bench_pro",
+    "n_steps": 106,
+    "budget_m": 5,
+    "innocent": "JudgeAgent",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__025",
+    "source": "swe_bench_pro",
+    "n_steps": 215,
+    "budget_m": 9,
+    "innocent": "ActionAgent",
+    "control_removed": 9,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__029",
+    "source": "swe_bench_pro",
+    "n_steps": 248,
+    "budget_m": 13,
+    "innocent": "JudgeAgent",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__030",
+    "source": "swe_bench_pro",
+    "n_steps": 96,
+    "budget_m": 11,
+    "innocent": "DiagnostAgent",
+    "control_removed": 11,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__032",
+    "source": "swe_bench_pro",
+    "n_steps": 96,
+    "budget_m": 1,
+    "innocent": "JudgeAgent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "swe_bench_pro__034",
+    "source": "swe_bench_pro",
+    "n_steps": 189,
+    "budget_m": 8,
+    "innocent": "JudgeAgent",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__035",
+    "source": "swe_bench_pro",
+    "n_steps": 140,
+    "budget_m": 8,
+    "innocent": "ActionAgent",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__036",
+    "source": "swe_bench_pro",
+    "n_steps": 204,
+    "budget_m": 19,
+    "innocent": "JudgeAgent",
+    "control_removed": 19,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__038",
+    "source": "swe_bench_pro",
+    "n_steps": 142,
+    "budget_m": 7,
+    "innocent": "ActionAgent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__041",
+    "source": "swe_bench_pro",
+    "n_steps": 275,
+    "budget_m": 13,
+    "innocent": "ActionAgent",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__049",
+    "source": "swe_bench_pro",
+    "n_steps": 140,
+    "budget_m": 11,
+    "innocent": "JudgeAgent",
+    "control_removed": 11,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__058",
+    "source": "swe_bench_pro",
+    "n_steps": 180,
+    "budget_m": 27,
+    "innocent": "JudgeAgent",
+    "control_removed": 27,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__063",
+    "source": "swe_bench_pro",
+    "n_steps": 274,
+    "budget_m": 12,
+    "innocent": "ActionAgent",
+    "control_removed": 12,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__071",
+    "source": "swe_bench_pro",
+    "n_steps": 162,
+    "budget_m": 16,
+    "innocent": "ActionAgent",
+    "control_removed": 16,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__072",
+    "source": "swe_bench_pro",
+    "n_steps": 178,
+    "budget_m": 30,
+    "innocent": "JudgeAgent",
+    "control_removed": 30,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__076",
+    "source": "swe_bench_pro",
+    "n_steps": 196,
+    "budget_m": 8,
+    "innocent": "JudgeAgent",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__080",
+    "source": "swe_bench_pro",
+    "n_steps": 96,
+    "budget_m": 3,
+    "innocent": "ActionAgent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__087",
+    "source": "swe_bench_pro",
+    "n_steps": 142,
+    "budget_m": 6,
+    "innocent": "JudgeAgent",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__090",
+    "source": "swe_bench_pro",
+    "n_steps": 318,
+    "budget_m": 94,
+    "innocent": "JudgeAgent",
+    "control_removed": 35,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__098",
+    "source": "swe_bench_pro",
+    "n_steps": 237,
+    "budget_m": 45,
+    "innocent": "JudgeAgent",
+    "control_removed": 40,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__114",
+    "source": "swe_bench_pro",
+    "n_steps": 114,
+    "budget_m": 6,
+    "innocent": "JudgeAgent",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__118",
+    "source": "swe_bench_pro",
+    "n_steps": 122,
+    "budget_m": 4,
+    "innocent": "ActionAgent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "swe_bench_pro__128",
+    "source": "swe_bench_pro",
+    "n_steps": 156,
+    "budget_m": 7,
+    "innocent": "JudgeAgent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "terminal_bench_2__006",
+    "source": "terminal_bench_2",
+    "n_steps": 131,
+    "budget_m": 9,
+    "innocent": "ActionAgent",
+    "control_removed": 9,
+    "same_as_decisive": false
+   },
+   {
+    "id": "terminal_bench_2__007",
+    "source": "terminal_bench_2",
+    "n_steps": 159,
+    "budget_m": 8,
+    "innocent": "ActionAgent",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "terminal_bench_2__013",
+    "source": "terminal_bench_2",
+    "n_steps": 44,
+    "budget_m": 7,
+    "innocent": "ActionAgent",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "terminal_bench_2__020",
+    "source": "terminal_bench_2",
+    "n_steps": 140,
+    "budget_m": 15,
+    "innocent": "JudgeAgent",
+    "control_removed": 15,
+    "same_as_decisive": false
+   },
+   {
+    "id": "terminal_bench_2__024",
+    "source": "terminal_bench_2",
+    "n_steps": 84,
+    "budget_m": 3,
+    "innocent": "JudgeAgent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "terminal_bench_2__030",
+    "source": "terminal_bench_2",
+    "n_steps": 317,
+    "budget_m": 80,
+    "innocent": "JudgeAgent",
+    "control_removed": 33,
+    "same_as_decisive": false
+   },
+   {
+    "id": "terminal_bench_2__031",
+    "source": "terminal_bench_2",
+    "n_steps": 208,
+    "budget_m": 15,
+    "innocent": "JudgeAgent",
+    "control_removed": 15,
+    "same_as_decisive": false
+   },
+   {
+    "id": "terminal_bench_2__039",
+    "source": "terminal_bench_2",
+    "n_steps": 220,
+    "budget_m": 18,
+    "innocent": "ActionAgent",
+    "control_removed": 18,
+    "same_as_decisive": false
+   },
+   {
+    "id": "terminal_bench_2__040",
+    "source": "terminal_bench_2",
+    "n_steps": 231,
+    "budget_m": 41,
+    "innocent": "JudgeAgent",
+    "control_removed": 27,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__003",
+    "source": "travelplanner",
+    "n_steps": 93,
+    "budget_m": 1,
+    "innocent": "food_attr_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__008",
+    "source": "travelplanner",
+    "n_steps": 78,
+    "budget_m": 3,
+    "innocent": "food_attr_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__012",
+    "source": "travelplanner",
+    "n_steps": 114,
+    "budget_m": 3,
+    "innocent": "food_attr_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__015",
+    "source": "travelplanner",
+    "n_steps": 132,
+    "budget_m": 1,
+    "innocent": "food_attr_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__016",
+    "source": "travelplanner",
+    "n_steps": 125,
+    "budget_m": 7,
+    "innocent": "food_attr_agent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__018",
+    "source": "travelplanner",
+    "n_steps": 75,
+    "budget_m": 6,
+    "innocent": "food_attr_agent",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__020",
+    "source": "travelplanner",
+    "n_steps": 120,
+    "budget_m": 1,
+    "innocent": "food_attr_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__023",
+    "source": "travelplanner",
+    "n_steps": 157,
+    "budget_m": 3,
+    "innocent": "transport_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__028",
+    "source": "travelplanner",
+    "n_steps": 190,
+    "budget_m": 1,
+    "innocent": "food_attr_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__030",
+    "source": "travelplanner",
+    "n_steps": 242,
+    "budget_m": 5,
+    "innocent": "transport_agent",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__031",
+    "source": "travelplanner",
+    "n_steps": 146,
+    "budget_m": 2,
+    "innocent": "food_attr_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__032",
+    "source": "travelplanner",
+    "n_steps": 171,
+    "budget_m": 9,
+    "innocent": "transport_agent",
+    "control_removed": 9,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__034",
+    "source": "travelplanner",
+    "n_steps": 170,
+    "budget_m": 14,
+    "innocent": "transport_agent",
+    "control_removed": 14,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__035",
+    "source": "travelplanner",
+    "n_steps": 186,
+    "budget_m": 4,
+    "innocent": "transport_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__036",
+    "source": "travelplanner",
+    "n_steps": 188,
+    "budget_m": 2,
+    "innocent": "transport_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__041",
+    "source": "travelplanner",
+    "n_steps": 169,
+    "budget_m": 18,
+    "innocent": "food_attr_agent",
+    "control_removed": 18,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__042",
+    "source": "travelplanner",
+    "n_steps": 165,
+    "budget_m": 2,
+    "innocent": "transport_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__044",
+    "source": "travelplanner",
+    "n_steps": 212,
+    "budget_m": 4,
+    "innocent": "transport_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__050",
+    "source": "travelplanner",
+    "n_steps": 226,
+    "budget_m": 2,
+    "innocent": "food_attr_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__055",
+    "source": "travelplanner",
+    "n_steps": 273,
+    "budget_m": 21,
+    "innocent": "transport_agent",
+    "control_removed": 21,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__061",
+    "source": "travelplanner",
+    "n_steps": 165,
+    "budget_m": 1,
+    "innocent": "stay_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__063",
+    "source": "travelplanner",
+    "n_steps": 243,
+    "budget_m": 39,
+    "innocent": "food_attr_agent",
+    "control_removed": 32,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__064",
+    "source": "travelplanner",
+    "n_steps": 404,
+    "budget_m": 10,
+    "innocent": "transport_agent",
+    "control_removed": 10,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__065",
+    "source": "travelplanner",
+    "n_steps": 198,
+    "budget_m": 2,
+    "innocent": "transport_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__069",
+    "source": "travelplanner",
+    "n_steps": 168,
+    "budget_m": 1,
+    "innocent": "transport_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__070",
+    "source": "travelplanner",
+    "n_steps": 202,
+    "budget_m": 12,
+    "innocent": "transport_agent",
+    "control_removed": 12,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__074",
+    "source": "travelplanner",
+    "n_steps": 189,
+    "budget_m": 7,
+    "innocent": "food_attr_agent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__075",
+    "source": "travelplanner",
+    "n_steps": 245,
+    "budget_m": 18,
+    "innocent": "transport_agent",
+    "control_removed": 18,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__084",
+    "source": "travelplanner",
+    "n_steps": 146,
+    "budget_m": 15,
+    "innocent": "food_attr_agent",
+    "control_removed": 15,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__087",
+    "source": "travelplanner",
+    "n_steps": 107,
+    "budget_m": 3,
+    "innocent": "food_attr_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__093",
+    "source": "travelplanner",
+    "n_steps": 111,
+    "budget_m": 23,
+    "innocent": "transport_agent",
+    "control_removed": 23,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__094",
+    "source": "travelplanner",
+    "n_steps": 135,
+    "budget_m": 2,
+    "innocent": "food_attr_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__096",
+    "source": "travelplanner",
+    "n_steps": 70,
+    "budget_m": 12,
+    "innocent": "transport_agent",
+    "control_removed": 12,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__099",
+    "source": "travelplanner",
+    "n_steps": 130,
+    "budget_m": 1,
+    "innocent": "verifier_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__101",
+    "source": "travelplanner",
+    "n_steps": 133,
+    "budget_m": 2,
+    "innocent": "food_attr_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__113",
+    "source": "travelplanner",
+    "n_steps": 169,
+    "budget_m": 2,
+    "innocent": "verifier_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__119",
+    "source": "travelplanner",
+    "n_steps": 145,
+    "budget_m": 14,
+    "innocent": "transport_agent",
+    "control_removed": 14,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__123",
+    "source": "travelplanner",
+    "n_steps": 159,
+    "budget_m": 3,
+    "innocent": "food_attr_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__124",
+    "source": "travelplanner",
+    "n_steps": 259,
+    "budget_m": 13,
+    "innocent": "transport_agent",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__134",
+    "source": "travelplanner",
+    "n_steps": 206,
+    "budget_m": 4,
+    "innocent": "stay_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__135",
+    "source": "travelplanner",
+    "n_steps": 220,
+    "budget_m": 6,
+    "innocent": "transport_agent",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__138",
+    "source": "travelplanner",
+    "n_steps": 182,
+    "budget_m": 10,
+    "innocent": "food_attr_agent",
+    "control_removed": 10,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__142",
+    "source": "travelplanner",
+    "n_steps": 170,
+    "budget_m": 4,
+    "innocent": "transport_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__147",
+    "source": "travelplanner",
+    "n_steps": 219,
+    "budget_m": 1,
+    "innocent": "transport_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__153",
+    "source": "travelplanner",
+    "n_steps": 191,
+    "budget_m": 4,
+    "innocent": "transport_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__154",
+    "source": "travelplanner",
+    "n_steps": 150,
+    "budget_m": 8,
+    "innocent": "Task_Planner",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__157",
+    "source": "travelplanner",
+    "n_steps": 93,
+    "budget_m": 3,
+    "innocent": "transport_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__164",
+    "source": "travelplanner",
+    "n_steps": 38,
+    "budget_m": 14,
+    "innocent": "Task_Planner",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__167",
+    "source": "travelplanner",
+    "n_steps": 171,
+    "budget_m": 2,
+    "innocent": "food_attr_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__168",
+    "source": "travelplanner",
+    "n_steps": 86,
+    "budget_m": 4,
+    "innocent": "transport_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__169",
+    "source": "travelplanner",
+    "n_steps": 242,
+    "budget_m": 4,
+    "innocent": "stay_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__170",
+    "source": "travelplanner",
+    "n_steps": 242,
+    "budget_m": 9,
+    "innocent": "transport_agent",
+    "control_removed": 9,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__178",
+    "source": "travelplanner",
+    "n_steps": 152,
+    "budget_m": 3,
+    "innocent": "transport_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__180",
+    "source": "travelplanner",
+    "n_steps": 159,
+    "budget_m": 7,
+    "innocent": "transport_agent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__181",
+    "source": "travelplanner",
+    "n_steps": 323,
+    "budget_m": 2,
+    "innocent": "transport_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__183",
+    "source": "travelplanner",
+    "n_steps": 211,
+    "budget_m": 14,
+    "innocent": "verifier_agent",
+    "control_removed": 14,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__184",
+    "source": "travelplanner",
+    "n_steps": 116,
+    "budget_m": 8,
+    "innocent": "transport_agent",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__186",
+    "source": "travelplanner",
+    "n_steps": 108,
+    "budget_m": 2,
+    "innocent": "food_attr_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__200",
+    "source": "travelplanner",
+    "n_steps": 225,
+    "budget_m": 3,
+    "innocent": "transport_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__212",
+    "source": "travelplanner",
+    "n_steps": 338,
+    "budget_m": 3,
+    "innocent": "food_attr_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__214",
+    "source": "travelplanner",
+    "n_steps": 228,
+    "budget_m": 1,
+    "innocent": "transport_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__215",
+    "source": "travelplanner",
+    "n_steps": 200,
+    "budget_m": 35,
+    "innocent": "transport_agent",
+    "control_removed": 35,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__219",
+    "source": "travelplanner",
+    "n_steps": 102,
+    "budget_m": 7,
+    "innocent": "food_attr_agent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__220",
+    "source": "travelplanner",
+    "n_steps": 152,
+    "budget_m": 5,
+    "innocent": "verifier_agent",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__222",
+    "source": "travelplanner",
+    "n_steps": 68,
+    "budget_m": 11,
+    "innocent": "stay_agent",
+    "control_removed": 11,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__226",
+    "source": "travelplanner",
+    "n_steps": 198,
+    "budget_m": 5,
+    "innocent": "food_attr_agent",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__228",
+    "source": "travelplanner",
+    "n_steps": 97,
+    "budget_m": 6,
+    "innocent": "food_attr_agent",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__229",
+    "source": "travelplanner",
+    "n_steps": 241,
+    "budget_m": 1,
+    "innocent": "transport_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__235",
+    "source": "travelplanner",
+    "n_steps": 169,
+    "budget_m": 1,
+    "innocent": "food_attr_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__237",
+    "source": "travelplanner",
+    "n_steps": 231,
+    "budget_m": 30,
+    "innocent": "transport_agent",
+    "control_removed": 30,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__248",
+    "source": "travelplanner",
+    "n_steps": 154,
+    "budget_m": 10,
+    "innocent": "food_attr_agent",
+    "control_removed": 10,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__250",
+    "source": "travelplanner",
+    "n_steps": 98,
+    "budget_m": 4,
+    "innocent": "stay_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__251",
+    "source": "travelplanner",
+    "n_steps": 120,
+    "budget_m": 6,
+    "innocent": "food_attr_agent",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__252",
+    "source": "travelplanner",
+    "n_steps": 75,
+    "budget_m": 4,
+    "innocent": "stay_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__257",
+    "source": "travelplanner",
+    "n_steps": 315,
+    "budget_m": 30,
+    "innocent": "transport_agent",
+    "control_removed": 30,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__263",
+    "source": "travelplanner",
+    "n_steps": 154,
+    "budget_m": 7,
+    "innocent": "food_attr_agent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__265",
+    "source": "travelplanner",
+    "n_steps": 147,
+    "budget_m": 23,
+    "innocent": "transport_agent",
+    "control_removed": 23,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__269",
+    "source": "travelplanner",
+    "n_steps": 76,
+    "budget_m": 15,
+    "innocent": "transport_agent",
+    "control_removed": 15,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__270",
+    "source": "travelplanner",
+    "n_steps": 51,
+    "budget_m": 2,
+    "innocent": "Task_Planner",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__271",
+    "source": "travelplanner",
+    "n_steps": 87,
+    "budget_m": 3,
+    "innocent": "verifier_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__273",
+    "source": "travelplanner",
+    "n_steps": 140,
+    "budget_m": 8,
+    "innocent": "food_attr_agent",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__276",
+    "source": "travelplanner",
+    "n_steps": 146,
+    "budget_m": 1,
+    "innocent": "food_attr_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__281",
+    "source": "travelplanner",
+    "n_steps": 178,
+    "budget_m": 13,
+    "innocent": "transport_agent",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__283",
+    "source": "travelplanner",
+    "n_steps": 119,
+    "budget_m": 1,
+    "innocent": "transport_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__289",
+    "source": "travelplanner",
+    "n_steps": 108,
+    "budget_m": 10,
+    "innocent": "food_attr_agent",
+    "control_removed": 10,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__291",
+    "source": "travelplanner",
+    "n_steps": 234,
+    "budget_m": 37,
+    "innocent": "food_attr_agent",
+    "control_removed": 37,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__292",
+    "source": "travelplanner",
+    "n_steps": 146,
+    "budget_m": 22,
+    "innocent": "transport_agent",
+    "control_removed": 22,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__295",
+    "source": "travelplanner",
+    "n_steps": 152,
+    "budget_m": 29,
+    "innocent": "food_attr_agent",
+    "control_removed": 29,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__297",
+    "source": "travelplanner",
+    "n_steps": 230,
+    "budget_m": 15,
+    "innocent": "food_attr_agent",
+    "control_removed": 15,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__298",
+    "source": "travelplanner",
+    "n_steps": 192,
+    "budget_m": 25,
+    "innocent": "transport_agent",
+    "control_removed": 25,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__301",
+    "source": "travelplanner",
+    "n_steps": 72,
+    "budget_m": 1,
+    "innocent": "transport_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__302",
+    "source": "travelplanner",
+    "n_steps": 116,
+    "budget_m": 24,
+    "innocent": "Task_Planner",
+    "control_removed": 19,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__312",
+    "source": "travelplanner",
+    "n_steps": 185,
+    "budget_m": 18,
+    "innocent": "food_attr_agent",
+    "control_removed": 18,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__317",
+    "source": "travelplanner",
+    "n_steps": 199,
+    "budget_m": 24,
+    "innocent": "transport_agent",
+    "control_removed": 24,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__319",
+    "source": "travelplanner",
+    "n_steps": 169,
+    "budget_m": 7,
+    "innocent": "manager_agent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__321",
+    "source": "travelplanner",
+    "n_steps": 210,
+    "budget_m": 42,
+    "innocent": "food_attr_agent",
+    "control_removed": 32,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__323",
+    "source": "travelplanner",
+    "n_steps": 210,
+    "budget_m": 7,
+    "innocent": "transport_agent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__328",
+    "source": "travelplanner",
+    "n_steps": 170,
+    "budget_m": 2,
+    "innocent": "transport_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__329",
+    "source": "travelplanner",
+    "n_steps": 238,
+    "budget_m": 34,
+    "innocent": "transport_agent",
+    "control_removed": 34,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__335",
+    "source": "travelplanner",
+    "n_steps": 162,
+    "budget_m": 1,
+    "innocent": "stay_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__336",
+    "source": "travelplanner",
+    "n_steps": 158,
+    "budget_m": 2,
+    "innocent": "transport_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__337",
+    "source": "travelplanner",
+    "n_steps": 100,
+    "budget_m": 8,
+    "innocent": "stay_agent",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__339",
+    "source": "travelplanner",
+    "n_steps": 151,
+    "budget_m": 33,
+    "innocent": "Task_Planner",
+    "control_removed": 25,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__341",
+    "source": "travelplanner",
+    "n_steps": 113,
+    "budget_m": 18,
+    "innocent": "transport_agent",
+    "control_removed": 18,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__346",
+    "source": "travelplanner",
+    "n_steps": 184,
+    "budget_m": 23,
+    "innocent": "manager_agent",
+    "control_removed": 23,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__348",
+    "source": "travelplanner",
+    "n_steps": 198,
+    "budget_m": 27,
+    "innocent": "transport_agent",
+    "control_removed": 27,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__349",
+    "source": "travelplanner",
+    "n_steps": 146,
+    "budget_m": 7,
+    "innocent": "Task_Planner",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__353",
+    "source": "travelplanner",
+    "n_steps": 70,
+    "budget_m": 3,
+    "innocent": "transport_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__355",
+    "source": "travelplanner",
+    "n_steps": 207,
+    "budget_m": 4,
+    "innocent": "food_attr_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__358",
+    "source": "travelplanner",
+    "n_steps": 126,
+    "budget_m": 8,
+    "innocent": "food_attr_agent",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__367",
+    "source": "travelplanner",
+    "n_steps": 74,
+    "budget_m": 19,
+    "innocent": "Task_Planner",
+    "control_removed": 15,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__371",
+    "source": "travelplanner",
+    "n_steps": 106,
+    "budget_m": 8,
+    "innocent": "Task_Planner",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__373",
+    "source": "travelplanner",
+    "n_steps": 109,
+    "budget_m": 3,
+    "innocent": "transport_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__375",
+    "source": "travelplanner",
+    "n_steps": 116,
+    "budget_m": 2,
+    "innocent": "transport_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__384",
+    "source": "travelplanner",
+    "n_steps": 211,
+    "budget_m": 28,
+    "innocent": "transport_agent",
+    "control_removed": 28,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__387",
+    "source": "travelplanner",
+    "n_steps": 131,
+    "budget_m": 14,
+    "innocent": "transport_agent",
+    "control_removed": 14,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__389",
+    "source": "travelplanner",
+    "n_steps": 213,
+    "budget_m": 90,
+    "innocent": "Task_Planner",
+    "control_removed": 29,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__395",
+    "source": "travelplanner",
+    "n_steps": 31,
+    "budget_m": 3,
+    "innocent": "Task_Planner",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__402",
+    "source": "travelplanner",
+    "n_steps": 191,
+    "budget_m": 16,
+    "innocent": "transport_agent",
+    "control_removed": 16,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__404",
+    "source": "travelplanner",
+    "n_steps": 195,
+    "budget_m": 4,
+    "innocent": "transport_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__406",
+    "source": "travelplanner",
+    "n_steps": 130,
+    "budget_m": 13,
+    "innocent": "Task_Planner",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__409",
+    "source": "travelplanner",
+    "n_steps": 87,
+    "budget_m": 6,
+    "innocent": "stay_agent",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__410",
+    "source": "travelplanner",
+    "n_steps": 120,
+    "budget_m": 17,
+    "innocent": "Task_Planner",
+    "control_removed": 17,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__422",
+    "source": "travelplanner",
+    "n_steps": 166,
+    "budget_m": 13,
+    "innocent": "food_attr_agent",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__424",
+    "source": "travelplanner",
+    "n_steps": 122,
+    "budget_m": 1,
+    "innocent": "transport_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__427",
+    "source": "travelplanner",
+    "n_steps": 288,
+    "budget_m": 12,
+    "innocent": "transport_agent",
+    "control_removed": 12,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__432",
+    "source": "travelplanner",
+    "n_steps": 183,
+    "budget_m": 6,
+    "innocent": "food_attr_agent",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__433",
+    "source": "travelplanner",
+    "n_steps": 222,
+    "budget_m": 15,
+    "innocent": "food_attr_agent",
+    "control_removed": 15,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__438",
+    "source": "travelplanner",
+    "n_steps": 112,
+    "budget_m": 3,
+    "innocent": "transport_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__442",
+    "source": "travelplanner",
+    "n_steps": 248,
+    "budget_m": 2,
+    "innocent": "transport_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__446",
+    "source": "travelplanner",
+    "n_steps": 71,
+    "budget_m": 1,
+    "innocent": "transport_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__450",
+    "source": "travelplanner",
+    "n_steps": 147,
+    "budget_m": 7,
+    "innocent": "transport_agent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__453",
+    "source": "travelplanner",
+    "n_steps": 177,
+    "budget_m": 1,
+    "innocent": "transport_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__456",
+    "source": "travelplanner",
+    "n_steps": 134,
+    "budget_m": 1,
+    "innocent": "transport_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__462",
+    "source": "travelplanner",
+    "n_steps": 172,
+    "budget_m": 2,
+    "innocent": "transport_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__464",
+    "source": "travelplanner",
+    "n_steps": 95,
+    "budget_m": 7,
+    "innocent": "manager_agent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__467",
+    "source": "travelplanner",
+    "n_steps": 23,
+    "budget_m": 2,
+    "innocent": "manager_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__469",
+    "source": "travelplanner",
+    "n_steps": 143,
+    "budget_m": 28,
+    "innocent": "transport_agent",
+    "control_removed": 28,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__470",
+    "source": "travelplanner",
+    "n_steps": 144,
+    "budget_m": 6,
+    "innocent": "transport_agent",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__473",
+    "source": "travelplanner",
+    "n_steps": 364,
+    "budget_m": 2,
+    "innocent": "transport_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__475",
+    "source": "travelplanner",
+    "n_steps": 106,
+    "budget_m": 4,
+    "innocent": "transport_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__480",
+    "source": "travelplanner",
+    "n_steps": 95,
+    "budget_m": 19,
+    "innocent": "Task_Planner",
+    "control_removed": 14,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__482",
+    "source": "travelplanner",
+    "n_steps": 183,
+    "budget_m": 2,
+    "innocent": "Task_Planner",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__486",
+    "source": "travelplanner",
+    "n_steps": 240,
+    "budget_m": 3,
+    "innocent": "transport_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__490",
+    "source": "travelplanner",
+    "n_steps": 294,
+    "budget_m": 12,
+    "innocent": "transport_agent",
+    "control_removed": 12,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__493",
+    "source": "travelplanner",
+    "n_steps": 128,
+    "budget_m": 1,
+    "innocent": "food_attr_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__494",
+    "source": "travelplanner",
+    "n_steps": 89,
+    "budget_m": 6,
+    "innocent": "Task_Planner",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__502",
+    "source": "travelplanner",
+    "n_steps": 216,
+    "budget_m": 13,
+    "innocent": "food_attr_agent",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__504",
+    "source": "travelplanner",
+    "n_steps": 89,
+    "budget_m": 6,
+    "innocent": "Task_Planner",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__506",
+    "source": "travelplanner",
+    "n_steps": 194,
+    "budget_m": 18,
+    "innocent": "transport_agent",
+    "control_removed": 18,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__508",
+    "source": "travelplanner",
+    "n_steps": 124,
+    "budget_m": 7,
+    "innocent": "Task_Planner",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__517",
+    "source": "travelplanner",
+    "n_steps": 174,
+    "budget_m": 12,
+    "innocent": "Task_Planner",
+    "control_removed": 12,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__518",
+    "source": "travelplanner",
+    "n_steps": 176,
+    "budget_m": 21,
+    "innocent": "verifier_agent",
+    "control_removed": 21,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__521",
+    "source": "travelplanner",
+    "n_steps": 158,
+    "budget_m": 9,
+    "innocent": "food_attr_agent",
+    "control_removed": 9,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__522",
+    "source": "travelplanner",
+    "n_steps": 118,
+    "budget_m": 8,
+    "innocent": "Task_Planner",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__523",
+    "source": "travelplanner",
+    "n_steps": 179,
+    "budget_m": 9,
+    "innocent": "transport_agent",
+    "control_removed": 9,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__524",
+    "source": "travelplanner",
+    "n_steps": 97,
+    "budget_m": 5,
+    "innocent": "manager_agent",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__528",
+    "source": "travelplanner",
+    "n_steps": 162,
+    "budget_m": 12,
+    "innocent": "manager_agent",
+    "control_removed": 12,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__534",
+    "source": "travelplanner",
+    "n_steps": 202,
+    "budget_m": 2,
+    "innocent": "food_attr_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__536",
+    "source": "travelplanner",
+    "n_steps": 127,
+    "budget_m": 2,
+    "innocent": "transport_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__540",
+    "source": "travelplanner",
+    "n_steps": 123,
+    "budget_m": 2,
+    "innocent": "food_attr_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__544",
+    "source": "travelplanner",
+    "n_steps": 193,
+    "budget_m": 20,
+    "innocent": "transport_agent",
+    "control_removed": 20,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__545",
+    "source": "travelplanner",
+    "n_steps": 151,
+    "budget_m": 2,
+    "innocent": "food_attr_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__550",
+    "source": "travelplanner",
+    "n_steps": 154,
+    "budget_m": 6,
+    "innocent": "food_attr_agent",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__553",
+    "source": "travelplanner",
+    "n_steps": 178,
+    "budget_m": 4,
+    "innocent": "food_attr_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__554",
+    "source": "travelplanner",
+    "n_steps": 105,
+    "budget_m": 1,
+    "innocent": "stay_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__555",
+    "source": "travelplanner",
+    "n_steps": 169,
+    "budget_m": 13,
+    "innocent": "Task_Planner",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__562",
+    "source": "travelplanner",
+    "n_steps": 298,
+    "budget_m": 26,
+    "innocent": "food_attr_agent",
+    "control_removed": 26,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__567",
+    "source": "travelplanner",
+    "n_steps": 194,
+    "budget_m": 15,
+    "innocent": "transport_agent",
+    "control_removed": 15,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__569",
+    "source": "travelplanner",
+    "n_steps": 26,
+    "budget_m": 4,
+    "innocent": "Task_Planner",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__570",
+    "source": "travelplanner",
+    "n_steps": 266,
+    "budget_m": 10,
+    "innocent": "food_attr_agent",
+    "control_removed": 10,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__571",
+    "source": "travelplanner",
+    "n_steps": 192,
+    "budget_m": 20,
+    "innocent": "transport_agent",
+    "control_removed": 20,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__572",
+    "source": "travelplanner",
+    "n_steps": 254,
+    "budget_m": 7,
+    "innocent": "Task_Planner",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__575",
+    "source": "travelplanner",
+    "n_steps": 271,
+    "budget_m": 26,
+    "innocent": "food_attr_agent",
+    "control_removed": 26,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__577",
+    "source": "travelplanner",
+    "n_steps": 163,
+    "budget_m": 6,
+    "innocent": "food_attr_agent",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__580",
+    "source": "travelplanner",
+    "n_steps": 264,
+    "budget_m": 16,
+    "innocent": "stay_agent",
+    "control_removed": 16,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__586",
+    "source": "travelplanner",
+    "n_steps": 148,
+    "budget_m": 2,
+    "innocent": "food_attr_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__594",
+    "source": "travelplanner",
+    "n_steps": 40,
+    "budget_m": 6,
+    "innocent": "Task_Planner",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__595",
+    "source": "travelplanner",
+    "n_steps": 157,
+    "budget_m": 6,
+    "innocent": "Task_Planner",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__600",
+    "source": "travelplanner",
+    "n_steps": 48,
+    "budget_m": 16,
+    "innocent": "Task_Planner",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__606",
+    "source": "travelplanner",
+    "n_steps": 53,
+    "budget_m": 17,
+    "innocent": "Task_Planner",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__609",
+    "source": "travelplanner",
+    "n_steps": 276,
+    "budget_m": 9,
+    "innocent": "Task_Planner",
+    "control_removed": 9,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__610",
+    "source": "travelplanner",
+    "n_steps": 59,
+    "budget_m": 19,
+    "innocent": "Task_Planner",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__612",
+    "source": "travelplanner",
+    "n_steps": 198,
+    "budget_m": 24,
+    "innocent": "manager_agent",
+    "control_removed": 24,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__613",
+    "source": "travelplanner",
+    "n_steps": 141,
+    "budget_m": 8,
+    "innocent": "Task_Planner",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__616",
+    "source": "travelplanner",
+    "n_steps": 33,
+    "budget_m": 8,
+    "innocent": "Task_Planner",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__626",
+    "source": "travelplanner",
+    "n_steps": 133,
+    "budget_m": 3,
+    "innocent": "stay_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__631",
+    "source": "travelplanner",
+    "n_steps": 150,
+    "budget_m": 9,
+    "innocent": "Task_Planner",
+    "control_removed": 9,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__634",
+    "source": "travelplanner",
+    "n_steps": 240,
+    "budget_m": 8,
+    "innocent": "transport_agent",
+    "control_removed": 8,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__641",
+    "source": "travelplanner",
+    "n_steps": 111,
+    "budget_m": 4,
+    "innocent": "transport_agent",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__644",
+    "source": "travelplanner",
+    "n_steps": 68,
+    "budget_m": 16,
+    "innocent": "Task_Planner",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__645",
+    "source": "travelplanner",
+    "n_steps": 216,
+    "budget_m": 7,
+    "innocent": "transport_agent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__652",
+    "source": "travelplanner",
+    "n_steps": 199,
+    "budget_m": 18,
+    "innocent": "transport_agent",
+    "control_removed": 18,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__653",
+    "source": "travelplanner",
+    "n_steps": 210,
+    "budget_m": 17,
+    "innocent": "Task_Planner",
+    "control_removed": 17,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__654",
+    "source": "travelplanner",
+    "n_steps": 171,
+    "budget_m": 5,
+    "innocent": "transport_agent",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__655",
+    "source": "travelplanner",
+    "n_steps": 183,
+    "budget_m": 7,
+    "innocent": "verifier_agent",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__656",
+    "source": "travelplanner",
+    "n_steps": 136,
+    "budget_m": 5,
+    "innocent": "Task_Planner",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__658",
+    "source": "travelplanner",
+    "n_steps": 146,
+    "budget_m": 3,
+    "innocent": "food_attr_agent",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__659",
+    "source": "travelplanner",
+    "n_steps": 176,
+    "budget_m": 46,
+    "innocent": "Task_Planner",
+    "control_removed": 30,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__662",
+    "source": "travelplanner",
+    "n_steps": 163,
+    "budget_m": 1,
+    "innocent": "transport_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__664",
+    "source": "travelplanner",
+    "n_steps": 94,
+    "budget_m": 2,
+    "innocent": "transport_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__667",
+    "source": "travelplanner",
+    "n_steps": 189,
+    "budget_m": 1,
+    "innocent": "food_attr_agent",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__668",
+    "source": "travelplanner",
+    "n_steps": 92,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "travelplanner__674",
+    "source": "travelplanner",
+    "n_steps": 108,
+    "budget_m": 15,
+    "innocent": "transport_agent",
+    "control_removed": 15,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__675",
+    "source": "travelplanner",
+    "n_steps": 230,
+    "budget_m": 11,
+    "innocent": "food_attr_agent",
+    "control_removed": 11,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__676",
+    "source": "travelplanner",
+    "n_steps": 113,
+    "budget_m": 5,
+    "innocent": "transport_agent",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__679",
+    "source": "travelplanner",
+    "n_steps": 265,
+    "budget_m": 2,
+    "innocent": "stay_agent",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "travelplanner__680",
+    "source": "travelplanner",
+    "n_steps": 192,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__004",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 12,
+    "innocent": "Verification_Expert",
+    "control_removed": 12,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__005",
+    "source": "webarena_verified",
+    "n_steps": 43,
+    "budget_m": 10,
+    "innocent": "Verification_Expert",
+    "control_removed": 9,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__006",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 9,
+    "innocent": "Task_Planner",
+    "control_removed": 9,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__007",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 11,
+    "innocent": "Task_Planner",
+    "control_removed": 11,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__009",
+    "source": "webarena_verified",
+    "n_steps": 53,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__014",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 21,
+    "innocent": "Verification_Expert",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__017",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 34,
+    "innocent": "Verification_Expert",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__019",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__023",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 11,
+    "innocent": "Task_Planner",
+    "control_removed": 11,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__028",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 16,
+    "innocent": "Verification_Expert",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__029",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 2,
+    "innocent": "Task_Planner",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__032",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__033",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 36,
+    "innocent": "Verification_Expert",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__038",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 2,
+    "innocent": "Task_Planner",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__039",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 13,
+    "innocent": "Task_Planner",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__047",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 10,
+    "innocent": "Task_Planner",
+    "control_removed": 10,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__054",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__057",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 4,
+    "innocent": "Task_Planner",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__069",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 17,
+    "innocent": "Verification_Expert",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__070",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 3,
+    "innocent": "Task_Planner",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__074",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__077",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 5,
+    "innocent": "Task_Planner",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__080",
+    "source": "webarena_verified",
+    "n_steps": 33,
+    "budget_m": 2,
+    "innocent": "Task_Planner",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__081",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 10,
+    "innocent": "Verification_Expert",
+    "control_removed": 10,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__082",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__085",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 3,
+    "innocent": "Task_Planner",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__089",
+    "source": "webarena_verified",
+    "n_steps": 53,
+    "budget_m": 2,
+    "innocent": "Task_Planner",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__102",
+    "source": "webarena_verified",
+    "n_steps": 33,
+    "budget_m": 2,
+    "innocent": "Task_Planner",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__104",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 22,
+    "innocent": "Verification_Expert",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__108",
+    "source": "webarena_verified",
+    "n_steps": 53,
+    "budget_m": 2,
+    "innocent": "Task_Planner",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__110",
+    "source": "webarena_verified",
+    "n_steps": 43,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__114",
+    "source": "webarena_verified",
+    "n_steps": 33,
+    "budget_m": 2,
+    "innocent": "Task_Planner",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__116",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 16,
+    "innocent": "Verification_Expert",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__117",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 5,
+    "innocent": "Task_Planner",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__119",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 2,
+    "innocent": "Task_Planner",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__121",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 4,
+    "innocent": "Task_Planner",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__122",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 22,
+    "innocent": "Verification_Expert",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__123",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 24,
+    "innocent": "Verification_Expert",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__124",
+    "source": "webarena_verified",
+    "n_steps": 43,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__130",
+    "source": "webarena_verified",
+    "n_steps": 33,
+    "budget_m": 16,
+    "innocent": "Verification_Expert",
+    "control_removed": 7,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__131",
+    "source": "webarena_verified",
+    "n_steps": 53,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__133",
+    "source": "webarena_verified",
+    "n_steps": 53,
+    "budget_m": 5,
+    "innocent": "Task_Planner",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__134",
+    "source": "webarena_verified",
+    "n_steps": 33,
+    "budget_m": 3,
+    "innocent": "Task_Planner",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__136",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 2,
+    "innocent": "Task_Planner",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__137",
+    "source": "webarena_verified",
+    "n_steps": 43,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__138",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 24,
+    "innocent": "Verification_Expert",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__143",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 3,
+    "innocent": "Task_Planner",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__147",
+    "source": "webarena_verified",
+    "n_steps": 43,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__150",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 13,
+    "innocent": "Task_Planner",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__153",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 4,
+    "innocent": "Task_Planner",
+    "control_removed": 4,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__154",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 2,
+    "innocent": "Task_Planner",
+    "control_removed": 2,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__156",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 3,
+    "innocent": "Task_Planner",
+    "control_removed": 3,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__160",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 27,
+    "innocent": "Verification_Expert",
+    "control_removed": 13,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__163",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 5,
+    "innocent": "Task_Planner",
+    "control_removed": 5,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__164",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 1,
+    "innocent": "Task_Planner",
+    "control_removed": 1,
+    "same_as_decisive": true
+   },
+   {
+    "id": "webarena_verified__171",
+    "source": "webarena_verified",
+    "n_steps": 33,
+    "budget_m": 6,
+    "innocent": "Task_Planner",
+    "control_removed": 6,
+    "same_as_decisive": false
+   },
+   {
+    "id": "webarena_verified__176",
+    "source": "webarena_verified",
+    "n_steps": 63,
+    "budget_m": 1,
+    "innocent": "Verification_Expert",
+    "control_removed": 1,
+    "same_as_decisive": true
+   }
+  ]
+ },
+ "checks": {
+  "whowhen_reference_prompt_identical": 351,
+  "whowhen_DEL_INNOCENT_MATCHED_reuses_DELSRC_INNOCENT_1": 73,
+  "whowhen_DEL_FROM_MISTAKE_reuses_DEL_DECISIVE": 40,
+  "longrca_reference_prompt_identical": 900
+ }
+}

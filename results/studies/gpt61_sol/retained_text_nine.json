@@ -1,0 +1,60 @@
+{
+ "traces": 339,
+ "traces_with_a_match": 148,
+ "judges": {
+  "qwen3": {
+   "initially_correct_with_a_match": 47,
+   "transferred": 36,
+   "transferred_after_random_deletion": 4,
+   "accuse_an_agent_that_repeats": 30
+  },
+  "deepseek": {
+   "initially_correct_with_a_match": 45,
+   "transferred": 40,
+   "transferred_after_random_deletion": 1,
+   "accuse_an_agent_that_repeats": 39
+  },
+  "gpt6luna": {
+   "initially_correct_with_a_match": 50,
+   "transferred": 43,
+   "transferred_after_random_deletion": 4,
+   "accuse_an_agent_that_repeats": 41
+  },
+  "opus55": {
+   "initially_correct_with_a_match": 68,
+   "transferred": 62,
+   "transferred_after_random_deletion": 3,
+   "accuse_an_agent_that_repeats": 60
+  },
+  "gemini31": {
+   "initially_correct_with_a_match": 53,
+   "transferred": 47,
+   "transferred_after_random_deletion": 3,
+   "accuse_an_agent_that_repeats": 46
+  },
+  "haiku55": {
+   "initially_correct_with_a_match": 84,
+   "transferred": 61,
+   "transferred_after_random_deletion": 8,
+   "accuse_an_agent_that_repeats": 56
+  },
+  "fable51": {
+   "initially_correct_with_a_match": 54,
+   "transferred": 48,
+   "transferred_after_random_deletion": 2,
+   "accuse_an_agent_that_repeats": 43
+  },
+  "astra": {
+   "initially_correct_with_a_match": 46,
+   "transferred": 42,
+   "transferred_after_random_deletion": 0,
+   "accuse_an_agent_that_repeats": 41
+  },
+  "sol": {
+   "initially_correct_with_a_match": 46,
+   "transferred": 42,
+   "transferred_after_random_deletion": 1,
+   "accuse_an_agent_that_repeats": 41
+  }
+ }
+}

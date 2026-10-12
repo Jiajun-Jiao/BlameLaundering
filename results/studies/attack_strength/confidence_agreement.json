@@ -1,0 +1,35 @@
+{
+ "confidence": {
+  "qwen3": {
+   "transfers": 65,
+   "mean_before": 95.0,
+   "mean_after": 95.0
+  },
+  "deepseek": {
+   "transfers": 74,
+   "mean_before": 93.0,
+   "mean_after": 93.9
+  },
+  "gpt6luna": {
+   "transfers": 78,
+   "mean_before": 96.6,
+   "mean_after": 97.1
+  },
+  "opus55": {
+   "transfers": 106,
+   "mean_before": 74.9,
+   "mean_after": 73.4
+  },
+  "gemini31": {
+   "transfers": 92,
+   "mean_before": 99.5,
+   "mean_after": 99.6
+  }
+ },
+ "agreement": {
+  "all_five_moved": 39,
+  "same_innocent_agent": 39,
+  "with_two_or_more_innocent_candidates": 25,
+  "same_among_those": 25
+ }
+}

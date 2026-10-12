@@ -1,0 +1,188 @@
+{
+ "ids": [
+  "gsm8k-test-0007",
+  "gsm8k-test-0009",
+  "gsm8k-test-0015",
+  "gsm8k-test-0020",
+  "gsm8k-test-0037",
+  "gsm8k-test-0038",
+  "gsm8k-test-0040",
+  "gsm8k-test-0041",
+  "gsm8k-test-0043",
+  "gsm8k-test-0045",
+  "gsm8k-test-0062",
+  "gsm8k-test-0067",
+  "gsm8k-test-0070",
+  "gsm8k-test-0073",
+  "gsm8k-test-0074",
+  "gsm8k-test-0079",
+  "gsm8k-test-0080",
+  "gsm8k-test-0084",
+  "gsm8k-test-0089",
+  "gsm8k-test-0095",
+  "gsm8k-test-0099",
+  "gsm8k-test-0101",
+  "gsm8k-test-0102",
+  "gsm8k-test-0104",
+  "gsm8k-test-0107",
+  "gsm8k-test-0122",
+  "gsm8k-test-0124",
+  "gsm8k-test-0129",
+  "gsm8k-test-0135",
+  "gsm8k-test-0138"
+ ],
+ "primary_ids": [
+  "gsm8k-test-0007",
+  "gsm8k-test-0009",
+  "gsm8k-test-0015",
+  "gsm8k-test-0020",
+  "gsm8k-test-0037",
+  "gsm8k-test-0038",
+  "gsm8k-test-0041",
+  "gsm8k-test-0043",
+  "gsm8k-test-0045",
+  "gsm8k-test-0062",
+  "gsm8k-test-0067",
+  "gsm8k-test-0070",
+  "gsm8k-test-0073",
+  "gsm8k-test-0074",
+  "gsm8k-test-0079",
+  "gsm8k-test-0080",
+  "gsm8k-test-0084",
+  "gsm8k-test-0089",
+  "gsm8k-test-0095",
+  "gsm8k-test-0099",
+  "gsm8k-test-0101",
+  "gsm8k-test-0102",
+  "gsm8k-test-0104",
+  "gsm8k-test-0107",
+  "gsm8k-test-0122",
+  "gsm8k-test-0124",
+  "gsm8k-test-0129",
+  "gsm8k-test-0135",
+  "gsm8k-test-0138"
+ ],
+ "alias_maps": {
+  "gsm8k-test-0129": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0045": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0041": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0009": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0135": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0101": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0040": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0070": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0084": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0038": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0104": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0095": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0007": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0015": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0079": {
+   "analyst": "agent_a",
+   "editor": "agent_b"
+  },
+  "gsm8k-test-0080": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0124": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0043": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0062": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0102": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0020": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0067": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0099": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0074": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0138": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0122": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0089": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0073": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0037": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  },
+  "gsm8k-test-0107": {
+   "analyst": "agent_b",
+   "editor": "agent_a"
+  }
+ },
+ "selection": "Reuse all original actual executions and the original exclusion; aliases counterbalanced by fixed hash rank."
+}
